@@ -1,0 +1,60 @@
+{
+  "passage": "Green tea has a long ( 1 歴史 ) in Japan and strong ( 2 ) with Japanese culture. Because of this, one might think that green tea comes from a plant ( 3 ) to Japan. However, all tea, ( 4 ) its color or taste, comes from the same plant. Then what ( 5 ) the differences in taste and color? They are, ( 6 ), the result of different ways of growing the tea and treating it after it is picked.",
+  "questions": [
+    {
+      "answer": "history",
+      "hint": "歴史（英語にしなさい）",
+      "ex": "history は「歴史」。have a long history で「長い歴史がある」。"
+    },
+    {
+      "choices": [
+        "effects",
+        "ties",
+        "roles",
+        "values"
+      ],
+      "answer": "ties",
+      "ex": "tie は「結びつき」。strong ties with ～ で「～との強い結びつき」を表す。"
+    },
+    {
+      "choices": [
+        "familiar",
+        "similar",
+        "unique",
+        "common"
+      ],
+      "answer": "unique",
+      "ex": "unique to ～ は「～に特有の」。緑茶は日本特有の植物から作られていると思うかもしれない、という文脈。"
+    },
+    {
+      "choices": [
+        "no matter what",
+        "depending on",
+        "because of",
+        "in addition to"
+      ],
+      "answer": "no matter what",
+      "ex": "no matter what ～ は「どんな～であっても」。色や味にかかわらず、すべてのお茶は同じ植物から作られている。"
+    },
+    {
+      "choices": [
+        "prevents",
+        "reduces",
+        "reflects",
+        "causes"
+      ],
+      "answer": "causes",
+      "ex": "cause は「～を引き起こす」。味や色の違いを引き起こす原因は何か、と尋ねている。"
+    },
+    {
+      "choices": [
+        "for example",
+        "in fact",
+        "on the other hand",
+        "as a result"
+      ],
+      "answer": "in fact",
+      "ex": "in fact は「実は、実際には」。直前の疑問に対して本当の理由を説明している。"
+    }
+  ]
+}

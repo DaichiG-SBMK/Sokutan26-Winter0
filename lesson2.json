@@ -1,0 +1,45 @@
+{
+  "passage": "Wolves have an interesting way of ( 1 ) their young.  When a female wolf is ready to give ( 2 ), she digs a hole.  Within this hole, she has her babies.  While she is taking care of these babies, other wolves bring her food.  After they get a little older, the mother can leave them while she goes off to hunt with other members of the group.  Then, ( 3 ) the mother, another female will stay behind to ( 4 ) the young wolves.",
+  "questions": [
+    {
+      "choices": [
+        "praising",
+        "raising",
+        "chasing",
+        "attracting"
+      ],
+      "answer": "raising",
+      "ex": "raise は「（子ども・動物などを）育てる」。way of raising their young は「子どもを育てる方法」。"
+    },
+    {
+      "choices": [
+        "advice",
+        "permission",
+        "thanks",
+        "birth"
+      ],
+      "answer": "birth",
+      "ex": "give birth は「出産する」。雌のオオカミは出産の準備ができると穴を掘る。"
+    },
+    {
+      "choices": [
+        "instead of",
+        "in addition to",
+        "in spite of",
+        "in front of"
+      ],
+      "answer": "instead of",
+      "ex": "instead of ～ は「～の代わりに」。母親が狩りに出ている間、別の雌が子どもの世話をする。"
+    },
+    {
+      "choices": [
+        "disturb",
+        "greet",
+        "guard",
+        "avoid"
+      ],
+      "answer": "guard",
+      "ex": "guard は「守る、見張る」。別の雌が後に残って子どものオオカミを守る。"
+    }
+  ]
+}

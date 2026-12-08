@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "lessons": [
+      1,
+      2
+    ],
+    "sections": [
+      {
+        "title": "【1】空欄に入ることばを選びなさい。",
+        "questions": [
+          {
+            "prompt": "I didn't know that this flower is edible.\nこの花が（　　　）とは知らなかった。",
+            "answers": [
+              "食べられる"
+            ],
+            "options": [
+              "食べられる",
+              "育てられる",
+              "見られる",
+              "触れられる"
+            ],
+            "note": "edible 食べられる"
+          },
+          {
+            "prompt": "I can't account for why he moved abroad.\n私は彼がなぜ海外に引っ越したのか（　　　）できない。",
+            "answers": [
+              "説明"
+            ],
+            "options": [
+              "説明",
+              "想像",
+              "決定",
+              "確認"
+            ],
+            "note": "account for　説明(する)"
+          },
+          {
+            "prompt": "The bus arrives at 7 PM; in the meantime, let's buy some souvenirs.\nバスは午後7時に到着する。（　　　）にお土産を買おう。",
+            "answers": [
+              "その間"
+            ],
+            "options": [
+              "その間",
+              "その後",
+              "その前",
+              "その代わり"
+            ],
+            "note": "in the meantime　その間"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【２】 空欄に入る単語を答えなさい。",
+        "questions": [
+          {
+            "prompt": "リクはテレビを見ない。その代わりに彼は1日中自分の鳥ばかり見つめている。\nRiku never watches TV. He watches his bird all day long （　　　）.",
+            "answers": [
+              "instead"
+            ],
+            "options": null,
+            "note": "instead 代わりに"
+          },
+          {
+            "prompt": "彼女は3人の子どもを一人で育てた。\nShe （　　　） three children by herself.",
+            "answers": [
+              "raised"
+            ],
+            "options": null,
+            "note": "raised 育てた"
+          },
+          {
+            "prompt": "正直さは彼のよく知られた特徴の一つだ。\nHonesty is one of his well-known （　　　）.",
+            "answers": [
+              "characteristics"
+            ],
+            "options": null,
+            "note": "characteristics 特徴"
+          },
+          {
+            "prompt": "スーが病気の間，代わりの人を見つけなければならない。\nWe must find a replacement for Sue （　　　） she is ill.",
+            "answers": [
+              "while"
+            ],
+            "options": null,
+            "note": "while ～の間に"
+          },
+          {
+            "prompt": "その出来事は歴史の流れを変えてしまった。\nThe incident has changed the course of （　　　）.",
+            "answers": [
+              "history"
+            ],
+            "options": null,
+            "note": "history 歴史"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【３】 空欄に入る単語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "We must （　　　） to help the people after the earthquake.",
+            "answers": [
+              "unite"
+            ],
+            "options": null,
+            "note": "地震の後で人々を助けるために私たちは団結しなければならない。"
+          },
+          {
+            "prompt": "Please don’t say things that might （　　　） other people.",
+            "answers": [
+              "offend"
+            ],
+            "options": null,
+            "note": "他の人を怒らせるようなことは言わないでください。"
+          },
+          {
+            "prompt": "It doesn’t （　　　） what others say. Just believe in yourself.",
+            "answers": [
+              "matter"
+            ],
+            "options": null,
+            "note": "他の人が何を言うかは重要ではない。自分を信じなさい。"
+          },
+          {
+            "prompt": "A soldier was ordered to （　　　） the gate all night.",
+            "answers": [
+              "guard"
+            ],
+            "options": null,
+            "note": "兵士はその門を一晩中守るように命じられた。"
+          },
+          {
+            "prompt": "He forgot to （　　　） his shoes before running and fell down.",
+            "answers": [
+              "tie"
+            ],
+            "options": null,
+            "note": "彼は走る前に靴を結ぶのを忘れて転んだ。"
+          },
+          {
+            "prompt": "Let’s （　　　） our hands if we agree with the idea.",
+            "answers": [
+              "raise"
+            ],
+            "options": null,
+            "note": "そのアイデアに賛成するなら、手を挙げましょう。"
+          },
+          {
+            "prompt": "Smoking can （　　　） serious health problems.",
+            "answers": [
+              "cause"
+            ],
+            "options": null,
+            "note": "喫煙は深刻な健康問題を引き起こす可能性がある。"
+          }
+        ],
+        "bank": [
+          "cause",
+          "guard",
+          "matter",
+          "offend",
+          "raise",
+          "tie",
+          "unite"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  }
+]
