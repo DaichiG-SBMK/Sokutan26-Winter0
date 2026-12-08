@@ -1,0 +1,79 @@
+{
+  "passage": "Vitamin C ( 1 ) an important role in keeping us healthy.  Most ( 2 mammals ) produce it in their ( 3 livers ), so they never suffer ( 4 ) a lack of it.  Curiously, however, some mammals, such as humans and ( 5 apes ), cannot do so.  What happens when you lack this important vitamin?  You might see black-and-blue marks on your skin.  Your teeth could suffer, too: the pink area around them might become soft and ( 6 ) easily.  These are just a couple of ( 7 ) reasons to eat plenty of fresh fruit.",
+  "questions": [
+    {
+      "answer": "plays",
+      "choices": [
+        "ignores",
+        "plays",
+        "rejects",
+        "abandons"
+      ],
+      "ex": "play an important role in ～ は「～において重要な役割を果たす」。ビタミンCは私たちの健康維持に重要な役割を果たす。"
+    },
+    {
+      "answer": "哺乳類",
+      "choices": [
+        "爬虫類",
+        "両生類",
+        "霊長類",
+        "哺乳類"
+      ],
+      "ex": "mammal は「哺乳類」。多くの哺乳類は体内でビタミンCを作る。",
+      "hint": "mammals の意味を選びなさい。",
+      "target": "mammals",
+      "type": "meaning"
+    },
+    {
+      "answer": "肝臓",
+      "choices": [
+        "肝臓",
+        "腎臓",
+        "肺",
+        "胃"
+      ],
+      "ex": "liver は「肝臓」。in their livers は「肝臓で」。",
+      "hint": "livers の意味を選びなさい。",
+      "target": "livers",
+      "type": "meaning"
+    },
+    {
+      "answer": "from",
+      "ex": "suffer from ～ は「～に苦しむ」。a lack of it は「その不足」を表す。",
+      "type": "cloze_text"
+    },
+    {
+      "answer": "類人猿",
+      "choices": [
+        "有袋類",
+        "げっ歯類",
+        "類人猿",
+        "爬虫類"
+      ],
+      "ex": "ape は「類人猿」。人間や類人猿などは体内でビタミンCを作ることができない。",
+      "hint": "apes の意味を選びなさい。",
+      "target": "apes",
+      "type": "meaning"
+    },
+    {
+      "answer": "bleed",
+      "choices": [
+        "bleed",
+        "heal",
+        "recover",
+        "harden"
+      ],
+      "ex": "bleed は「出血する」。ビタミンCが不足すると歯ぐきが柔らかくなり、出血しやすくなることがある。"
+    },
+    {
+      "answer": "good",
+      "choices": [
+        "irrelevant",
+        "imaginary",
+        "unconvincing",
+        "good"
+      ],
+      "ex": "good reason は「十分な理由、もっともな理由」。これらは新鮮な果物をたくさん食べるべき理由である。"
+    }
+  ]
+}

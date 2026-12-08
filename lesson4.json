@@ -1,0 +1,84 @@
+{
+  "passage": "Western clothes have buttons on the right for men.  This is ( 1 convenient ) because the ( 2 ) of men are right-handed.  It is easier for them to use the right hand when buttoning up.  Why, then, do women’s clothes have buttons on the left, ( 3 ) most women are also right-handed?  Is this a kind of ( 4 )?  In fact, there is a reason why women’s buttons are on that side.  In the past, buttons were ( 5 quite ) expensive and only very rich people could ( 6 ) them.  Women in such wealthy families had ( 7 servants ) who dressed them.  Therefore, to make it easier for the servants, buttons were put on the left.",
+  "questions": [
+    {
+      "answer": "便利な",
+      "choices": [
+        "不便な",
+        "便利な",
+        "快適な",
+        "必要な"
+      ],
+      "ex": "convenient は「便利な、都合のよい」。右利きの男性にとって、右側にボタンがあるのは便利である。",
+      "hint": "convenient の意味を選びなさい。",
+      "target": "convenient",
+      "type": "meaning"
+    },
+    {
+      "answer": "majority",
+      "choices": [
+        "minority",
+        "rest",
+        "remainder",
+        "majority"
+      ],
+      "ex": "the majority of ～ は「～の大多数」。直後の説明から、右利きの男性が多いことが分かる。"
+    },
+    {
+      "answer": "even though",
+      "choices": [
+        "even though",
+        "because",
+        "so that",
+        "as soon as"
+      ],
+      "ex": "even though ～ は「～にもかかわらず」。女性の大半も右利きなのに、女性の服のボタンは左側にある。"
+    },
+    {
+      "answer": "discrimination",
+      "choices": [
+        "cooperation",
+        "communication",
+        "discrimination",
+        "celebration"
+      ],
+      "ex": "discrimination は「差別」。男性と女性の服のボタンの位置の違いは差別の一種なのか、と問いかけている。"
+    },
+    {
+      "answer": "かなり",
+      "choices": [
+        "わずかに",
+        "かなり",
+        "たいてい",
+        "一時的に"
+      ],
+      "ex": "quite はここでは「かなり」。昔はボタンがかなり高価で、ごく裕福な人だけが買う余裕を持っていた。",
+      "hint": "quite の意味を選びなさい。",
+      "target": "quite",
+      "type": "meaning"
+    },
+    {
+      "answer": "afford",
+      "choices": [
+        "advertise",
+        "manufacture",
+        "export",
+        "afford"
+      ],
+      "ex": "afford は「～を買う余裕がある」。could afford them は「それら（ボタン）を買う余裕があった」。"
+    },
+    {
+      "answer": "使用人",
+      "choices": [
+        "使用人",
+        "仕立屋",
+        "雇い主",
+        "商人"
+      ],
+      "ex": "servant は「使用人」。裕福な家庭の女性には服を着せてくれる使用人がいた。",
+      "hint": "servants の意味を選びなさい。",
+      "target": "servants",
+      "type": "meaning"
+    }
+  ]
+}
