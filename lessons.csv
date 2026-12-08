@@ -1,3 +1,3 @@
 id,title,file,start,end,before
-lesson1,Lesson 01　お茶の木の種類,data/lesson1.json,,,lock
-lesson2,Lesson 02　オオカミの子育て,data/lesson2.json,,,lock
+lesson1,Lesson 01　お茶の木の種類,lesson1.json,,,lock
+lesson2,Lesson 02　オオカミの子育て,lesson2.json,,,lock
