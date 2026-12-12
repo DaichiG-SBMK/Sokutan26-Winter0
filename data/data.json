@@ -1,0 +1,4458 @@
+[
+  {
+    "id": 1,
+    "lessons": [
+      1,
+      2
+    ],
+    "sections": [
+      {
+        "title": "【1】空欄に入ることばを選びなさい。",
+        "questions": [
+          {
+            "prompt": "I didn't know that this flower is edible.\nこの花が（　　　）とは知らなかった。",
+            "answers": [
+              "食べられる"
+            ],
+            "options": [
+              "食べられる",
+              "育てられる",
+              "見られる",
+              "触れられる"
+            ],
+            "note": "edible 食べられる"
+          },
+          {
+            "prompt": "I can't account for why he moved abroad.\n私は彼がなぜ海外に引っ越したのか（　　　）できない。",
+            "answers": [
+              "説明"
+            ],
+            "options": [
+              "説明",
+              "想像",
+              "決定",
+              "確認"
+            ],
+            "note": "account for　説明(する)"
+          },
+          {
+            "prompt": "The bus arrives at 7 PM; in the meantime, let's buy some souvenirs.\nバスは午後7時に到着する。（　　　）にお土産を買おう。",
+            "answers": [
+              "その間"
+            ],
+            "options": [
+              "その間",
+              "その後",
+              "その前",
+              "その代わり"
+            ],
+            "note": "in the meantime　その間"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【２】 空欄に入る単語を答えなさい。",
+        "questions": [
+          {
+            "prompt": "リクはテレビを見ない。その代わりに彼は1日中自分の鳥ばかり見つめている。\nRiku never watches TV. He watches his bird all day long （　　　）.",
+            "answers": [
+              "instead"
+            ],
+            "options": null,
+            "note": "instead 代わりに"
+          },
+          {
+            "prompt": "彼女は3人の子どもを一人で育てた。\nShe （　　　） three children by herself.",
+            "answers": [
+              "raised"
+            ],
+            "options": null,
+            "note": "raised 育てた"
+          },
+          {
+            "prompt": "正直さは彼のよく知られた特徴の一つだ。\nHonesty is one of his well-known （　　　）.",
+            "answers": [
+              "characteristics"
+            ],
+            "options": null,
+            "note": "characteristics 特徴"
+          },
+          {
+            "prompt": "スーが病気の間，代わりの人を見つけなければならない。\nWe must find a replacement for Sue （　　　） she is ill.",
+            "answers": [
+              "while"
+            ],
+            "options": null,
+            "note": "while ～の間に"
+          },
+          {
+            "prompt": "その出来事は歴史の流れを変えてしまった。\nThe incident has changed the course of （　　　）.",
+            "answers": [
+              "history"
+            ],
+            "options": null,
+            "note": "history 歴史"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【３】 空欄に入る単語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "We must （　　　） to help the people after the earthquake.",
+            "answers": [
+              "unite"
+            ],
+            "options": null,
+            "note": "地震の後で人々を助けるために私たちは団結しなければならない。"
+          },
+          {
+            "prompt": "Please don’t say things that might （　　　） other people.",
+            "answers": [
+              "offend"
+            ],
+            "options": null,
+            "note": "他の人を怒らせるようなことは言わないでください。"
+          },
+          {
+            "prompt": "It doesn’t （　　　） what others say. Just believe in yourself.",
+            "answers": [
+              "matter"
+            ],
+            "options": null,
+            "note": "他の人が何を言うかは重要ではない。自分を信じなさい。"
+          },
+          {
+            "prompt": "A soldier was ordered to （　　　） the gate all night.",
+            "answers": [
+              "guard"
+            ],
+            "options": null,
+            "note": "兵士はその門を一晩中守るように命じられた。"
+          },
+          {
+            "prompt": "He forgot to （　　　） his shoes before running and fell down.",
+            "answers": [
+              "tie"
+            ],
+            "options": null,
+            "note": "彼は走る前に靴を結ぶのを忘れて転んだ。"
+          },
+          {
+            "prompt": "Let’s （　　　） our hands if we agree with the idea.",
+            "answers": [
+              "raise"
+            ],
+            "options": null,
+            "note": "そのアイデアに賛成するなら、手を挙げましょう。"
+          },
+          {
+            "prompt": "Smoking can （　　　） serious health problems.",
+            "answers": [
+              "cause"
+            ],
+            "options": null,
+            "note": "喫煙は深刻な健康問題を引き起こす可能性がある。"
+          }
+        ],
+        "bank": [
+          "cause",
+          "guard",
+          "matter",
+          "offend",
+          "raise",
+          "tie",
+          "unite"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "lessons": [
+      3,
+      4
+    ],
+    "sections": [
+      {
+        "title": "【１】下線部の語の日本語の意味を選びなさい。",
+        "questions": [
+          {
+            "prompt": "The police helped the victim of the accident.",
+            "answers": [
+              "犠牲者"
+            ],
+            "options": [
+              "犠牲者",
+              "目撃者",
+              "容疑者",
+              "救助者"
+            ],
+            "note": "victim　犠牲者",
+            "focus": "victim"
+          },
+          {
+            "prompt": "A whale is the largest mammal in the ocean.",
+            "answers": [
+              "哺乳動物"
+            ],
+            "options": [
+              "哺乳動物",
+              "爬虫類",
+              "両生類",
+              "魚類"
+            ],
+            "note": "mammal　哺乳動物",
+            "focus": "mammal"
+          },
+          {
+            "prompt": "This year’s rice harvest was smaller because of the typhoon.",
+            "answers": [
+              "収穫物"
+            ],
+            "options": [
+              "収穫物",
+              "種子",
+              "肥料",
+              "農地"
+            ],
+            "note": "harvest　収穫物",
+            "focus": "harvest"
+          },
+          {
+            "prompt": "The liver is a very important organ in the human body.",
+            "answers": [
+              "肝臓"
+            ],
+            "options": [
+              "肝臓",
+              "心臓",
+              "肺",
+              "胃"
+            ],
+            "note": "liver　肝臓",
+            "focus": "liver"
+          },
+          {
+            "prompt": "We must fight against racial discrimination.",
+            "answers": [
+              "差別"
+            ],
+            "options": [
+              "差別",
+              "競争",
+              "協力",
+              "交流"
+            ],
+            "note": "discrimination　差別",
+            "focus": "discrimination"
+          },
+          {
+            "prompt": "The ape looks like a human but is not one.",
+            "answers": [
+              "類人猿"
+            ],
+            "options": [
+              "類人猿",
+              "人類",
+              "爬虫類",
+              "鳥類"
+            ],
+            "note": "ape　類人猿",
+            "focus": "ape"
+          },
+          {
+            "prompt": "The rich man had a servant who cleaned his house.",
+            "answers": [
+              "召し使い"
+            ],
+            "options": [
+              "召し使い",
+              "主人",
+              "客人",
+              "隣人"
+            ],
+            "note": "servant　召し使い",
+            "focus": "servant"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【２】空欄に入る単語を答えなさい。",
+        "questions": [
+          {
+            "prompt": "彼はその映画の中で重要な役を演じた。\nHe played an important （　　　） in the movie.",
+            "answers": [
+              "role"
+            ],
+            "options": null,
+            "note": "役"
+          },
+          {
+            "prompt": "日本は多くの電子機器を生産する。\nJapan （　　　） many electronic devices.",
+            "answers": [
+              "produces"
+            ],
+            "options": null,
+            "note": "生産する"
+          },
+          {
+            "prompt": "彼は頭痛に苦しんでいるようだ。\nHe seems to （　　　） from a headache.",
+            "answers": [
+              "suffer"
+            ],
+            "options": null,
+            "note": "苦しむ"
+          },
+          {
+            "prompt": "このバス停は学校に近いのでとても便利だ。\nThis bus stop is very （　　　） because it is near the school.",
+            "answers": [
+              "convenient"
+            ],
+            "options": null,
+            "note": "便利な"
+          },
+          {
+            "prompt": "雨が降っていたにもかかわらず、彼らは試合を続けた。\n（　　　） it was raining, they continued the game.",
+            "answers": [
+              "Though",
+              "Although"
+            ],
+            "options": null,
+            "note": "～にもかかわらず"
+          },
+          {
+            "prompt": "このかばんはいいけれど、ちょっと高すぎる。\nThis bag is nice, but a little too （　　　）.",
+            "answers": [
+              "expensive"
+            ],
+            "options": null,
+            "note": "高価な"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る単語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "She had to （　　　） a lot of her free time to study for the test.",
+            "answers": [
+              "sacrifice"
+            ],
+            "options": null,
+            "note": "彼女は試験のために多くの自由時間を犠牲にしなければならなかった。"
+          },
+          {
+            "prompt": "He will （　　　） to finish his homework before the deadline.",
+            "answers": [
+              "struggle"
+            ],
+            "options": null,
+            "note": "彼は締め切り前に宿題を終わらせるために努力するだろう。"
+          },
+          {
+            "prompt": "His finger started to （　　　） after he cut it.",
+            "answers": [
+              "bleed"
+            ],
+            "options": null,
+            "note": "彼は指を切った後、血が出始めた。"
+          },
+          {
+            "prompt": "I （　　　） the skills to fix this machine.",
+            "answers": [
+              "lack"
+            ],
+            "options": null,
+            "note": "私にはこの機械を直す技術がありません。［技術を欠いています］"
+          },
+          {
+            "prompt": "Can we （　　　） to buy a new computer this month?",
+            "answers": [
+              "afford"
+            ],
+            "options": null,
+            "note": "今月、新しいコンピュータを買うことはできるだろうか。"
+          }
+        ],
+        "bank": [
+          "afford",
+          "bleed",
+          "lack",
+          "sacrifice",
+          "struggle"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "lessons": [
+      5,
+      6
+    ],
+    "sections": [
+      {
+        "title": "【１】次の語をそれぞれ英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "量",
+            "answers": [
+              "amount"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "定義",
+            "answers": [
+              "definition"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "需要",
+            "answers": [
+              "demand"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "供給",
+            "answers": [
+              "supply"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "毒",
+            "answers": [
+              "poison"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "アルコール",
+            "answers": [
+              "alcohol"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】空欄に入る前置詞を答えなさい。",
+        "questions": [
+          {
+            "prompt": "Some animals, （　　　） instance pandas, eat only plants.",
+            "answers": [
+              "for"
+            ],
+            "options": null,
+            "note": "いくつかの動物は、例えばパンダのように、植物しか食べない。"
+          },
+          {
+            "prompt": "He is addicted （　　　） video games and plays them every day.",
+            "answers": [
+              "to"
+            ],
+            "options": null,
+            "note": "彼はテレビゲームに夢中で、毎日それをしている。"
+          },
+          {
+            "prompt": "Children depend （　　　） their parents for food and shelter.",
+            "answers": [
+              "on"
+            ],
+            "options": null,
+            "note": "子どもは食べ物や住まいを両親に頼っている。"
+          },
+          {
+            "prompt": "She became independent （　　　） her parents when she got a job.",
+            "answers": [
+              "of"
+            ],
+            "options": null,
+            "note": "仕事を得たとき、彼女は両親から自立した。"
+          },
+          {
+            "prompt": "They divided the cake （　　　） eight pieces.",
+            "answers": [
+              "into"
+            ],
+            "options": null,
+            "note": "彼らはケーキを8つに分けた。"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る単語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The two countries were （　　　） by a large river.",
+            "answers": [
+              "separated"
+            ],
+            "options": null,
+            "note": "二つの国は大きな川によって隔てられていた。"
+          },
+          {
+            "prompt": "They （　　　） the truth with strong evidence.",
+            "answers": [
+              "proved"
+            ],
+            "options": null,
+            "note": "彼らは強い証拠を使ってその真実を証明した。"
+          },
+          {
+            "prompt": "The soldiers were （　　　） by enemies on all sides.",
+            "answers": [
+              "surrounded"
+            ],
+            "options": null,
+            "note": "兵士たちは四方を敵に囲まれていた。"
+          },
+          {
+            "prompt": "She （　　　） that she saw a UFO last night, which was a lie.",
+            "answers": [
+              "claimed"
+            ],
+            "options": null,
+            "note": "彼女は昨晩UFOを見たと主張したが、それは嘘だった。"
+          }
+        ],
+        "bank": [
+          "claimed",
+          "proved",
+          "separated",
+          "surrounded"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に入ることばを選びなさい。",
+        "questions": [
+          {
+            "prompt": "The ground is even, so it’s easy to walk here.\n地面は（　　　）なので、ここを歩くのは簡単です。",
+            "answers": [
+              "平ら"
+            ],
+            "options": [
+              "平ら",
+              "急な傾斜",
+              "でこぼこ",
+              "不安定"
+            ],
+            "note": "even　平らな"
+          },
+          {
+            "prompt": "Einstein had a great mind and changed the world of science.\nアインシュタインはすばらしい（　　　）を持っていて、科学の世界を変えました。",
+            "answers": [
+              "知性"
+            ],
+            "options": [
+              "知性",
+              "体力",
+              "精神",
+              "財産"
+            ],
+            "note": "mind　知性（原本では「頭脳」も可、「精神」は不可）"
+          },
+          {
+            "prompt": "The machine is very efficient; it can do the work quickly.\nこの機械はとても（　　　）で、仕事を素早くこなすことができる。",
+            "answers": [
+              "効率的"
+            ],
+            "options": [
+              "効率的",
+              "複雑",
+              "高価",
+              "非効率的"
+            ],
+            "note": "efficient　効率的な"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "lessons": [
+      7,
+      10
+    ],
+    "sections": [
+      {
+        "title": "【１】次の語をそれぞれ英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "宗教",
+            "answers": [
+              "religion"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "細胞",
+            "answers": [
+              "cell"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "実験",
+            "answers": [
+              "experiment"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "遺伝子",
+            "answers": [
+              "gene"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "行動・態度",
+            "answers": [
+              "behavior"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】空欄に入る単語を選択肢より選びなさい。使わない語があるので注意すること。",
+        "questions": [
+          {
+            "prompt": "Her explanation was so （　　　） that nobody understood it.",
+            "answers": [
+              "vague"
+            ],
+            "options": null,
+            "note": "彼女の説明は非常に曖昧で、誰も理解できませんでした。"
+          },
+          {
+            "prompt": "I am （　　　） to that virus because I got the vaccine.",
+            "answers": [
+              "immune"
+            ],
+            "options": null,
+            "note": "ワクチンを接種したので、私はそのウイルスに対する免疫があります。"
+          },
+          {
+            "prompt": "He always checks every （　　　） detail.",
+            "answers": [
+              "minute"
+            ],
+            "options": null,
+            "note": "彼はいつも非常に細かい詳細をチェックします。"
+          },
+          {
+            "prompt": "This event is （　　　） to members only.",
+            "answers": [
+              "exclusive"
+            ],
+            "options": null,
+            "note": "このイベントは会員のみに限定されています。"
+          },
+          {
+            "prompt": "She quit the job for no （　　　） reason.",
+            "answers": [
+              "particular"
+            ],
+            "options": null,
+            "note": "彼女は特に理由もなくその仕事を辞めました。"
+          }
+        ],
+        "bank": [
+          "adolescent",
+          "exclusive",
+          "immune",
+          "minute",
+          "particular",
+          "vague"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【３】文意を踏まえて、下線が引かれた語の日本語の意味を選びなさい。",
+        "questions": [
+          {
+            "prompt": "His ultimate end is to become a doctor and help people around the world.",
+            "answers": [
+              "目的"
+            ],
+            "options": [
+              "目的",
+              "終点",
+              "手段",
+              "結果"
+            ],
+            "note": "彼の最終的な目的は、医者になって世界中の人々を助けることです。",
+            "focus": "end"
+          },
+          {
+            "prompt": "The argument is based on the premise that all humans are equal.",
+            "answers": [
+              "前提"
+            ],
+            "options": [
+              "前提",
+              "結論",
+              "反論",
+              "証拠"
+            ],
+            "note": "その議論は、すべての人間は平等であるという前提に基づいています。",
+            "focus": "premise"
+          },
+          {
+            "prompt": "The company conducted a survey to understand customer satisfaction.",
+            "answers": [
+              "調査"
+            ],
+            "options": [
+              "調査",
+              "契約",
+              "宣伝",
+              "販売"
+            ],
+            "note": "その会社は顧客満足度を理解するために調査を行いました。",
+            "focus": "survey"
+          },
+          {
+            "prompt": "She has great expertise in computer programming.",
+            "answers": [
+              "専門知識"
+            ],
+            "options": [
+              "専門知識",
+              "権限",
+              "責任",
+              "好奇心"
+            ],
+            "note": "彼女はコンピュータープログラミングにおいて非常に優れた専門知識を持っています。",
+            "focus": "expertise"
+          },
+          {
+            "prompt": "The proportion of students who passed the exam was higher than expected.",
+            "answers": [
+              "割合"
+            ],
+            "options": [
+              "割合",
+              "人数",
+              "順位",
+              "合計"
+            ],
+            "note": "試験に合格した学生の割合は予想よりも高かったです。",
+            "focus": "proportion"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【４】空所に入る動詞を答えなさい。",
+        "questions": [
+          {
+            "prompt": "The disease quickly spread and began to （　　　） the entire community.\nその病気は急速に広がり、コミュニティ全体を感染させ始めました。",
+            "answers": [
+              "infect"
+            ],
+            "options": null,
+            "note": "感染させる"
+          },
+          {
+            "prompt": "My friend （　　　） that we go to the good ramen restaurant.\n友人は私たちにそのおいしいラーメン屋に行くことを提案した。",
+            "answers": [
+              "suggested"
+            ],
+            "options": null,
+            "note": "提案した"
+          },
+          {
+            "prompt": "We should （　　　） more vegetables in our diet to stay healthy. \n健康を保つためには、もっと野菜を食事に含めるべきです。",
+            "answers": [
+              "include"
+            ],
+            "options": null,
+            "note": "含める"
+          },
+          {
+            "prompt": "The results may （　　　） depending on the time of day.\n結果は、時間帯によって異なる場合があります。",
+            "answers": [
+              "vary"
+            ],
+            "options": null,
+            "note": "変動する（原本の指定に従い differ は不可）"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "lessons": [
+      8,
+      9
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "市長",
+            "answers": [
+              "mayor"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "構造",
+            "answers": [
+              "structure"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "状態・条件",
+            "answers": [
+              "condition"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "～を克服する",
+            "answers": [
+              "overcome"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】次の語の定義を下から選びなさい。",
+        "questions": [
+          {
+            "prompt": "occasion",
+            "answers": [
+              "a special event or a time when something happens"
+            ],
+            "options": null,
+            "note": "機会（特別なできごとや、何かが起こる時）"
+          },
+          {
+            "prompt": "occupation",
+            "answers": [
+              "the job a person does to earn money"
+            ],
+            "options": null,
+            "note": "職業（お金をかせぐために人がしている仕事）"
+          },
+          {
+            "prompt": "perception",
+            "answers": [
+              "the way you see or understand something"
+            ],
+            "options": null,
+            "note": "認識（物ごとをどう見たり、どう理解したりするか）"
+          },
+          {
+            "prompt": "prejudice",
+            "answers": [
+              "a bad opinion about someone or something without really knowing them or it"
+            ],
+            "options": null,
+            "note": "偏見（よく知らずに誰かや何かに対して悪く思うこと）"
+          }
+        ],
+        "bank": [
+          "a bad opinion about someone or something without really knowing them or it",
+          "a special event or a time when something happens",
+          "something extra that is added to make something better or stronger",
+          "the job a person does to earn money",
+          "the way you see or understand something"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The river is （　　　） here, so it’s safe for small children to play.",
+            "answers": [
+              "shallow"
+            ],
+            "options": null,
+            "note": "その川はここでは浅いので、小さな子供たちが遊ぶには安全です。"
+          },
+          {
+            "prompt": "The student was （　　　） when the teacher asked a strange question he didn’t understand.",
+            "answers": [
+              "puzzled"
+            ],
+            "options": null,
+            "note": "その生徒は先生が理解できない変な質問をした時、困惑していました。"
+          },
+          {
+            "prompt": "There was a/an （　　　） silence after he told the bad joke.",
+            "answers": [
+              "awkward"
+            ],
+            "options": null,
+            "note": "彼がひどいジョークを言った後、気まずい沈黙がありました。"
+          },
+          {
+            "prompt": "She made a/an （　　　） decision to cut her long hair short.",
+            "answers": [
+              "bold"
+            ],
+            "options": null,
+            "note": "彼女は長い髪を短く切るという大胆な決断をしました。"
+          },
+          {
+            "prompt": "The dog became （　　　） when it saw a stranger coming into the yard.",
+            "answers": [
+              "hostile"
+            ],
+            "options": null,
+            "note": "その犬は、見知らぬ人が庭に入ってきたとき、敵意を示しました。"
+          },
+          {
+            "prompt": "The amount of work he had to do was （　　　） and made him feel very tired.",
+            "answers": [
+              "overwhelming"
+            ],
+            "options": null,
+            "note": "彼がしなければならない仕事の量は圧倒的で、彼をとても疲れさせました。"
+          }
+        ],
+        "bank": [
+          "awkward",
+          "bold",
+          "hostile",
+          "overwhelming",
+          "puzzled",
+          "shallow"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "We need to （　　　） the shelves to the wall so they don’t fall.",
+            "answers": [
+              "fix"
+            ],
+            "options": null,
+            "note": "棚が落ちないように、壁に固定する必要があります。"
+          },
+          {
+            "prompt": "The news report may （　　　） a serious question about safety.",
+            "answers": [
+              "pose"
+            ],
+            "options": null,
+            "note": "そのニュース報道は安全に関する重大な問題を提起するかもしれません。"
+          },
+          {
+            "prompt": "I will （　　　） my dream of becoming a doctor.",
+            "answers": [
+              "pursue"
+            ],
+            "options": null,
+            "note": "私は医者になるという夢を追い求めます。"
+          },
+          {
+            "prompt": "He works hard to （　　　） for his mistakes.",
+            "answers": [
+              "compensate"
+            ],
+            "options": null,
+            "note": "彼は自分の過ちを補うために一生懸命働いています。"
+          },
+          {
+            "prompt": "People （　　　） to believe what they see on the internet.",
+            "answers": [
+              "tend"
+            ],
+            "options": null,
+            "note": "人々はインターネットで見たものを信じる傾向があります。"
+          },
+          {
+            "prompt": "They （　　　） each other more than they think.",
+            "answers": [
+              "resemble"
+            ],
+            "options": null,
+            "note": "彼らは自分たちが思っている以上に似ている。"
+          }
+        ],
+        "bank": [
+          "compensate",
+          "fix",
+          "pose",
+          "pursue",
+          "resemble",
+          "tend"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "lessons": [
+      11,
+      12
+    ],
+    "sections": [
+      {
+        "title": "【1】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "野菜",
+            "answers": [
+              "vegetable"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "政府",
+            "answers": [
+              "government"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "人口",
+            "answers": [
+              "population"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "汚染・汚染による公害",
+            "answers": [
+              "pollution"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【2】次の定義に合う語を選びなさい。",
+        "questions": [
+          {
+            "prompt": "natural and without chemicals",
+            "answers": [
+              "organic"
+            ],
+            "options": null,
+            "note": "自然で化学物質を使わないこと"
+          },
+          {
+            "prompt": "able to grow things well",
+            "answers": [
+              "fertile"
+            ],
+            "options": null,
+            "note": "植物や作物をよく育てることができること"
+          },
+          {
+            "prompt": "having the power to compete with others",
+            "answers": [
+              "competitive"
+            ],
+            "options": null,
+            "note": "他の人と競争する力があること"
+          },
+          {
+            "prompt": "similar or nearly equal",
+            "answers": [
+              "comparable"
+            ],
+            "options": null,
+            "note": "似ているかほぼ同じであること"
+          }
+        ],
+        "bank": [
+          "agricultural",
+          "competitive",
+          "comparable",
+          "environmental",
+          "fertile",
+          "organic"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【3】空欄に入る語を選択肢より選びなさい。文中で大文字となる語も小文字となっている。",
+        "questions": [
+          {
+            "prompt": "He borrowed too much money and now he has a lot of （　　　）.",
+            "answers": [
+              "debt"
+            ],
+            "options": null,
+            "note": "彼はたくさんお金を借りて、今はたくさんの借金があります。"
+          },
+          {
+            "prompt": "The farmer used a new type of （　　　） to protect his crops from insects.",
+            "answers": [
+              "pesticide"
+            ],
+            "options": null,
+            "note": "農家は害虫から作物を守るために新しい種類の農薬を使いました。"
+          },
+          {
+            "prompt": "He bought a piece of （　　　） near the beach to build a house.",
+            "answers": [
+              "property"
+            ],
+            "options": null,
+            "note": "彼は家を建てるために海の近くの土地を買いました。"
+          },
+          {
+            "prompt": "The （　　　） of Health announced a new plan to improve hospitals.",
+            "answers": [
+              "Ministry"
+            ],
+            "options": null,
+            "note": "保健省は病院を改善するための新しい計画を発表しました。"
+          },
+          {
+            "prompt": "Our school has a large （　　　） to buy books.",
+            "answers": [
+              "budget"
+            ],
+            "options": null,
+            "note": "私たちの学校は本を買うための大きな予算があります。"
+          },
+          {
+            "prompt": "The storm destroyed many barns and killed most of the （　　　）.",
+            "answers": [
+              "livestock"
+            ],
+            "options": null,
+            "note": "嵐で多くの納屋が壊れ、多くの家畜が死にました。"
+          },
+          {
+            "prompt": "The factory produces a large （　　　） of plastic bottles every day.",
+            "answers": [
+              "quantity"
+            ],
+            "options": null,
+            "note": "その工場は毎日大量のプラスチックボトルを生産しています。"
+          },
+          {
+            "prompt": "The inventor got a （　　　） for his new type of engine.",
+            "answers": [
+              "patent"
+            ],
+            "options": null,
+            "note": "発明家は新しいタイプのエンジンの特許を取得しました。"
+          }
+        ],
+        "bank": [
+          "budget",
+          "debt",
+          "livestock",
+          "ministry",
+          "patent",
+          "pesticide",
+          "property",
+          "quantity"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【4】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "We need to （　　　） the old documents carefully so they don’t get damaged.",
+            "answers": [
+              "preserve"
+            ],
+            "options": null,
+            "note": "私たちは古い書類が壊れないように注意深く保存する必要があります。"
+          },
+          {
+            "prompt": "Before making a decision, please （　　　） all the facts.",
+            "answers": [
+              "consider"
+            ],
+            "options": null,
+            "note": "決定を下す前に、すべての事実をよく考えてください。"
+          },
+          {
+            "prompt": "She will （　　　） a party for her friend’s birthday next week.",
+            "answers": [
+              "organize"
+            ],
+            "options": null,
+            "note": "彼女は来週、友達の誕生日のためにパーティーを企画します。"
+          },
+          {
+            "prompt": "I （　　　） him a lot of money because I borrowed it last year.",
+            "answers": [
+              "owe"
+            ],
+            "options": null,
+            "note": "私は去年借りたので、彼にたくさんのお金を借りています。"
+          },
+          {
+            "prompt": "I （　　　） that the meeting will start at 3 p.m., but I’m not sure.",
+            "answers": [
+              "suppose"
+            ],
+            "options": null,
+            "note": "会議は午後3時に始まると思っていますが、確かではありません。"
+          }
+        ],
+        "bank": [
+          "consider",
+          "consent",
+          "owe",
+          "organize",
+          "preserve",
+          "suppose"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "lessons": [
+      13,
+      14
+    ],
+    "sections": [
+      {
+        "title": "【1】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "重力",
+            "answers": [
+              "gravity"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "電気・電力",
+            "answers": [
+              "electricity"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【2】次の語の定義として最も合うものを選びなさい。",
+        "questions": [
+          {
+            "prompt": "resign",
+            "answers": [
+              "to stop working at your job by your own choice"
+            ],
+            "options": null,
+            "note": "自分の意思で仕事を辞めること"
+          },
+          {
+            "prompt": "dismiss",
+            "answers": [
+              "to send someone away from their job or school"
+            ],
+            "options": null,
+            "note": "誰かを仕事や学校から去らせること"
+          },
+          {
+            "prompt": "irritate",
+            "answers": [
+              "to make someone a little angry or annoyed"
+            ],
+            "options": null,
+            "note": "誰かを少しイライラさせたり困らせたりすること"
+          },
+          {
+            "prompt": "doubt",
+            "answers": [
+              "to not believe something or to think it might not be true"
+            ],
+            "options": null,
+            "note": "何かを信じないこと、あるいは本当ではないかもしれないと思うこと"
+          },
+          {
+            "prompt": "yell",
+            "answers": [
+              "to shout loudly, often because you are angry or excited"
+            ],
+            "options": null,
+            "note": "怒ったり興奮したりして大声で叫ぶこと"
+          }
+        ],
+        "bank": [
+          "to make someone a little angry or annoyed",
+          "to not believe something or to think it might not be true",
+          "to stop working at your job by your own choice",
+          "to send someone away from their job or school",
+          "to shout loudly, often because you are angry or excited"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【3】次の日本語に合うように空所を埋めなさい。",
+        "questions": [
+          {
+            "prompt": "This train is （　　　） for Tokyo.\nこの電車は東京行きです。",
+            "answers": [
+              "bound"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "It is （　　　） for you to complete this form.\nこの用紙に記入していただく必要があります。",
+            "answers": [
+              "necessary"
+            ],
+            "options": null,
+            "note": "needed は不可"
+          },
+          {
+            "prompt": "U.S. carbon dioxide （　　　） are still increasing.\n米国の二酸化炭素の排出量は今なお増加している．",
+            "answers": [
+              "emissions"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "（　　　） you like it or not isn’t important.\nあなたがそれを好きかどうかは重要ではありません。",
+            "answers": [
+              "Whether"
+            ],
+            "options": null,
+            "note": "If は不可（BT.525, 526）"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【4】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The fallen tree on the road was a big （　　　） for the ambulance.",
+            "answers": [
+              "obstacle"
+            ],
+            "options": null,
+            "note": "道に倒れていた木は救急車にとって大きな障害でした。"
+          },
+          {
+            "prompt": "We are （　　　） for peace.",
+            "answers": [
+              "anxious"
+            ],
+            "options": null,
+            "note": "私たちは平和を強く望んでいます。"
+          },
+          {
+            "prompt": "Social （　　　） is important for language learning.",
+            "answers": [
+              "interaction"
+            ],
+            "options": null,
+            "note": "言語学習には社会的な交流が重要です。"
+          },
+          {
+            "prompt": "The doctor said he had a sleep （　　　） and needed treatment.",
+            "answers": [
+              "disorder"
+            ],
+            "options": null,
+            "note": "医者は彼が睡眠障害を抱えており、治療が必要だと言いました。"
+          },
+          {
+            "prompt": "There is no （　　　） evidence to connect him to the crime scene.",
+            "answers": [
+              "physical"
+            ],
+            "options": null,
+            "note": "彼を犯行現場に結びつける物理的証拠はありません。"
+          },
+          {
+            "prompt": "These shoes are not （　　　） for hiking in the mountains.",
+            "answers": [
+              "appropriate"
+            ],
+            "options": null,
+            "note": "これらの靴は山登りには適していません。"
+          },
+          {
+            "prompt": "The book is （　　　） with the effects of climate change.",
+            "answers": [
+              "concerned"
+            ],
+            "options": null,
+            "note": "その本は気候変動の影響に関係しています（を扱っています）。"
+          }
+        ],
+        "bank": [
+          "anxious",
+          "appropriate",
+          "concerned",
+          "disorder",
+          "interaction",
+          "obstacle",
+          "physical"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "lessons": [
+      15,
+      16
+    ],
+    "sections": [
+      {
+        "title": "【1】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "<生物の>種(類)",
+            "answers": [
+              "species"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "成熟・十分な成長",
+            "answers": [
+              "maturity"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "作物・収穫高",
+            "answers": [
+              "crop"
+            ],
+            "options": null,
+            "note": "harvest は不可（「作物」に合うのは crop）"
+          },
+          {
+            "prompt": "<病名が明確な>病気",
+            "answers": [
+              "disease"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【2】次の語の定義として最も合うものを選びなさい。",
+        "questions": [
+          {
+            "prompt": "deforestation",
+            "answers": [
+              "the cutting or burning down of all the trees in an area"
+            ],
+            "options": null,
+            "note": "ある地域の木をすべて伐採または焼き払うこと【森林伐採】"
+          },
+          {
+            "prompt": "drought",
+            "answers": [
+              "a long period of dry weather when there is not enough water for plants and animals to live"
+            ],
+            "options": null,
+            "note": "植物や動物が生きるのに十分な水がない長期間の乾燥状態【干ばつ】"
+          },
+          {
+            "prompt": "famine",
+            "answers": [
+              "a situation in which a large number of people have little or no food for a long time and many people die"
+            ],
+            "options": null,
+            "note": "多くの人が長期間食料不足に苦しみ、多数が亡くなる状況【飢饉】"
+          },
+          {
+            "prompt": "phenomenon",
+            "answers": [
+              "something that happens or exists in society, science, or nature, especially something that is studied because it is difficult to understand"
+            ],
+            "options": null,
+            "note": "特に理解が難しいために研究対象となる社会・科学・自然での出来事や存在【現象】"
+          },
+          {
+            "prompt": "soil",
+            "answers": [
+              "the top layer of the earth in which plants grow"
+            ],
+            "options": null,
+            "note": "植物が育つ地面の最上層【土壌】"
+          }
+        ],
+        "bank": [
+          "the top layer of the earth in which plants grow",
+          "the cutting or burning down of all the trees in an area",
+          "a long period of dry weather when there is not enough water for plants and animals to live",
+          "a situation in which a large number of people have little or no food for a long time and many people die",
+          "something that happens or exists in society, science, or nature, especially something that is studied because it is difficult to understand"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【3】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "There were （　　　） stars in the sky last night, and I couldn’t stop looking at them.",
+            "answers": [
+              "numerous"
+            ],
+            "options": [
+              "available",
+              "numerous",
+              "sudden",
+              "uncertain"
+            ],
+            "note": "昨夜の空にはたくさんの星が出ていて、私は見とれてしまいました。\navailable：利用できる / sudden：突然の / uncertain：不確かな"
+          },
+          {
+            "prompt": "The two runners reached the finish line （　　　）, so the judges had to check the video to decide the winner.",
+            "answers": [
+              "simultaneously"
+            ],
+            "options": [
+              "barely",
+              "largely",
+              "nearby",
+              "simultaneously"
+            ],
+            "note": "二人のランナーは同時にゴールに到達したので、審判は勝者を決めるためにビデオを確認する必要がありました。\nbarely：かろうじて / largely：主に / nearby：近くに"
+          },
+          {
+            "prompt": "Children are taught to （　　　） rules at school and at home.",
+            "answers": [
+              "obey"
+            ],
+            "options": [
+              "alarm",
+              "frighten",
+              "obey",
+              "persuade"
+            ],
+            "note": "子どもたちは学校でも家庭でもルールに従うように教えられています。\nalarm：警告する、驚かせる / frighten：怖がらせる / persuade：説得する"
+          },
+          {
+            "prompt": "This product is designed to （　　　） safety even after years of use.",
+            "answers": [
+              "guarantee"
+            ],
+            "options": [
+              "guarantee",
+              "follow",
+              "remain",
+              "store"
+            ],
+            "note": "この製品は何年も使用した後でも安全性を保証するよう設計されています。\nfollow：従う / remain：残る / store：保存する"
+          },
+          {
+            "prompt": "The teacher （　　　） the test date with the students.",
+            "answers": [
+              "confirmed"
+            ],
+            "options": [
+              "confirmed",
+              "consumed",
+              "multiplied",
+              "terrified"
+            ],
+            "note": "先生は生徒たちとテストの日程を確認しました。\nconsumed：消費した / multiplied：増加させた / terrified：怖がらせた"
+          },
+          {
+            "prompt": "I tried to （　　　） my friend to join the soccer team, but he said no.",
+            "answers": [
+              "convince"
+            ],
+            "options": [
+              "classify",
+              "convince",
+              "feed",
+              "occur"
+            ],
+            "note": "私は友だちをサッカーチームに入るよう説得しようとしましたが、彼は断りました。\nclassify：分類する / feed：食べ物を与える / occur：起こる"
+          },
+          {
+            "prompt": "This medicine is （　　　） from a plant found in South America.",
+            "answers": [
+              "derived"
+            ],
+            "options": [
+              "attracted",
+              "derived",
+              "exhibited",
+              "stared"
+            ],
+            "note": "この薬は南アメリカにある植物に由来しています。\nattracted：引きつけられた / exhibited：展示された / stared：じっと見られた"
+          },
+          {
+            "prompt": "Don’t （　　　） the difficulty of this task — it’s harder than it looks.",
+            "answers": [
+              "underestimate"
+            ],
+            "options": [
+              "rate",
+              "store",
+              "strike",
+              "underestimate"
+            ],
+            "note": "この作業の難しさを甘く見ないでください。見た目よりもずっと大変です。\nrate：評価する / store：保存する / strike：打つ"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "lessons": [
+      17,
+      18
+    ],
+    "sections": [
+      {
+        "title": "【1】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "胃・腹(部)",
+            "answers": [
+              "stomach"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "食欲",
+            "answers": [
+              "appetite"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "喉",
+            "answers": [
+              "throat"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "神話",
+            "answers": [
+              "myth",
+              "mythology"
+            ],
+            "options": null,
+            "note": "mythology も可"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【2】次の語の定義として最も合うものを選びなさい。",
+        "questions": [
+          {
+            "prompt": "antibiotics",
+            "answers": [
+              "a medicine that fights bacteria and helps cure infections"
+            ],
+            "options": null,
+            "note": "抗生物質：ばい菌と戦い、感染症を治す薬"
+          },
+          {
+            "prompt": "distress",
+            "answers": [
+              "a strong feeling of sadness, worry, or pain"
+            ],
+            "options": null,
+            "note": "苦悩：悲しみや心配、痛みの強い感情"
+          },
+          {
+            "prompt": "prescription",
+            "answers": [
+              "a piece of paper from a doctor that tells you what medicine to take"
+            ],
+            "options": null,
+            "note": "処方箋：医者からもらう薬の指示が書かれた紙"
+          },
+          {
+            "prompt": "remedy",
+            "answers": [
+              "something that helps fix a problem, especially a health problem"
+            ],
+            "options": null,
+            "note": "治療、薬：健康の問題などを治すのに役立つもの"
+          },
+          {
+            "prompt": "symptom",
+            "answers": [
+              "a sign that shows you have an illness, like a fever or cough"
+            ],
+            "options": null,
+            "note": "症状：熱や咳のような病気のサイン"
+          },
+          {
+            "prompt": "tale",
+            "answers": [
+              "a story, especially one that is exciting or imaginary"
+            ],
+            "options": null,
+            "note": "話、物語：特に面白くて想像の話"
+          }
+        ],
+        "bank": [
+          "a story, especially one that is exciting or imaginary",
+          "a medicine that fights bacteria and helps cure infections",
+          "a piece of paper from a doctor that tells you what medicine to take",
+          "something that helps fix a problem, especially a health problem",
+          "a sign that shows you have an illness, like a fever or cough",
+          "a strong feeling of sadness, worry, or pain"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【3】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The tattoo on her arm is （　　　） marked and cannot be removed easily.",
+            "answers": [
+              "permanently"
+            ],
+            "options": null,
+            "note": "彼女の腕のタトゥーは永久に刻まれていて、簡単には消せません。"
+          },
+          {
+            "prompt": "The soil near the river is very （　　　）, so only certain plants can grow there.",
+            "answers": [
+              "acid"
+            ],
+            "options": null,
+            "note": "川の近くの土はとても酸性なので、限られた植物しか育ちません。"
+          },
+          {
+            "prompt": "He looked （　　　） after hearing the bad news from his parents.",
+            "answers": [
+              "upset"
+            ],
+            "options": null,
+            "note": "彼は両親からの悪い知らせを聞いて、動揺しているように見えました。"
+          },
+          {
+            "prompt": "（　　　） her injury, she managed to finish the race.",
+            "answers": [
+              "despite"
+            ],
+            "options": null,
+            "note": "けがをしていたにもかかわらず、彼女はレースを完走しました。"
+          },
+          {
+            "prompt": "I don’t know how, but （　　　）, we found our way back.",
+            "answers": [
+              "somehow"
+            ],
+            "options": null,
+            "note": "どうやってかは分かりませんが、なんとかして私たちは戻る道を見つけました。"
+          },
+          {
+            "prompt": "My throat feels （　　　）, so I might be catching a cold.",
+            "answers": [
+              "sore"
+            ],
+            "options": null,
+            "note": "喉が痛い感じがするので、風邪をひいているかもしれません。"
+          }
+        ],
+        "bank": [
+          "acid",
+          "despite",
+          "extremely",
+          "folk",
+          "permanently",
+          "somehow",
+          "sore",
+          "upset"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【4】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The nurse tried to （　　　） the child before giving him the vaccine.",
+            "answers": [
+              "reassure"
+            ],
+            "options": null,
+            "note": "看護師は子どもにワクチンを打つ前に安心させようとしました。"
+          },
+          {
+            "prompt": "These drinks （　　　） a lot of sugar, so don’t drink too much.",
+            "answers": [
+              "contain"
+            ],
+            "options": null,
+            "note": "これらの飲み物にはたくさんの砂糖が含まれているので、飲みすぎないでください。"
+          },
+          {
+            "prompt": "After the holiday season, the number of visitors will （　　　） sharply.",
+            "answers": [
+              "decline"
+            ],
+            "options": null,
+            "note": "休暇シーズンの後、訪問者の数は急激に減少するでしょう。"
+          },
+          {
+            "prompt": "The new policy will positively （　　　） the environment.",
+            "answers": [
+              "affect"
+            ],
+            "options": null,
+            "note": "新しい政策は環境に良い影響を与えるでしょう。"
+          },
+          {
+            "prompt": "He couldn’t （　　　） the heavy meal and felt sick afterward.",
+            "answers": [
+              "digest"
+            ],
+            "options": null,
+            "note": "彼は重い食事を消化できず、その後気分が悪くなりました。"
+          },
+          {
+            "prompt": "Loud noises can （　　　） with my studying.",
+            "answers": [
+              "interfere"
+            ],
+            "options": null,
+            "note": "大きな音は私の勉強の邪魔をすることがあります。※自動詞"
+          },
+          {
+            "prompt": "If she’s sleeping, don’t （　　　） her.",
+            "answers": [
+              "disturb"
+            ],
+            "options": null,
+            "note": "彼女が寝ているなら、邪魔しないでください。※他動詞"
+          }
+        ],
+        "bank": [
+          "affect",
+          "contain",
+          "decline",
+          "digest",
+          "disturb",
+          "interfere",
+          "reassure"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "lessons": [
+      19,
+      20
+    ],
+    "sections": [
+      {
+        "title": "【1】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "科学技術",
+            "answers": [
+              "technology"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "地震",
+            "answers": [
+              "earthquake"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【2】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The heart has an important （　　　） in sending blood through the body.",
+            "answers": [
+              "function"
+            ],
+            "options": [
+              "declaration",
+              "function",
+              "organ",
+              "output"
+            ],
+            "note": "心臓は体に血液を送るうえで重要な機能を持っている。"
+          },
+          {
+            "prompt": "The doctor looked at the damaged （　　　） under a microscope.",
+            "answers": [
+              "tissue"
+            ],
+            "options": [
+              "frame",
+              "motion",
+              "tissue",
+              "command"
+            ],
+            "note": "医者は壊れた組織を顕微鏡で調べた。"
+          },
+          {
+            "prompt": "The detective found a small （　　　） that helped solve the mystery.",
+            "answers": [
+              "clue"
+            ],
+            "options": [
+              "clue",
+              "movement",
+              "signal",
+              "trigger"
+            ],
+            "note": "探偵はその謎を解くのに役立つ小さな手がかりを見つけた。"
+          },
+          {
+            "prompt": "There was a big （　　　） between two cars at the intersection.",
+            "answers": [
+              "collision"
+            ],
+            "options": [
+              "collision",
+              "extinction",
+              "explosion",
+              "manipulation"
+            ],
+            "note": "交差点で2台の車が大きく衝突した。"
+          },
+          {
+            "prompt": "He studies at an international （　　　） that supports students from many countries.",
+            "answers": [
+              "institution"
+            ],
+            "options": [
+              "cortex",
+              "institution",
+              "laboratory",
+              "tribe"
+            ],
+            "note": "彼は多くの国の学生を支援する国際的な機関で学んでいる。"
+          },
+          {
+            "prompt": "People should not be judged by their （　　　）, but by their character.",
+            "answers": [
+              "ethnicity"
+            ],
+            "options": [
+              "devotion",
+              "ethnicity",
+              "texture",
+              "nerve"
+            ],
+            "note": "人は民族性で判断されるべきではなく、人柄で判断されるべきだ。"
+          },
+          {
+            "prompt": "The workers went deep into the （　　　） to look for gold.",
+            "answers": [
+              "mine"
+            ],
+            "options": [
+              "chamber",
+              "hut",
+              "mine",
+              "neuron"
+            ],
+            "note": "作業員たちは金を探すために深く鉱山に入った。"
+          },
+          {
+            "prompt": "The medical （　　　） for this surgery takes about three hours.",
+            "answers": [
+              "procedure"
+            ],
+            "options": [
+              "aviation",
+              "cue",
+              "degree",
+              "procedure"
+            ],
+            "note": "この手術の処置（手順）には約3時間かかる。"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【3】空欄に入る語を選択肢より選びなさい。文頭も小文字である。",
+        "questions": [
+          {
+            "prompt": "These shoes are far （　　　） to those in quality.",
+            "answers": [
+              "superior"
+            ],
+            "options": null,
+            "note": "これらの靴は品質の面であちらのものよりはるかに優れています。"
+          },
+          {
+            "prompt": "（　　　）, I don’t think that plan will work.",
+            "answers": [
+              "Frankly"
+            ],
+            "options": null,
+            "note": "率直に言うと、その計画はうまくいかないと思います。"
+          },
+          {
+            "prompt": "A （　　　） storm hit the city last night.",
+            "answers": [
+              "fierce"
+            ],
+            "options": null,
+            "note": "激しい嵐が昨夜その町を襲いました。"
+          },
+          {
+            "prompt": "The meeting started at 10:00 （　　　）.",
+            "answers": [
+              "precisely"
+            ],
+            "options": null,
+            "note": "会議は10時ちょうどに始まりました。"
+          },
+          {
+            "prompt": "He made a fairly （　　　） map of the way to his home.",
+            "answers": [
+              "accurate"
+            ],
+            "options": null,
+            "note": "彼は自宅までのかなり正確な地図を作りました。"
+          },
+          {
+            "prompt": "There were （　　　） 25 people at the meeting.",
+            "answers": [
+              "approximately"
+            ],
+            "options": null,
+            "note": "その会議にはおよそ25人が出席していました。"
+          }
+        ],
+        "bank": [
+          "accurate",
+          "approximately",
+          "fierce",
+          "frankly",
+          "precisely",
+          "superior"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【4】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "Scientists often （　　　） research to find new cures.",
+            "answers": [
+              "conduct"
+            ],
+            "options": null,
+            "note": "科学者たちは新しい治療法を見つけるために研究を行うことがよくあります。"
+          },
+          {
+            "prompt": "We need to （　　　） a plan that works for everyone.",
+            "answers": [
+              "devise"
+            ],
+            "options": null,
+            "note": "私たちは全員にとってうまくいく計画を考え出す必要があります。"
+          },
+          {
+            "prompt": "Some people （　　　） their lives to helping others.",
+            "answers": [
+              "devote"
+            ],
+            "options": null,
+            "note": "他人を助けることに人生をささげる人もいます。"
+          },
+          {
+            "prompt": "Please （　　　） from talking during the exam.",
+            "answers": [
+              "refrain"
+            ],
+            "options": null,
+            "note": "試験中に話すのは控えてください。"
+          },
+          {
+            "prompt": "Be careful not to （　　　） your head on the low ceiling.",
+            "answers": [
+              "bump"
+            ],
+            "options": null,
+            "note": "低い天井に頭をぶつけないように気をつけてください。"
+          },
+          {
+            "prompt": "Do not （　　　） your skin to strong sunlight for too long.",
+            "answers": [
+              "expose"
+            ],
+            "options": null,
+            "note": "肌を強い日差しに長時間さらさないでください。"
+          }
+        ],
+        "bank": [
+          "bump",
+          "conduct",
+          "devise",
+          "devote",
+          "expose",
+          "refrain"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "lessons": [
+      31,
+      32
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。 頭文字の指定がある場合も単語全体を入力。",
+        "questions": [
+          {
+            "prompt": "水素",
+            "answers": [
+              "hydrogen"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "論文 (t)",
+            "answers": [
+              "thesis"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "奨学金",
+            "answers": [
+              "scholarship"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "医師 (p)",
+            "answers": [
+              "physician"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】空欄に入る語を選択肢より選びなさい。必要に応じ、形を変えること。",
+        "questions": [
+          {
+            "prompt": "We may （　　　） some problems during the project.",
+            "answers": [
+              "encounter"
+            ],
+            "options": null,
+            "note": "プロジェクトの途中でいくつかの問題に直面するかもしれません。"
+          },
+          {
+            "prompt": "It took me a while to （　　　） the main idea of the article.",
+            "answers": [
+              "grasp"
+            ],
+            "options": null,
+            "note": "その記事の主な内容を理解するのにしばらくかかりました。"
+          },
+          {
+            "prompt": "Hailey worked hard to （　　　） her dream of becoming a doctor.",
+            "answers": [
+              "fulfill"
+            ],
+            "options": null,
+            "note": "ヘイリーは医者になるという夢を実現するために一生懸命働きました。"
+          },
+          {
+            "prompt": "They had to （　　　） the concert because of heavy rain.",
+            "answers": [
+              "postpone"
+            ],
+            "options": null,
+            "note": "大雨のため、彼らはコンサートを延期しなければなりませんでした。"
+          },
+          {
+            "prompt": "Ryan tried to （　　　） into the house without making a sound.",
+            "answers": [
+              "sneak"
+            ],
+            "options": null,
+            "note": "ライアンは音を立てずに家にこっそり入ろうとしました。"
+          },
+          {
+            "prompt": "Luke felt （　　　） when his friends laughed loudly at him in public.",
+            "answers": [
+              "humiliated"
+            ],
+            "options": null,
+            "note": "ルークは友達が人前で自分を大声で笑ったとき、屈辱を感じた。"
+          }
+        ],
+        "bank": [
+          "adore",
+          "encounter",
+          "fulfill",
+          "grasp",
+          "humiliate",
+          "postpone",
+          "sneak"
+        ],
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The power went out when the storm damaged the electric （　　　）.",
+            "answers": [
+              "grid"
+            ],
+            "options": [
+              "block",
+              "grid",
+              "physics",
+              "worship"
+            ],
+            "note": "嵐で電力網が壊れたとき、停電になりました。"
+          },
+          {
+            "prompt": "Trust is a key （　　　） in any good relationship.",
+            "answers": [
+              "element"
+            ],
+            "options": [
+              "applause",
+              "autobiography",
+              "breakthrough",
+              "element"
+            ],
+            "note": "信頼は、どんな良い関係にも欠かせない要素です。"
+          },
+          {
+            "prompt": "Sarah （　　　） in her new job, taking on more responsibility every month.",
+            "answers": [
+              "thrived"
+            ],
+            "options": [
+              "embraced",
+              "earned",
+              "stared",
+              "thrived"
+            ],
+            "note": "サラは新しい仕事で成功し、毎月より多くの責任を引き受けていった。"
+          },
+          {
+            "prompt": "New safety （　　　） were introduced after the accident.",
+            "answers": [
+              "regulations"
+            ],
+            "options": [
+              "advances",
+              "radiations",
+              "regulations",
+              "witnesses"
+            ],
+            "note": "事故の後、新しい安全規則が導入されました。"
+          },
+          {
+            "prompt": "The school has a special program for （　　　） students.",
+            "answers": [
+              "gifted"
+            ],
+            "options": [
+              "cosmic",
+              "fossil",
+              "gifted",
+              "later"
+            ],
+            "note": "その学校には才能のある生徒向けの特別プログラムがあります。"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に適切な前置詞を入れなさい。",
+        "questions": [
+          {
+            "prompt": "Allison was satisfied （　　　） the results of her exam.",
+            "answers": [
+              "with"
+            ],
+            "options": null,
+            "note": "アリソンは試験の結果に満足していました。"
+          },
+          {
+            "prompt": "The new school building is equipped （　　　） modern science labs.",
+            "answers": [
+              "with"
+            ],
+            "options": null,
+            "note": "新しい校舎には最新の理科室が備えられています。"
+          },
+          {
+            "prompt": "Please book your tickets （　　　） advance to avoid disappointment.",
+            "answers": [
+              "in"
+            ],
+            "options": null,
+            "note": "がっかりしないように、チケットは前もって予約してください。"
+          },
+          {
+            "prompt": "The police are investigating the man in relation （　　　） the robbery.",
+            "answers": [
+              "to"
+            ],
+            "options": null,
+            "note": "警察はその男を強盗事件に関連して捜査しています。"
+          },
+          {
+            "prompt": "He could tell something was wrong （　　　） a glance.",
+            "answers": [
+              "at"
+            ],
+            "options": null,
+            "note": "彼は一目で何かがおかしいと気づきました。"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "lessons": [
+      33,
+      34
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "意図",
+            "answers": [
+              "intention"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "意見 (o)",
+            "answers": [
+              "opinion"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "観点, 見通し (p)",
+            "answers": [
+              "perspective"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "民主主義",
+            "answers": [
+              "democracy"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】空欄に入る語を選択肢より選びなさい。必要に応じ、形を変えること。",
+        "questions": [
+          {
+            "prompt": "The lawyer tried to （ ） his client in court.",
+            "answers": [
+              "defend"
+            ],
+            "options": null,
+            "note": "弁護士は法廷で依頼人を守ろうとした。"
+          },
+          {
+            "prompt": "The driver had to （ ） his car after it stopped working in the middle of the desert.",
+            "answers": [
+              "abandon"
+            ],
+            "options": null,
+            "note": "運転手は砂漠の真ん中で車が動かなくなったため、車を置き去りにせざるを得なかった。"
+          },
+          {
+            "prompt": "Many students find it difficult to （ ） with pressure before exams.",
+            "answers": [
+              "cope"
+            ],
+            "options": null,
+            "note": "多くの学生は試験前のプレッシャーに対処するのが難しいと感じている。"
+          },
+          {
+            "prompt": "He bent down and （ ） the answer so that only his classmate could hear.",
+            "answers": [
+              "whispered"
+            ],
+            "options": null,
+            "note": "彼は身をかがめて、答えを同級生にだけ聞こえるようにささやいた。"
+          },
+          {
+            "prompt": "She decided to （ ） the phone call because she was busy with her homework.",
+            "answers": [
+              "ignore"
+            ],
+            "options": null,
+            "note": "彼女は宿題で忙しかったので、その電話を無視することにした。"
+          },
+          {
+            "prompt": "We got （ ） in the elevator for almost twenty minutes.",
+            "answers": [
+              "stuck"
+            ],
+            "options": null,
+            "note": "私たちはエレベーターに約20分間閉じ込められてしまった。"
+          }
+        ],
+        "bank": [
+          "stick",
+          "cope",
+          "ignore",
+          "abandon",
+          "defend",
+          "whisper"
+        ],
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "He sometimes says （ ） things that hurt other people’s feelings.",
+            "answers": [
+              "nasty"
+            ],
+            "options": [
+              "delicate",
+              "calm",
+              "stressful",
+              "nasty"
+            ],
+            "note": "彼はときどき、人の気持ちを傷つけるいやなことを言う。"
+          },
+          {
+            "prompt": "The city decided to （ ） the old castle to make it look beautiful again.",
+            "answers": [
+              "restore"
+            ],
+            "options": [
+              "restore",
+              "disapprove",
+              "neglect",
+              "cite"
+            ],
+            "note": "その町は古い城を修復して、再び美しく見えるようにすることを決めた。"
+          },
+          {
+            "prompt": "Without the vaccine, young children can be （ ） to many diseases.",
+            "answers": [
+              "vulnerable"
+            ],
+            "options": [
+              "vulnerable",
+              "famous",
+              "prospective",
+              "random"
+            ],
+            "note": "ワクチンがなければ、小さな子どもたちは多くの病気にかかりやすい。"
+          },
+          {
+            "prompt": "Children are often more （ ） than adults and recover quickly from sickness.",
+            "answers": [
+              "resilient"
+            ],
+            "options": [
+              "major",
+              "cruel",
+              "diverse",
+              "resilient"
+            ],
+            "note": "子どもは大人より回復力があり、病気からすぐに立ち直ることが多い。"
+          },
+          {
+            "prompt": "A good leader should never （ ） power for personal benefit.",
+            "answers": [
+              "abuse"
+            ],
+            "options": [
+              "inject",
+              "abuse",
+              "demonstrate",
+              "disapprove"
+            ],
+            "note": "優れた指導者は、自分の利益のために権力を乱用してはならない。"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に適切な前置詞を入れなさい。",
+        "questions": [
+          {
+            "prompt": "We have to deal （ ） this problem before it gets worse.",
+            "answers": [
+              "with"
+            ],
+            "options": null,
+            "note": "この問題が悪化する前に対処しなければならない。"
+          },
+          {
+            "prompt": "After the test, students were asked to reflect （ ） their mistakes.",
+            "answers": [
+              "on"
+            ],
+            "options": null,
+            "note": "テストの後、生徒たちは自分の間違いを振り返るよう求められた。"
+          },
+          {
+            "prompt": "She is capable （ ） solving difficult math problems.",
+            "answers": [
+              "of"
+            ],
+            "options": null,
+            "note": "彼女は難しい数学の問題を解く力がある。"
+          },
+          {
+            "prompt": "The campaign is aimed （ ） raising money for poor children.",
+            "answers": [
+              "at"
+            ],
+            "options": null,
+            "note": "そのキャンペーンは、貧しい子どもたちのためにお金を集めることを目的としている。"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "lessons": [
+      35
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "問題 (i)",
+            "answers": [
+              "issue"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "自殺",
+            "answers": [
+              "suicide"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "端, ふち",
+            "answers": [
+              "edge"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "均衡, 調和 (b)",
+            "answers": [
+              "balance"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】空欄に入る語を選択肢より選びなさい。必要に応じ、形を変えること。",
+        "questions": [
+          {
+            "prompt": "Some older boys used to （ ） Alex during lunch breaks.",
+            "answers": [
+              "bully"
+            ],
+            "options": null,
+            "note": "何人かの年上の男子たちが昼休みにアレックスをいじめていました。"
+          },
+          {
+            "prompt": "The government needs to （ ） the growing gap between rich and poor.",
+            "answers": [
+              "address"
+            ],
+            "options": null,
+            "note": "政府は貧富の格差の拡大に取り組む必要があります。"
+          },
+          {
+            "prompt": "Mr. Lee forgot to （ ） the file to his email.",
+            "answers": [
+              "attach"
+            ],
+            "options": null,
+            "note": "リーさんはメールにファイルを添付し忘れました。"
+          },
+          {
+            "prompt": "Lisa strongly （ ） to the decision to close the library early.",
+            "answers": [
+              "objected"
+            ],
+            "options": null,
+            "note": "リサは図書館を早く閉めるという決定に強く反対しました。"
+          },
+          {
+            "prompt": "Dr. Wilson （ ） that more research was needed.",
+            "answers": [
+              "concluded"
+            ],
+            "options": null,
+            "note": "ウィルソン博士は、さらなる研究が必要だと結論づけました。"
+          },
+          {
+            "prompt": "The teacher carefully （ ） how the students reacted to the new activity.",
+            "answers": [
+              "observed"
+            ],
+            "options": null,
+            "note": "その先生は生徒たちが新しい活動にどう反応するかを注意深く観察しました。"
+          }
+        ],
+        "bank": [
+          "address",
+          "attach",
+          "bully",
+          "conclude",
+          "object",
+          "observe"
+        ],
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "Emma discovered that she is a （ ） of a famous explorer.",
+            "answers": [
+              "descendant"
+            ],
+            "options": [
+              "commitment",
+              "descendant",
+              "recipient",
+              "tip"
+            ],
+            "note": "エマは有名な探検家の子孫であることを発見しました。"
+          },
+          {
+            "prompt": "The police officer was sent to （ ） the cause of the fire.",
+            "answers": [
+              "investigate"
+            ],
+            "options": [
+              "attack",
+              "commit",
+              "insert",
+              "investigate"
+            ],
+            "note": "警察官が火事の原因を調査するために派遣されました。"
+          },
+          {
+            "prompt": "Mr. Brown gave a （　　　） punishment to the students who cheated.",
+            "answers": [
+              "harsh"
+            ],
+            "options": [
+              "active",
+              "harsh",
+              "firm",
+              "rigid"
+            ],
+            "note": "ブラウン先生はカンニングをした生徒たちに厳しい罰を与えました。"
+          },
+          {
+            "prompt": "The journalist hoped her article would （ ） light on the hidden truth.",
+            "answers": [
+              "shed"
+            ],
+            "options": [
+              "invade",
+              "center",
+              "shed",
+              "pitch"
+            ],
+            "note": "その記者は自分の記事が隠された真実に光を当てることを願っていました。"
+          },
+          {
+            "prompt": "The engineer suggested a more （ ） solution to the problem.",
+            "answers": [
+              "practical"
+            ],
+            "options": [
+              "inactive",
+              "practical",
+              "strict",
+              "tough"
+            ],
+            "note": "その技術者はもっと実用的な解決策を提案しました。"
+          },
+          {
+            "prompt": "Sophie was asked to （ ） the main points of the article.",
+            "answers": [
+              "summarize"
+            ],
+            "options": [
+              "cast",
+              "restrict",
+              "summarize",
+              "threaten"
+            ],
+            "note": "ソフィーは記事の主なポイントを要約するように頼まれました。"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【４】下線部の文脈に合った日本語を選びなさい。",
+        "questions": [
+          {
+            "prompt": "Lions often protect their offspring from other animals.",
+            "answers": [
+              "子ども"
+            ],
+            "options": [
+              "子ども",
+              "祖先",
+              "仲間",
+              "獲物"
+            ],
+            "note": "ライオンは他の動物から自分の子どもを守ることがよくあります。",
+            "focus": "offspring"
+          },
+          {
+            "prompt": "Kenji submitted his first article to an academic journal last week.",
+            "answers": [
+              "論文"
+            ],
+            "options": [
+              "論文",
+              "契約書",
+              "履歴書",
+              "領収書"
+            ],
+            "note": "ケンジは先週、初めての論文を学術誌に提出しました。",
+            "focus": "article"
+          },
+          {
+            "prompt": "The city gave a commission to a designer to create a new logo.",
+            "answers": [
+              "依頼"
+            ],
+            "options": [
+              "依頼",
+              "警告",
+              "許可",
+              "苦情"
+            ],
+            "note": "市は新しいロゴを作るようデザイナーに依頼しました。",
+            "focus": "commission"
+          },
+          {
+            "prompt": "Ayaka decided to tackle the problem by herself.",
+            "answers": [
+              "取り組む"
+            ],
+            "options": [
+              "取り組む",
+              "避ける",
+              "先送りする",
+              "隠す"
+            ],
+            "note": "アヤカはその問題に自分で取り組むことにしました。",
+            "focus": "tackle"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "lessons": [
+      36,
+      37
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "候補者",
+            "answers": [
+              "candidate"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "（社会的）運動 (c)",
+            "answers": [
+              "campaign"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "（州）知事",
+            "answers": [
+              "governor"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "印象 (imageではない)",
+            "answers": [
+              "impression"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】次の語の定義を下から選びなさい。",
+        "questions": [
+          {
+            "prompt": "opponent",
+            "answers": [
+              "someone who you try to defeat in a competition, game, fight, or argument"
+            ],
+            "options": null,
+            "note": "対戦相手"
+          },
+          {
+            "prompt": "entrepreneur",
+            "answers": [
+              "someone who starts their own business, especially when this involves risks"
+            ],
+            "options": null,
+            "note": "起業家"
+          },
+          {
+            "prompt": "advocate",
+            "answers": [
+              "someone who publicly supports someone or something"
+            ],
+            "options": null,
+            "note": "支持者"
+          },
+          {
+            "prompt": "celebrity",
+            "answers": [
+              "someone who is very well known by many people, usually because of their work in entertainment, sports, or the media."
+            ],
+            "options": null,
+            "note": "有名人"
+          }
+        ],
+        "bank": [
+          "someone who starts their own business, especially when this involves risks",
+          "someone who you try to defeat in a competition, game, fight, or argument",
+          "someone who is very well known by many people, usually because of their work in entertainment, sports, or the media.",
+          "someone who publicly supports someone or something"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。必要に応じ、形を変えること。",
+        "questions": [
+          {
+            "prompt": "He （ ） help from a doctor to relieve his headache.",
+            "answers": [
+              "sought"
+            ],
+            "options": null,
+            "note": "彼は頭痛を和らげるために医者の助けを求めた。"
+          },
+          {
+            "prompt": "Many tourists were （ ） by the shop owner, who sold them fake souvenirs at a high price.",
+            "answers": [
+              "deceived"
+            ],
+            "options": null,
+            "note": "多くの旅行者は店主にだまされ、高値で偽物のお土産を買わされた。"
+          },
+          {
+            "prompt": "I （ ） to a monthly science magazine.",
+            "answers": [
+              "subscribe"
+            ],
+            "options": null,
+            "note": "私は月刊の科学雑誌を購読している。"
+          },
+          {
+            "prompt": "She was （ ） about the schedule change and went to the wrong classroom.",
+            "answers": [
+              "confused"
+            ],
+            "options": null,
+            "note": "彼女は時間割の変更に混乱して、間違った教室に行ってしまった。"
+          },
+          {
+            "prompt": "Many shops （ ） their products online these days.",
+            "answers": [
+              "advertise"
+            ],
+            "options": null,
+            "note": "最近では多くの店が商品をオンラインで宣伝している。"
+          },
+          {
+            "prompt": "The guide may （ ） tourists if the map is not correct.",
+            "answers": [
+              "mislead"
+            ],
+            "options": null,
+            "note": "地図が正しくなければ、そのガイドは観光客を誤解させるかもしれない。"
+          }
+        ],
+        "bank": [
+          "confuse",
+          "seek",
+          "subscribe",
+          "mislead",
+          "deceive",
+          "advertise"
+        ],
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "She （ ） left her phone at home to enjoy a quiet day.",
+            "answers": [
+              "deliberately"
+            ],
+            "options": [
+              "subsequently",
+              "consequently",
+              "deliberately",
+              "technically"
+            ],
+            "note": "彼女は静かな一日を楽しむために、わざとスマホを家に置いてきた。"
+          },
+          {
+            "prompt": "The doctors said he was suffering from a （ ） disease that could not be cured.",
+            "answers": [
+              "terminal"
+            ],
+            "options": [
+              "illegal",
+              "honest",
+              "terminal",
+              "commercial"
+            ],
+            "note": "医者たちは、彼が治療できない末期の病気にかかっていると言った。"
+          },
+          {
+            "prompt": "Don’t （ ） the story — just tell me what really happened.",
+            "answers": [
+              "exaggerate"
+            ],
+            "options": [
+              "purchase",
+              "subscribe",
+              "justify",
+              "exaggerate"
+            ],
+            "note": "話を大げさにするな。本当に起こったことだけを教えて。"
+          },
+          {
+            "prompt": "The news article was not completely （ ） because it included the writer’s opinions.",
+            "answers": [
+              "factual"
+            ],
+            "options": [
+              "factual",
+              "honest",
+              "innocent",
+              "likely"
+            ],
+            "note": "そのニュース記事は記者の意見が含まれていたので、完全に事実に基づいたものではなかった。"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "lessons": [
+      38,
+      39
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "対立, 紛争 (c)",
+            "answers": [
+              "conflict"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "＜書類などへの＞署名",
+            "answers": [
+              "signature"
+            ],
+            "options": null,
+            "note": "※ sign【動】～に署名する　【名】標識・合図・兆候"
+          },
+          {
+            "prompt": "調理法, 秘訣",
+            "answers": [
+              "recipe"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "協力",
+            "answers": [
+              "cooperation"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "",
+            "answers": [
+              "spread"
+            ],
+            "options": null,
+            "note": "オンラインで読むニュースには注意することが大切です。フェイクニュースはすぐに広まり、混乱を引き起こすことがあります。"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "contradict"
+            ],
+            "options": null,
+            "note": "これらの話は本当の情報と矛盾することもあります。"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "identify"
+            ],
+            "options": null,
+            "note": "フェイクニュースを信じないようにするには、その出所を確認するようにしましょう。"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "assess"
+            ],
+            "options": null,
+            "note": "ニュースが意味をなすかどうかを評価するのも役立ちます。"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "appeal"
+            ],
+            "options": null,
+            "note": "また、それは事実よりも感情に訴えていませんか？インターネット上のすべてが真実とは限らないのです。"
+          }
+        ],
+        "bank": [
+          "assess",
+          "appeal",
+          "contradict",
+          "identify",
+          "spread"
+        ],
+        "mode": "select",
+        "passage": "It is important to be careful about the news you read online. Fake news can {{1}} quickly and cause confusion. Sometimes, these stories {{2}} real information. To avoid believing fake news, try to {{3}} the source. It's helpful to {{4}} whether the news makes sense. Also, does it {{5}} to emotions rather than facts? Remember, not everything on the internet is true."
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "（ ） to his friends’ advice, Michael decided to study abroad in a small town.",
+            "answers": [
+              "Contrary"
+            ],
+            "options": [
+              "Contrary",
+              "Contradictory",
+              "Rational",
+              "Responsible"
+            ],
+            "note": "友人たちの助言に反して、マイケルは小さな町に留学することを決めた。"
+          },
+          {
+            "prompt": "Dr. Smith explained that testing products on animals is not an （　　　） choice.",
+            "answers": [
+              "ethical"
+            ],
+            "options": [
+              "academic",
+              "ethical",
+              "identical",
+              "responsive"
+            ],
+            "note": "スミス博士は、製品を動物で実験するのは倫理的な選択ではないと説明した。"
+          },
+          {
+            "prompt": "Tom’s story was （ ） true, yet nobody believed him.",
+            "answers": [
+              "seemingly"
+            ],
+            "options": [
+              "currently",
+              "morally",
+              "seemingly",
+              "surprisingly"
+            ],
+            "note": "トムの話は一見本当らしかったが、誰も信じなかった。"
+          },
+          {
+            "prompt": "The company （ ） its product from the market after complaints.",
+            "answers": [
+              "withdrew"
+            ],
+            "options": [
+              "acknowledged",
+              "designed",
+              "prolonged",
+              "withdrew"
+            ],
+            "note": "その会社は苦情の後、その製品を市場から撤退させた。"
+          },
+          {
+            "prompt": "Smoking was John’s only （ ）, though he lived a healthy life otherwise.",
+            "answers": [
+              "vice"
+            ],
+            "options": [
+              "criticism",
+              "paradox",
+              "vice",
+              "virtue"
+            ],
+            "note": "ジョンの唯一の悪習は喫煙で、それ以外は健康的な生活を送っていた。"
+          },
+          {
+            "prompt": "The （ ） was that Anna, who hated cooking, became a famous chef.",
+            "answers": [
+              "irony"
+            ],
+            "options": [
+              "argument",
+              "dilemma",
+              "cuisine",
+              "irony"
+            ],
+            "note": "皮肉なことに、料理が大嫌いだったアンナが有名なシェフになった。"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に適切な前置詞又は副詞を入れなさい。",
+        "questions": [
+          {
+            "prompt": "The flight was delayed due （ ） heavy rain.",
+            "answers": [
+              "to"
+            ],
+            "options": null,
+            "note": "その便は大雨のため遅れた。"
+          },
+          {
+            "prompt": "The police accused John （ ） stealing a bicycle.",
+            "answers": [
+              "of"
+            ],
+            "options": null,
+            "note": "警察はジョンを自転車を盗んだとして告発した。"
+          },
+          {
+            "prompt": "Lisa blamed Tom （ ） breaking her phone.",
+            "answers": [
+              "for"
+            ],
+            "options": null,
+            "note": "リサはトムが携帯を壊したことでトムを責めた。"
+          },
+          {
+            "prompt": "The heavy snow prevented students （ ） going to school.",
+            "answers": [
+              "from"
+            ],
+            "options": null,
+            "note": "大雪のため、生徒たちは学校に行けなかった。"
+          },
+          {
+            "prompt": "Instead of beating （ ） the bush, Mark told the truth.",
+            "answers": [
+              "around",
+              "about"
+            ],
+            "options": null,
+            "note": "回りくどい言い方をせず、マークは真実を話した。"
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "lessons": [
+      40,
+      41
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "炭素",
+            "answers": [
+              "carbon"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "温度、気温",
+            "answers": [
+              "temperature"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "重荷、負担",
+            "answers": [
+              "burden"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "市民、国民",
+            "answers": [
+              "citizen"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】次の定義に当てはまる語を下から選びなさい。",
+        "questions": [
+          {
+            "prompt": "a detailed plan or new idea that is created to solve a problem or improve a situation （　　　）",
+            "answers": [
+              "initiative"
+            ],
+            "options": null,
+            "note": "問題を解決したり状況を改善したりするために作られた詳細な計画や新しい考え"
+          },
+          {
+            "prompt": "the way in which something is done （　　　）",
+            "answers": [
+              "manner"
+            ],
+            "options": null,
+            "note": "何かが行われるやり方"
+          },
+          {
+            "prompt": "a plan or system for doing or organizing something （　　　）",
+            "answers": [
+              "scheme"
+            ],
+            "options": null,
+            "note": "物事を行ったり整理したりするための計画や仕組み"
+          },
+          {
+            "prompt": "the part of your mind that tells you what is right or wrong （　　　）",
+            "answers": [
+              "conscience"
+            ],
+            "options": null,
+            "note": "正しいことと間違っていることを教えてくれる心の一部"
+          }
+        ],
+        "bank": [
+          "appointment",
+          "conscience",
+          "ecology",
+          "humidity",
+          "initiative",
+          "manner",
+          "scheme"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "I was not （　　　） of her presence.",
+            "answers": [
+              "conscious"
+            ],
+            "options": [
+              "anticipated",
+              "conscious",
+              "rural",
+              "via"
+            ],
+            "note": "私は彼女の存在に気づいていなかった。"
+          },
+          {
+            "prompt": "Tokyo is one of the most （　　　） cities in the world.",
+            "answers": [
+              "urban"
+            ],
+            "options": [
+              "excess",
+              "implemented",
+              "initial",
+              "urban"
+            ],
+            "note": "東京は世界で最も都市的な都市の一つです。"
+          },
+          {
+            "prompt": "The young soccer player looks （　　　） and may become a star in the future.",
+            "answers": [
+              "promising"
+            ],
+            "options": [
+              "aware",
+              "financial",
+              "improved",
+              "promising"
+            ],
+            "note": "その若いサッカー選手は将来スターになりそうな有望な人です。"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The teacher will （　　　） the students about the schedule change for tomorrow’s class.",
+            "answers": [
+              "inform"
+            ],
+            "options": null,
+            "note": "先生は生徒たちに明日の授業の予定変更を知らせるでしょう。"
+          },
+          {
+            "prompt": "The space agency will （　　　） their new rocket next month.",
+            "answers": [
+              "launch"
+            ],
+            "options": null,
+            "note": "宇宙局は来月、新しいロケットを打ち上げる予定です。"
+          },
+          {
+            "prompt": "Japan was one of the first countries to （　　　） this international agreement.",
+            "answers": [
+              "adopt"
+            ],
+            "options": null,
+            "note": "日本はこの国際協定を最初に採用した国の一つでした。"
+          },
+          {
+            "prompt": "The mayor will （　　　） this park as a cultural heritage site.",
+            "answers": [
+              "designate"
+            ],
+            "options": null,
+            "note": "市長はこの公園を文化遺産として指定する予定です。"
+          },
+          {
+            "prompt": "She will （　　　） to study harder after failing the exam.",
+            "answers": [
+              "pledge"
+            ],
+            "options": null,
+            "note": "彼女は試験に落ちたあと、もっと一生懸命勉強すると誓うでしょう。"
+          },
+          {
+            "prompt": "Good teachers try to （　　　） creativity in their students.",
+            "answers": [
+              "foster"
+            ],
+            "options": null,
+            "note": "良い教師は生徒の創造性を育てようとします。"
+          },
+          {
+            "prompt": "The towel can （　　　） a lot of water after a shower.",
+            "answers": [
+              "absorb"
+            ],
+            "options": null,
+            "note": "そのタオルはシャワーのあと多くの水を吸収できます。"
+          }
+        ],
+        "bank": [
+          "adopt",
+          "absorb",
+          "designate",
+          "foster",
+          "inform",
+          "launch",
+          "pledge"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "lessons": [
+      42,
+      43
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。ただし与えられた文字から始めること。 単語全体を入力。",
+        "questions": [
+          {
+            "prompt": "機会 (o)",
+            "answers": [
+              "opportunity"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "大気、雰囲気",
+            "answers": [
+              "atmosphere"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】 次の定義に当てはまる語を下から選びなさい。",
+        "questions": [
+          {
+            "prompt": "money that you receive from lending or investing （　　　）",
+            "answers": [
+              "interest"
+            ],
+            "options": null,
+            "note": "お金を貸したり投資したりして得る利益（利子）"
+          },
+          {
+            "prompt": "an idea, belief, or opinion about something （　　　）",
+            "answers": [
+              "notion"
+            ],
+            "options": null,
+            "note": "何かについての考え、信念、意見"
+          },
+          {
+            "prompt": "the traditions, buildings, or works of art that are important to a country’s history and culture （　　　）",
+            "answers": [
+              "heritage"
+            ],
+            "options": null,
+            "note": "国の歴史や文化にとって重要な伝統・建物・芸術作品"
+          },
+          {
+            "prompt": "a close friend or country that helps and supports you in a fight or an effort （　　　）",
+            "answers": [
+              "ally"
+            ],
+            "options": null,
+            "note": "戦いや努力で助けてくれる親しい友人や国"
+          },
+          {
+            "prompt": "a formal agreement to be involved in or connected to something, especially work or a relationship （　　　）",
+            "answers": [
+              "engagement"
+            ],
+            "options": null,
+            "note": "仕事や関係などに関わる正式な約束・関係"
+          }
+        ],
+        "bank": [
+          "ally",
+          "engagement",
+          "heritage",
+          "interest",
+          "notion"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "",
+            "answers": [
+              "achieve"
+            ],
+            "options": null,
+            "note": "若い科学者は、クリーンで再生可能なエネルギーを生み出すという夢を達成するために昼夜努力した。"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "yield"
+            ],
+            "options": null,
+            "note": "数か月の努力の末、彼の研究はチームを驚かせる良い結果を生み出し始めた。"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "correspond"
+            ],
+            "options": null,
+            "note": "彼のデータは以前の理論と完全には一致しないことが分かり、その理由を探そうとした。"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "refer"
+            ],
+            "options": null,
+            "note": "報告書を書くとき、彼は自分の考えを裏付けるために以前の研究に言及することにした"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "polish"
+            ],
+            "options": null,
+            "note": "それを仕上げる前に、彼は文章やグラフを磨くのに何時間も費やした。"
+          },
+          {
+            "prompt": "",
+            "answers": [
+              "sustain"
+            ],
+            "options": null,
+            "note": "疲れていても、彼は科学への情熱を維持しようとした。"
+          }
+        ],
+        "bank": [
+          "achieve",
+          "correspond",
+          "polish",
+          "refer",
+          "regard",
+          "sustain",
+          "yield"
+        ],
+        "mode": "select",
+        "passage": "A young scientist worked day and night to {{1}} his dream of creating clean and renewable energy. At first, his experiments failed many times, but he never gave up. After months of effort, his research began to {{2}} positive results that surprised his team. He found that his data did not {{3}} perfectly with the previous theory, so he tried to find out why. When writing his report, he decided to {{4}} to earlier studies to support his ideas. Before finishing it, he spent hours in order to {{5}} his sentences and graphs. Even when he was tired, he tried to {{6}} his passion for science. Finally, his hard work paid off, and he became known among other scientists."
+      },
+      {
+        "title": "【４】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The cabin was small but very （　　　）, with warm lights and soft chairs.",
+            "answers": [
+              "cozy"
+            ],
+            "options": null,
+            "note": "その小屋は小さいが、暖かい明かりと柔らかい椅子でとても居心地がよかった。"
+          },
+          {
+            "prompt": "This medicine is （　　　） for treating the disease; you can’t recover without it.",
+            "answers": [
+              "indispensable"
+            ],
+            "options": null,
+            "note": "この薬はその病気を治すのに欠かせない。これなしでは回復できない。"
+          },
+          {
+            "prompt": "The law was made by the （　　　） government, not the local one.",
+            "answers": [
+              "federal"
+            ],
+            "options": null,
+            "note": "その法律は地方政府ではなく連邦政府によって制定された。"
+          },
+          {
+            "prompt": "Some people prefer （　　　） ideas, while others like new and creative ones.",
+            "answers": [
+              "conventional"
+            ],
+            "options": null,
+            "note": "伝統的な考えを好む人もいれば、新しく創造的な考えを好む人もいる。"
+          },
+          {
+            "prompt": "We must keep trying to reach our goal, （　　　） of what happens.",
+            "answers": [
+              "regardless"
+            ],
+            "options": null,
+            "note": "何が起ころうとも、目標に向かって努力し続けなければならない。"
+          }
+        ],
+        "bank": [
+          "conventional",
+          "cozy",
+          "federal",
+          "indispensable",
+          "loose",
+          "regardless"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "lessons": [
+      44,
+      45
+    ],
+    "sections": [
+      {
+        "title": "【１】次の定義に当てはまる語を下から選びなさい。",
+        "questions": [
+          {
+            "prompt": "a regular way of doing something that has become a habit （　　　）",
+            "answers": [
+              "practice"
+            ],
+            "options": null,
+            "note": "習慣になっている、定期的な行い"
+          },
+          {
+            "prompt": "the quality of being kind, honest, or morally good （　　　）",
+            "answers": [
+              "goodness"
+            ],
+            "options": null,
+            "note": "親切さ、正直さ、道徳的な善さ"
+          },
+          {
+            "prompt": "a great success or victory, especially after a struggle （　　　）",
+            "answers": [
+              "triumph"
+            ],
+            "options": null,
+            "note": "苦労の末に得た大きな成功や勝利"
+          },
+          {
+            "prompt": "the system of basic laws and principles by which a country is governed （　　　）",
+            "answers": [
+              "constitution"
+            ],
+            "options": null,
+            "note": "国を統治するための基本的な法や原則の体系（憲法）"
+          },
+          {
+            "prompt": "a hot, bright stream of burning gas that comes from something on fire （　　　）",
+            "answers": [
+              "flame"
+            ],
+            "options": null,
+            "note": "火から出る明るく熱い炎"
+          }
+        ],
+        "bank": [
+          "chance",
+          "constitution",
+          "flame",
+          "goodness",
+          "miracle",
+          "practice",
+          "triumph"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【２】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The teacher tried to （　　　） more group work into her lessons to make them enjoyable.",
+            "answers": [
+              "incorporate"
+            ],
+            "options": null,
+            "note": "先生は授業をより楽しくするために、より多くのグループ活動を取り入れようとした。"
+          },
+          {
+            "prompt": "The angry man began to （　　　） at the driver who almost hit him.",
+            "answers": [
+              "glare"
+            ],
+            "options": null,
+            "note": "その怒った男は、もう少しでぶつかりそうになった運転手をにらみつけた。"
+          },
+          {
+            "prompt": "Before the final match, the players gathered to （　　　） for their victory.",
+            "answers": [
+              "pray"
+            ],
+            "options": null,
+            "note": "決勝戦の前に、選手たちは勝利を祈るために集まった。"
+          },
+          {
+            "prompt": "You must learn to （　　　） your fear of failure if you want to grow stronger.",
+            "answers": [
+              "conquer"
+            ],
+            "options": null,
+            "note": "強くなりたいなら、失敗を恐れる気持ちを克服することを学ばなければならない"
+          },
+          {
+            "prompt": "Some people （　　　） to study in the morning rather than at night.",
+            "answers": [
+              "prefer"
+            ],
+            "options": null,
+            "note": "夜よりも朝に勉強することを好む人もいる。"
+          },
+          {
+            "prompt": "This painting was made to （　　　） peace and hope for the future.",
+            "answers": [
+              "represent"
+            ],
+            "options": null,
+            "note": "この絵は、平和と未来への希望を表すために描かれた。"
+          },
+          {
+            "prompt": "Many different cultures （　　　） the identity of our country.",
+            "answers": [
+              "compose"
+            ],
+            "options": null,
+            "note": "多様な文化が、私たちの国のアイデンティティを構成している。"
+          }
+        ],
+        "bank": [
+          "compose",
+          "conquer",
+          "glare",
+          "incorporate",
+          "pray",
+          "prefer",
+          "represent"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "After many years of fighting, the soldiers felt completely （　　　） when they lost their last battle.",
+            "answers": [
+              "defeated"
+            ],
+            "options": null,
+            "note": "何年もの戦いの末、最後の戦いに敗れた兵士たちは完全に打ちのめされたと感じた。"
+          },
+          {
+            "prompt": "The answer to the question was （　　　） to everyone in the class.",
+            "answers": [
+              "apparent"
+            ],
+            "options": null,
+            "note": "その質問の答えは、クラス全員にとって明らかだった。"
+          },
+          {
+            "prompt": "The student gave a/an （　　　） presentation that surprised even the teacher.",
+            "answers": [
+              "incredible"
+            ],
+            "options": null,
+            "note": "その生徒は、先生さえ驚かせるほど信じられないほど素晴らしい発表をした。"
+          },
+          {
+            "prompt": "Good communication is （　　　） for a strong relationship.",
+            "answers": [
+              "crucial"
+            ],
+            "options": null,
+            "note": "良いコミュニケーションは、強い関係を築くために非常に重要である。"
+          },
+          {
+            "prompt": "She is so （　　　） that she can solve difficult math problems in seconds.",
+            "answers": [
+              "bright"
+            ],
+            "options": null,
+            "note": "彼女はとても頭がよく、難しい数学の問題もすぐに解ける。"
+          },
+          {
+            "prompt": "The new school building was designed to make students feel （　　　） with nature.",
+            "answers": [
+              "integrated"
+            ],
+            "options": null,
+            "note": "新しい校舎は、生徒が自然と一体になれるように設計された。"
+          },
+          {
+            "prompt": "The white dove is （　　　） of peace all over the world.",
+            "answers": [
+              "symbolic"
+            ],
+            "options": null,
+            "note": "白いハトは、世界中で平和の象徴とされている。"
+          }
+        ],
+        "bank": [
+          "apparent",
+          "bright",
+          "crucial",
+          "defeated",
+          "incredible",
+          "integrated",
+          "symbolic"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "lessons": [
+      46,
+      47
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。ただし与えられた文字から始めること。 単語全体を入力。",
+        "questions": [
+          {
+            "prompt": "外科医",
+            "answers": [
+              "surgeon"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "評価 (e)",
+            "answers": [
+              "evaluation"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "投票する",
+            "answers": [
+              "vote"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "投票で選ぶ",
+            "answers": [
+              "elect"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】次の定義に当てはまる語を下から選びなさい。",
+        "questions": [
+          {
+            "prompt": "something that encourages a person to do something, such as a reward or benefit （　　　）",
+            "answers": [
+              "incentive"
+            ],
+            "options": null,
+            "note": "人が何かをするよう促すもの（報酬や利点など）"
+          },
+          {
+            "prompt": "a series of actions or steps taken to achieve a particular goal （　　　）",
+            "answers": [
+              "path"
+            ],
+            "options": null,
+            "note": "特定の目標を達成するための一連の行動や手順"
+          },
+          {
+            "prompt": "an official process of asking people questions to find out their opinions （　　　）",
+            "answers": [
+              "poll"
+            ],
+            "options": null,
+            "note": "人々の意見を調べるために質問を行う公式な手続き"
+          },
+          {
+            "prompt": "the ability or skill to do something successfully or effectively （　　　）",
+            "answers": [
+              "competence"
+            ],
+            "options": null,
+            "note": "物事をうまく行う能力や技能"
+          },
+          {
+            "prompt": "a large formal meeting or series of meetings where government members discuss and make laws （　　　）",
+            "answers": [
+              "congress"
+            ],
+            "options": null,
+            "note": "政府のメンバーが集まり法律を議論・制定する大規模な会議"
+          },
+          {
+            "prompt": "an action or plan taken to deal with or prevent a problem （　　　）",
+            "answers": [
+              "measure"
+            ],
+            "options": null,
+            "note": "問題に対処したり防いだりするために取られる行動や計画"
+          }
+        ],
+        "bank": [
+          "competence",
+          "congress",
+          "incentive",
+          "intake",
+          "measure",
+          "path",
+          "poll",
+          "temper"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "Beauty is （　　　）; what one person finds beautiful, another may not.",
+            "answers": [
+              "subjective"
+            ],
+            "options": null,
+            "note": "美しさは主観的なものだ。ある人が美しいと思うものを、別の人はそう思わないかもしれない。"
+          },
+          {
+            "prompt": "The company holds an （　　　） meeting to discuss plans for the next year.",
+            "answers": [
+              "annual"
+            ],
+            "options": null,
+            "note": "会社は翌年の計画を話し合うために年次会議を開く。"
+          },
+          {
+            "prompt": "Everyone was happy that the principal was （　　　） at the ceremony this year.",
+            "answers": [
+              "present"
+            ],
+            "options": null,
+            "note": "校長先生が今年の式典に出席していて、みんな喜んだ。"
+          },
+          {
+            "prompt": "The teacher praised her for being （　　　） — her work is always careful and steady.",
+            "answers": [
+              "consistent"
+            ],
+            "options": null,
+            "note": "先生は、いつも丁寧で安定した彼女の取り組みをほめた。"
+          },
+          {
+            "prompt": "He is very （　　　）; he can wait calmly even when things take a long time.",
+            "answers": [
+              "patient"
+            ],
+            "options": null,
+            "note": "彼はとても忍耐強く、時間がかかっても落ち着いて待つことができる。"
+          },
+          {
+            "prompt": "Their friendship is based on （　　　） respect and understanding.",
+            "answers": [
+              "mutual"
+            ],
+            "options": null,
+            "note": "彼らの友情は、相互の尊敬と理解の上に成り立っている。"
+          }
+        ],
+        "bank": [
+          "annual",
+          "consistent",
+          "mutual",
+          "neutral",
+          "objective",
+          "patient",
+          "present",
+          "subjective"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "Students must （　　　） their reports by Friday or they will lose points.",
+            "answers": [
+              "submit"
+            ],
+            "options": [
+              "crawl",
+              "decay",
+              "refuse",
+              "submit"
+            ],
+            "note": "生徒たちは金曜日までにレポートを提出しなければならない。そうでなければ減点される。"
+          },
+          {
+            "prompt": "She couldn’t （　　　） the pain any longer and finally asked for help.",
+            "answers": [
+              "tolerate"
+            ],
+            "options": [
+              "drag",
+              "shorten",
+              "stumble",
+              "tolerate"
+            ],
+            "note": "彼女はこれ以上痛みを我慢できず、ついに助けを求めた。"
+          },
+          {
+            "prompt": "The man continued to （　　　） stealing the money even after the police showed him evidence.",
+            "answers": [
+              "deny"
+            ],
+            "options": [
+              "deny",
+              "endure",
+              "fade",
+              "promote"
+            ],
+            "note": "その男は警察に証拠を見せられても、金を盗んだことを否定し続けた。"
+          }
+        ],
+        "bank": null,
+        "mode": "radio",
+        "passage": null
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "lessons": [
+      48,
+      49
+    ],
+    "sections": [
+      {
+        "title": "【１】次の日本語を英語に直しなさい。",
+        "questions": [
+          {
+            "prompt": "失敗",
+            "answers": [
+              "failure"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "発展、発達",
+            "answers": [
+              "development"
+            ],
+            "options": null,
+            "note": ""
+          },
+          {
+            "prompt": "分析",
+            "answers": [
+              "analysis"
+            ],
+            "options": null,
+            "note": ""
+          }
+        ],
+        "bank": null,
+        "mode": "text",
+        "passage": null
+      },
+      {
+        "title": "【２】次の定義に当てはまる語を下から選びなさい。",
+        "questions": [
+          {
+            "prompt": "having a deep meaning or strong effect on the way people think or feel （　　　）",
+            "answers": [
+              "profound"
+            ],
+            "options": null,
+            "note": "人々の考え方や感じ方に強い影響を与えるほど深い意味をもつ"
+          },
+          {
+            "prompt": "standing or moving straight up and down （　　　）",
+            "answers": [
+              "vertical"
+            ],
+            "options": null,
+            "note": "垂直に立っている、または動いている"
+          },
+          {
+            "prompt": "large or important enough to have an effect or to be noticed （　　　）",
+            "answers": [
+              "significant"
+            ],
+            "options": null,
+            "note": "影響を与えるほど重要な、意味のある"
+          }
+        ],
+        "bank": [
+          "complete",
+          "intact",
+          "level",
+          "profound",
+          "significant",
+          "vertical"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【３】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "Her grandfather began to forget names and got lost in familiar places, which are early signs of （　　　）.",
+            "answers": [
+              "dementia"
+            ],
+            "options": null,
+            "note": "祖父は名前を忘れたり、よく知っている場所で迷ったりするようになり、それは認知症の初期症状だった。"
+          },
+          {
+            "prompt": "Hikers may feel short of breath as the （　　　） rises when they climb a high mountain.",
+            "answers": [
+              "altitude"
+            ],
+            "options": null,
+            "note": "登山者は高い山に登るにつれて標高が上がるため、息切れを感じることがある。"
+          },
+          {
+            "prompt": "Better medicine and safer living conditions have increased human （　　　） in many countries.",
+            "answers": [
+              "longevity"
+            ],
+            "options": null,
+            "note": "より良い医療と安全な生活環境により、多くの国で人々の寿命が延びている。"
+          },
+          {
+            "prompt": "Sudden numbness on one side of the body and trouble speaking can be symptoms of a （　　　）; call for help at once.",
+            "answers": [
+              "stroke"
+            ],
+            "options": null,
+            "note": "体の片側の突然のしびれや言葉が出にくくなることは脳卒中の症状かもしれない。すぐに助けを呼びなさい。"
+          },
+          {
+            "prompt": "Long-term high blood sugar can lead to （　　　）, so doctors recommend regular exercise and a balanced diet.",
+            "answers": [
+              "diabetes"
+            ],
+            "options": null,
+            "note": "長期間にわたる高血糖は糖尿病を引き起こす可能性があるため、医師は定期的な運動とバランスの取れた食事を勧めている。"
+          },
+          {
+            "prompt": "House prices are rising here, as is the （　　　） in most areas.",
+            "answers": [
+              "case"
+            ],
+            "options": null,
+            "note": "ここでは住宅価格が上昇しており、それは多くの地域でも同様のことである。"
+          }
+        ],
+        "bank": [
+          "altitude",
+          "case",
+          "dementia",
+          "diabetes",
+          "grave",
+          "longevity",
+          "stroke"
+        ],
+        "mode": "select",
+        "passage": null
+      },
+      {
+        "title": "【４】空欄に入る語を選択肢より選びなさい。",
+        "questions": [
+          {
+            "prompt": "The teacher didn’t want to （　　　） even a small mistake in the students’ reports.",
+            "answers": [
+              "overlook"
+            ],
+            "options": null,
+            "note": "先生は生徒のレポートの中の小さなミスでさえ見落としたくなかった。"
+          },
+          {
+            "prompt": "The old doctor was able to （　　　） the disease quickly after checking the patient’s symptoms.",
+            "answers": [
+              "diagnose"
+            ],
+            "options": null,
+            "note": "その老医師は患者の症状を確認した後、すぐに病気を診断することができた。"
+          },
+          {
+            "prompt": "The artist used a knife to carefully （　　　） a flower pattern into the wooden box.",
+            "answers": [
+              "carve"
+            ],
+            "options": null,
+            "note": "その芸術家はナイフを使って木箱に花の模様を彫った。"
+          },
+          {
+            "prompt": "When the strong wind blew, the tall tree began to （　　　） but did not break.",
+            "answers": [
+              "bend"
+            ],
+            "options": null,
+            "note": "強い風が吹いたとき、その高い木はしなったが、折れなかった。"
+          },
+          {
+            "prompt": "Before you join the contest, you need to （　　　） online and confirm your participation.",
+            "answers": [
+              "register"
+            ],
+            "options": null,
+            "note": "コンテストに参加する前に、オンラインで登録して参加を確認する必要がある。"
+          }
+        ],
+        "bank": [
+          "bend",
+          "carve",
+          "diagnose",
+          "mold",
+          "overlook",
+          "register"
+        ],
+        "mode": "select",
+        "passage": null
+      }
+    ]
+  }
+]

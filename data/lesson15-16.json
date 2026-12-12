@@ -1,0 +1,295 @@
+{
+  "passage": "Bamboos are the fastest-growing plants on Earth. A ( 1 typical ) bamboo grows as much as 10 centimeters in a single day. ( 2 Certain ) ( 3 species ) grow up to a meter during the same period, or about 1 millimeter every 2 minutes. You can actually see the plant grow in front of your eyes. Most species of bamboo reach ( 4 ) in just 5 to 8 years. Compare this to other popular hard woods that barely grow an inch in a week. Trees such as oak can take up to 120 years to reach ( 4 ). But when it comes to flowering, bamboos are probably one of the slowest plants in the world. The flowering of bamboos is an interesting ( 5 phenomenon ), because it is a unique and very rare ( 6 occurrence ) in the plant kingdom. Most bamboos flower once every 60 to 130 years. The long flowering ( 7 intervals ) ( 8 ) largely a mystery to many scientists.\n\nThese bamboos ( 9 exhibit ) another strange behavior ― they all flower at the same time, all over the world, irrespective of ( 10 geographic ) location and climate, as long as they were ( 11 derived from ) the same mother plant. It is as if the plants carry an ( 12 ) clock *ticking away until the *preset alarm *goes off ( 13 simultaneously ). This ( 14 mass ) flowering phenomenon also attracts small animals, mainly rats. The sudden ( 15 availability ) of fruit in ( 16 huge ) quantities in the forest brings in tens of millions of hungry rats who ( 17 feed ), grow and ( 18 multiply ) at alarming rates. After they eat all the bamboo fruit, the rats start ( 19 consuming ) ( 20 crops ) ― both in storage as well as in the field. So, a bamboo flowering event is almost always followed by ( 21 famine ) and ( 22 disease ) in nearby villages. In the northeastern Indian state of Mizoram, the terrible event, known in the local language as mantam or “bamboo death” occurs almost like *clockwork every 48 to 50 years, when the local bamboo species ( 23 blooms ) and produces fruit.\n\n*tick away「(時計が)チクタクと鳴る」 *preset「あらかじめ設定された」\n*go off「(警報などが)大きな音を立てる」 *clockwork「時計仕掛け」",
+  "questions": [
+    {
+      "answer": "典型的な",
+      "choices": [
+        "伝統的な",
+        "典型的な",
+        "特別な",
+        "一時的な"
+      ],
+      "ex": "typical は「典型的な、代表的な」。a typical bamboo は「典型的な竹」。",
+      "hint": "typical の意味を選びなさい。",
+      "target": "typical",
+      "type": "meaning"
+    },
+    {
+      "answer": "ある特定の",
+      "choices": [
+        "すべての",
+        "大多数の",
+        "未知の",
+        "ある特定の"
+      ],
+      "ex": "certain はここでは「ある特定の」。Certain species は「ある特定の種」。 この文脈では「ある種の竹」という意味。",
+      "hint": "Certain の意味を選びなさい。",
+      "target": "Certain",
+      "type": "meaning"
+    },
+    {
+      "answer": "種",
+      "choices": [
+        "種",
+        "個体",
+        "組織",
+        "器官"
+      ],
+      "ex": "species は「（生物の）種」。単数形と複数形が同じ。",
+      "hint": "species の意味を選びなさい。",
+      "target": "species",
+      "type": "meaning"
+    },
+    {
+      "answer": "maturity",
+      "choices": [
+        "majority",
+        "maturity",
+        "identity",
+        "poverty"
+      ],
+      "ex": "maturity は「成熟」。reach maturity は「成熟する」。竹とオークが成熟するまでの年数を比較している。"
+    },
+    {
+      "answer": "現象",
+      "choices": [
+        "法則",
+        "仮説",
+        "現象",
+        "予測"
+      ],
+      "ex": "phenomenon は「現象」。竹の開花という現象を指す。複数形は phenomena。",
+      "hint": "phenomenon の意味を選びなさい。",
+      "target": "phenomenon",
+      "type": "meaning"
+    },
+    {
+      "answer": "出来事",
+      "choices": [
+        "原因",
+        "傾向",
+        "結果",
+        "出来事"
+      ],
+      "ex": "occurrence は「出来事、発生」。a very rare occurrence は「非常にまれな出来事」。",
+      "hint": "occurrence の意味を選びなさい。",
+      "target": "occurrence",
+      "type": "meaning"
+    },
+    {
+      "answer": "間隔",
+      "choices": [
+        "間隔",
+        "順序",
+        "回数",
+        "割合"
+      ],
+      "ex": "interval は「間隔」。flowering intervals は「開花と開花の間隔」。",
+      "hint": "intervals の意味を選びなさい。",
+      "target": "intervals",
+      "type": "meaning"
+    },
+    {
+      "answer": "remain",
+      "choices": [
+        "solve",
+        "describe",
+        "remain",
+        "repeat"
+      ],
+      "ex": "remain は「～のままである」。remain largely a mystery は「大部分が謎のままである」。remain はここでは SVC の V。"
+    },
+    {
+      "answer": "～を示す",
+      "choices": [
+        "～を隠す",
+        "～を示す",
+        "～を防ぐ",
+        "～をまねる"
+      ],
+      "ex": "exhibit は「～を示す、展示する」。exhibit another strange behavior は「別の不思議な行動を示す」。",
+      "hint": "exhibit の意味を選びなさい。",
+      "target": "exhibit",
+      "type": "meaning"
+    },
+    {
+      "answer": "地理的な",
+      "choices": [
+        "歴史的な",
+        "経済的な",
+        "生物学的な",
+        "地理的な"
+      ],
+      "ex": "geographic は「地理的な」。geographic location は「地理的位置」。",
+      "hint": "geographic の意味を選びなさい。",
+      "target": "geographic",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に由来する",
+      "choices": [
+        "～から保護される",
+        "～から取り除かれる",
+        "～に由来する",
+        "～から隠される"
+      ],
+      "ex": "be derived from ～ は「～に由来する、～から生じる」。ここでは、同じ親株に由来する竹が世界中のどこにあっても同時に開花することを述べている。",
+      "hint": "derived from の意味を選びなさい。",
+      "target": "derived from",
+      "type": "meaning"
+    },
+    {
+      "answer": "internal",
+      "choices": [
+        "internal",
+        "international",
+        "industrial",
+        "official"
+      ],
+      "ex": "internal は「内部の、内側の」。an internal clock は「体内時計（植物内部の時計）」。"
+    },
+    {
+      "answer": "同時に",
+      "choices": [
+        "順番に",
+        "定期的に",
+        "個別に",
+        "同時に"
+      ],
+      "ex": "simultaneously は「同時に」。竹が一斉に開花することを時計のアラームにたとえている。",
+      "hint": "simultaneously の意味を選びなさい。",
+      "target": "simultaneously",
+      "type": "meaning"
+    },
+    {
+      "answer": "大規模な",
+      "choices": [
+        "大規模な",
+        "短期間の",
+        "局地的な",
+        "不定期の"
+      ],
+      "ex": "mass はここでは「大規模な、集団的な」。mass flowering は「大規模な一斉開花」。",
+      "hint": "mass の意味を選びなさい。",
+      "target": "mass",
+      "type": "meaning"
+    },
+    {
+      "answer": "入手できること",
+      "choices": [
+        "保存できること",
+        "入手できること",
+        "予測できること",
+        "再利用できること"
+      ],
+      "ex": "availability は「入手可能であること、利用できること」。ここでは竹の実が突然入手できるようになること。",
+      "hint": "availability の意味を選びなさい。",
+      "target": "availability",
+      "type": "meaning"
+    },
+    {
+      "answer": "巨大な",
+      "choices": [
+        "わずかな",
+        "一定の",
+        "巨大な",
+        "十分な"
+      ],
+      "ex": "huge は「巨大な、莫大な」。in huge quantities は「大量に」。",
+      "hint": "huge の意味を選びなさい。",
+      "target": "huge",
+      "type": "meaning"
+    },
+    {
+      "answer": "餌を食べる",
+      "choices": [
+        "餌を食べる",
+        "眠る",
+        "移動する",
+        "争う"
+      ],
+      "ex": "feed はここでは自動詞で「餌を食べる」。他動詞では「～に餌を与える」の意味もある。",
+      "hint": "feed の意味を選びなさい。",
+      "target": "feed",
+      "type": "meaning"
+    },
+    {
+      "answer": "増殖する",
+      "choices": [
+        "減少する",
+        "成長を止める",
+        "移動する",
+        "増殖する"
+      ],
+      "ex": "multiply はここでは「増殖する、数が増える」。ネズミが驚くほどの速さで増えること。",
+      "hint": "multiply の意味を選びなさい。",
+      "target": "multiply",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を消費する",
+      "choices": [
+        "～を保存する",
+        "～を消費する",
+        "～を収穫する",
+        "～を運ぶ"
+      ],
+      "ex": "consume は「～を消費する、食べる」。ここではネズミが農作物を食べること。",
+      "hint": "consuming の意味を選びなさい。",
+      "target": "consuming",
+      "type": "meaning"
+    },
+    {
+      "answer": "農作物",
+      "choices": [
+        "家畜",
+        "農具",
+        "農作物",
+        "肥料"
+      ],
+      "ex": "crop は「農作物」。貯蔵中の作物も畑にある作物も含まれる。",
+      "hint": "crops の意味を選びなさい。",
+      "target": "crops",
+      "type": "meaning"
+    },
+    {
+      "answer": "飢饉",
+      "choices": [
+        "飢饉",
+        "洪水",
+        "地震",
+        "火災"
+      ],
+      "ex": "famine は「飢饉（ききん）」。広い地域で食料が不足すること。",
+      "hint": "famine の意味を選びなさい。",
+      "target": "famine",
+      "type": "meaning"
+    },
+    {
+      "answer": "病気",
+      "choices": [
+        "けが",
+        "疲労",
+        "老化",
+        "病気"
+      ],
+      "ex": "disease は「病気、疾患」。ここでは竹の開花後に近隣の村で起こる病気を指す。",
+      "hint": "disease の意味を選びなさい。",
+      "target": "disease",
+      "type": "meaning"
+    },
+    {
+      "answer": "花を咲かせる",
+      "choices": [
+        "実をつける",
+        "花を咲かせる",
+        "芽を出す",
+        "枯れる"
+      ],
+      "ex": "bloom は「花を咲かせる、開花する」。ここでは竹が開花し、実をつけること。",
+      "hint": "blooms の意味を選びなさい。",
+      "target": "blooms",
+      "type": "meaning"
+    }
+  ]
+}

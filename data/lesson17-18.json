@@ -1,0 +1,214 @@
+{
+  "passage": "( 1 Acid ) *indigestion is a common problem ( 2 affecting ) millions of people around the world. There are several other names for acid indigestion, including upset ( 3 stomach ), acid *reflux, indigestion and *heartburn. As the name suggests, there is usually too much acid in the stomach, which causes a burning ( 4 sensation ) in the stomach that can move up into the ( 5 throat ). The ( 6 intensity ) can range from being mildly uncomfortable to ( 7 extremely ) painful. Some people suffer from it ( 8 permanently ), while most people only experience it once in a while. Overeating, a poor sleeping position or eating too much oily or spicy food can cause it. Sugary foods and alcohol can also cause it.\n\nBeing a common problem, a variety of ( 9 remedies ) are sold in drugstores, and in some countries, you can even get remedies at convenience stores. One widespread ( 10 myth ) about acid indigestion is that the best way to ( 11 ) the ( 12 symptoms ) is by drinking milk. This is probably because milk is viewed as a ( 13 comfort ) food, and it is often considered to be good for the stomach. However, milk actually ( 14 ) acid, so it is not the best remedy for reducing stomach acid. ( 15 ) this, many still believe in the milk myth.\n\nOne scientifically surprising phenomenon is that freshly ( 16 squeezed ) lemon juice is much more effective for acid indigestion than milk. Everyone knows lemons are high in acid, so how could they possibly be good for reducing acid? Oddly enough, when consumed, fresh lemon juice magically *neutralizes the acid in our system. So, if you are ever suffering from acid indigestion, instead of drinking milk, try fresh lemon juice mixed with cold or hot water. Make sure it is juice from fresh lemons because canned or bottled lemon juice usually has ( 17 ) sugar, which can make acid indigestion worse. Fresh lemons may be one of the best ways to reduce acid in the stomach.\n\n*indigestion「消化不良」 *reflux「逆流」 *heartburn「胸やけ」\n*neutralize「を中和する」",
+  "questions": [
+    {
+      "answer": "酸",
+      "choices": [
+        "アルカリ",
+        "酸",
+        "糖分",
+        "塩分"
+      ],
+      "ex": "acid は「酸」。acid indigestion は、胃酸に関連する消化不良を指す表現。",
+      "hint": "Acid の意味を選びなさい。",
+      "target": "Acid",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に影響を与える",
+      "choices": [
+        "～を避ける",
+        "～を調査する",
+        "～を守る",
+        "～に影響を与える"
+      ],
+      "ex": "affect は「～に影響を与える」。affecting millions of people は現在分詞句で、a common problem を後ろから修飾している。",
+      "hint": "affecting の意味を選びなさい。",
+      "target": "affecting",
+      "type": "meaning"
+    },
+    {
+      "answer": "胃",
+      "choices": [
+        "胃",
+        "肺",
+        "肝臓",
+        "心臓"
+      ],
+      "ex": "stomach は「胃」。upset stomach は「胃の不調」。",
+      "hint": "stomach の意味を選びなさい。",
+      "target": "stomach",
+      "type": "meaning"
+    },
+    {
+      "answer": "感覚",
+      "choices": [
+        "記憶",
+        "意識",
+        "感覚",
+        "感情"
+      ],
+      "ex": "sensation は「感覚」。a burning sensation は「焼けるような感覚」。",
+      "hint": "sensation の意味を選びなさい。",
+      "target": "sensation",
+      "type": "meaning"
+    },
+    {
+      "answer": "のど",
+      "choices": [
+        "胸",
+        "のど",
+        "舌",
+        "首"
+      ],
+      "ex": "throat は「のど」。move up into the throat は「のどまで上がってくる」。",
+      "hint": "throat の意味を選びなさい。",
+      "target": "throat",
+      "type": "meaning"
+    },
+    {
+      "answer": "強さ",
+      "choices": [
+        "頻度",
+        "長さ",
+        "範囲",
+        "強さ"
+      ],
+      "ex": "intensity は「強さ、程度」。ここでは不快感や痛みの強さを指す。",
+      "hint": "intensity の意味を選びなさい。",
+      "target": "intensity",
+      "type": "meaning"
+    },
+    {
+      "answer": "極めて",
+      "choices": [
+        "極めて",
+        "わずかに",
+        "比較的",
+        "一時的に"
+      ],
+      "ex": "extremely は「極めて、非常に」。extremely painful は「非常に痛い」。",
+      "hint": "extremely の意味を選びなさい。",
+      "target": "extremely",
+      "type": "meaning"
+    },
+    {
+      "answer": "永久に",
+      "choices": [
+        "定期的に",
+        "一時的に",
+        "永久に",
+        "偶然に"
+      ],
+      "ex": "permanently は「永久に、永続的に」。ここでは症状が持続することを表し、once in a while（時々）と対照的。",
+      "hint": "permanently の意味を選びなさい。",
+      "target": "permanently",
+      "type": "meaning"
+    },
+    {
+      "answer": "治療薬",
+      "choices": [
+        "香料",
+        "治療薬",
+        "栄養素",
+        "病原体"
+      ],
+      "ex": "remedy は「治療薬、治療法」。ここでは薬局などで売られる治療薬を指す。",
+      "hint": "remedies の意味を選びなさい。",
+      "target": "remedies",
+      "type": "meaning"
+    },
+    {
+      "answer": "誤った通念",
+      "choices": [
+        "科学的事実",
+        "個人的経験",
+        "医学的証拠",
+        "誤った通念"
+      ],
+      "ex": "myth は「神話」のほか、「広く信じられている誤った考え」という意味もある。ここでは牛乳に関する通念を指す。",
+      "hint": "myth の意味を選びなさい。",
+      "target": "myth",
+      "type": "meaning"
+    },
+    {
+      "answer": "reduce",
+      "choices": [
+        "reduce",
+        "increase",
+        "produce",
+        "spread"
+      ],
+      "ex": "reduce は「～を減らす、軽減する」。reduce the symptoms は「症状を軽減する」。"
+    },
+    {
+      "answer": "症状",
+      "choices": [
+        "原因",
+        "治療法",
+        "症状",
+        "病名"
+      ],
+      "ex": "symptom は「症状」。病気や体の不調によって現れる徴候を指す。",
+      "hint": "symptoms の意味を選びなさい。",
+      "target": "symptoms",
+      "type": "meaning"
+    },
+    {
+      "answer": "安心感",
+      "choices": [
+        "栄養",
+        "安心感",
+        "刺激",
+        "興奮"
+      ],
+      "ex": "comfort は「安心感、慰め」。comfort food は「食べるとほっとする食べ物」。",
+      "hint": "comfort の意味を選びなさい。",
+      "target": "comfort",
+      "type": "meaning"
+    },
+    {
+      "answer": "contains",
+      "choices": [
+        "lacks",
+        "removes",
+        "destroys",
+        "contains"
+      ],
+      "ex": "contain は「～を含む」。milk actually contains acid は「牛乳は実際には酸を含んでいる」という本文中の記述。"
+    },
+    {
+      "answer": "Despite",
+      "choices": [
+        "Despite",
+        "Because of",
+        "Instead of",
+        "In addition to"
+      ],
+      "ex": "despite ～ は「～にもかかわらず」。Despite this は「このことにもかかわらず」。前文と対照的な内容を導く。"
+    },
+    {
+      "answer": "搾られた",
+      "choices": [
+        "切られた",
+        "冷やされた",
+        "搾られた",
+        "乾燥させられた"
+      ],
+      "ex": "squeeze は「～を搾る」。freshly squeezed lemon juice は「搾りたてのレモン果汁」。",
+      "hint": "squeezed の意味を選びなさい。",
+      "target": "squeezed",
+      "type": "meaning"
+    },
+    {
+      "answer": "added",
+      "choices": [
+        "removed",
+        "added",
+        "divided",
+        "wasted"
+      ],
+      "ex": "add は「～を加える」。added sugar は「添加された砂糖」。added は過去分詞で sugar を前から修飾している。"
+    }
+  ]
+}

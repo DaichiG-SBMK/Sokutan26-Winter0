@@ -3,7 +3,7 @@
 
 /* Expand shared word-bank choices in normal document flow, not a native popup. */
 .bank-picker{display:block;max-width:100%;margin-top:6px;line-height:1.5}.bank-picker.in-passage{display:inline-block;vertical-align:middle;margin:2px 0;max-width:100%}.bank-picker.in-passage.is-open{display:block;margin:6px 0}.bank-picker .bank-toggle{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;background:white;color:#172b43;border:1px solid #9aafc3;padding:8px 12px;min-height:44px;min-width:110px;max-width:100%;text-align:left;font-weight:400;white-space:normal;overflow-wrap:anywhere}.bank-picker .bank-toggle::after{content:'▾';flex:none;color:#52677d}.bank-picker.is-open .bank-toggle::after{content:'▴'}.bank-picker .bank-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(115px,100%),1fr));gap:6px;padding:8px;margin-top:6px;background:#eaf2fa;border:1px solid #d9e2ec;border-radius:8px}.bank-picker .bank-options[hidden]{display:none}.bank-picker.long-bank .bank-options{grid-template-columns:1fr}.bank-picker .bank-option{background:white;color:#172b43;border:1px solid #9aafc3;font-size:16px;line-height:1.4;min-height:44px;padding:8px;text-align:left;font-weight:400;white-space:normal;overflow-wrap:anywhere}.bank-picker .bank-option[aria-pressed=true]{background:#dceafa;border-color:#245d91;font-weight:600}.bank-picker .bank-option.clear{color:#52677d}.bank-picker .bank-toggle:focus-visible,.bank-picker .bank-option:focus-visible{outline:3px solid #e8a33d;outline-offset:2px}
-</style><header><div><h1>速読英単語 WINTER REVIEW</h1><small>小テスト復習</small></div></header><main id="app"></main><script src="progress.js"></script><script>
+</style><header><div><h1>速読英単語 WINTER REVIEW</h1><small>小テスト復習</small></div></header><main id="app"></main><script src="assets/progress.js?v=20261212-day10-dragon1"></script><script>
 let DATA=[];const app=document.getElementById('app');const key='sokutanWinterQuizPrototype_v1';let records={};let storageOK=true;try{records=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){storageOK=false}let current,fields=[],attempt=false;const el=(tag,text,cls)=>{let e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};const add=(p,...children)=>{p.append(...children);return p};const btn=(text,fn,cls)=>{let b=el('button',text,cls);b.onclick=fn;return b};const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};const norm=x=>x.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');const correct=(q,v)=>q.answers.some(a=>norm(a)===norm(v));function home(){location.href=activeDay?dayHref(dayNumber):'index.html'}
 
 function makeBankPicker(bank,id,i,longBank,inPassage){
@@ -27,12 +27,12 @@ function openQuiz(t){current=t;fields=[];attempt=false;app.replaceChildren(btn('
 async function loadData(){
   app.replaceChildren(el('p','問題データを読み込んでいます…','muted'));
   try {
-    const response=await fetch('./data.json',{cache:'no-store'});
+    const response=await fetch('data/data.json',{cache:'no-store'});
     if(!response.ok)throw new Error('HTTP '+response.status);
     const data=await response.json();
     if(!Array.isArray(data)||!data.length||!data.every(t=>Array.isArray(t.sections)))throw new Error('Invalid data');
     DATA=data.slice().sort((a,b)=>a.id-b.id);
-    if(!activeDay)throw Error('未実装の日です');const t=DATA.find(x=>x.id===activeDay.quiz);if(!t)throw Error('教材が見つかりません');checkTask('vocab:'+t.id);openQuiz(t);
+    if(!unlocked(dayNumber))throw Error('この日はまだ公開されていません');const quizId=Number(new URLSearchParams(location.search).get('quiz')||activeDay.quizzes[0]?.id);const t=DATA.find(x=>x.id===quizId);if(!t)throw Error('教材が見つかりません');checkTask('vocab:'+t.id);openQuiz(t);
   } catch(e){
     app.replaceChildren(el('h2','問題データを読み込めませんでした'),el('p','index.html と data.json が同じ場所にあるか確認してください。パソコンでHTMLを直接開く場合は、GitHub PagesなどのWebサーバー経由で開いてください。','muted'),btn('再読み込み',loadData));
     console.error(e);

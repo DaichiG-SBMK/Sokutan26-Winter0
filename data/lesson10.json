@@ -1,0 +1,121 @@
+{
+  "passage": "Ben Hemmens is the father of three children, ( 1 ) four-year-old Sophie.  ( 2 ) medical experts, it is normal for kids around this age to catch colds four to five times a year.  In adults, the ( 3 ratio ) is about two to three times a year, for reasons that are not completely clear.  However, says Dr. Ranit Mishori of Georgetown University Hospital, many people believe that it is possible to become ( 4 immune ) to the ( 5 common ) cold so that one gets fewer and fewer colds as he ages.  “There are about 200 types of ( 6 ウイルス ) that cause the common cold, yet people think that ( 7 ) you get ( 8 infected ) one time, you develop immunity for ( 9 the rest ) of your life.  This is ( 10 entirely ) wrong,” she claims.  There are simply too many different viruses, many of which change in slight ways as they pass from person to person.",
+  "questions": [
+    {
+      "answer": "including",
+      "choices": [
+        "following",
+        "including",
+        "replacing",
+        "defeating"
+      ],
+      "ex": "including は「～を含めて」。3人の子どもの中に4歳のソフィーが含まれる。"
+    },
+    {
+      "answer": "According to",
+      "choices": [
+        "According to",
+        "In spite of",
+        "Instead of",
+        "Along with"
+      ],
+      "ex": "according to ～ は「～によると」。医学の専門家の説明を紹介している。"
+    },
+    {
+      "answer": "割合",
+      "choices": [
+        "合計",
+        "差",
+        "平均値",
+        "割合"
+      ],
+      "ex": "ratio は「比率、割合」。ここでは大人が1年間に風邪をひく回数について述べている。",
+      "hint": "ratio の意味を選びなさい。",
+      "target": "ratio",
+      "type": "meaning"
+    },
+    {
+      "answer": "免疫のある",
+      "choices": [
+        "敏感な",
+        "免疫のある",
+        "依存している",
+        "感染しやすい"
+      ],
+      "ex": "become immune to ～ は「～に対して免疫ができる」。",
+      "hint": "immune の意味を選びなさい。",
+      "target": "immune",
+      "type": "meaning"
+    },
+    {
+      "answer": "一般的な",
+      "choices": [
+        "深刻な",
+        "珍しい",
+        "一般的な",
+        "一時的な"
+      ],
+      "ex": "common は「一般的な、よくある」。the common cold は「（普通の）風邪」という表現。",
+      "hint": "common の意味を選びなさい。",
+      "target": "common",
+      "type": "meaning"
+    },
+    {
+      "answer": [
+        "virus",
+        "viruses"
+      ],
+      "hint": "ウイルス（英語にしなさい）",
+      "ex": "virus は「ウイルス」。about 200 types of virus は「約200種類のウイルス」。"
+    },
+    {
+      "answer": "once",
+      "choices": [
+        "before",
+        "unless",
+        "until",
+        "once"
+      ],
+      "ex": "接続詞 once は「いったん～すると」。ここでは一度感染すれば免疫ができるという考えを表す。"
+    },
+    {
+      "answer": "感染した",
+      "choices": [
+        "感染した",
+        "回復した",
+        "治療された",
+        "予防された"
+      ],
+      "ex": "infect は「～に感染させる」。get infected は「感染する」。",
+      "hint": "infected の意味を選びなさい。",
+      "target": "infected",
+      "type": "meaning"
+    },
+    {
+      "answer": "残り",
+      "choices": [
+        "始まり",
+        "半分",
+        "残り",
+        "大部分"
+      ],
+      "ex": "the rest of ～ は「～の残り」。the rest of your life は「残りの人生」。",
+      "hint": "the rest の意味を選びなさい。",
+      "target": "the rest",
+      "type": "meaning"
+    },
+    {
+      "answer": "完全に",
+      "choices": [
+        "部分的に",
+        "完全に",
+        "一時的に",
+        "偶然に"
+      ],
+      "ex": "entirely は「完全に、全く」。entirely wrong は「全く間違っている」。",
+      "hint": "entirely の意味を選びなさい。",
+      "target": "entirely",
+      "type": "meaning"
+    }
+  ]
+}

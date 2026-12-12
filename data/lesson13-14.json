@@ -1,0 +1,166 @@
+{
+  "passage": "When we watch kittens and puppies playing, we ( 1 realize ) that through play they are learning how to live. They learn various ( 2 physical ) skills, such as how to jump over barriers without getting ( 3 ). They also learn social ( 4 interaction ). For example, if a kitten ( 5 ) his sister too hard, she will get angry and bite him back. These physical and social skills form part of the training that young animals need ( 6 ) grow up.\n\nJust as kittens and puppies learn about how to live through play, so do children. But in present-day Japan, ( 7 especially ) in cities, there is not much space for children to play in. Children need to ( 8 ) their energy for their mental and physical health. They need space, especially outdoors, so that they can run, jump, and ( 9 yell ).\n\nAnother point to consider is how much time children have to play. Some people say that four to five hours a day of playing outdoors with others is ( 10 ), even for twelve-year-olds. It is very ( 11 doubtful ), however, whether any Japanese children get that much free time. ( 12 ) their future in an increasingly competitive society, parents generally tell their children to study more; very few would tell them to go out and play.\n\nWhat do these children do at home when they are not studying? They tend to spend time by themselves. They play video games or watch TV, for instance. These activities do not teach them how to get along with others. This can only be learned through playing with other children. They need to play without being told what to do by adults in order to learn about leadership and group harmony on their own. Outdoor space is particularly ( 13 ) this purpose. Children need a ( 14 proper ) outdoor environment where they can freely spend their time playing with friends.",
+  "questions": [
+    {
+      "answer": "気づく",
+      "choices": [
+        "思い出す",
+        "気づく",
+        "想像する",
+        "疑う"
+      ],
+      "hint": "realize の意味を選びなさい。",
+      "target": "realize",
+      "type": "meaning",
+      "ex": "realize that ～ は「～ということに気づく、～だと認識する」。動物が遊びを通して生き方を学んでいることに気づくという意味。"
+    },
+    {
+      "answer": "身体的な",
+      "choices": [
+        "精神的な",
+        "社会的な",
+        "知的な",
+        "身体的な"
+      ],
+      "hint": "physical の意味を選びなさい。",
+      "target": "physical",
+      "type": "meaning",
+      "ex": "physical は「身体的な、肉体的な」。physical skills は「身体的な技能」。"
+    },
+    {
+      "answer": "hurt",
+      "choices": [
+        "hurt",
+        "paid",
+        "invited",
+        "hired"
+      ],
+      "ex": "hurt は「傷つける、けがをさせる」。get hurt は「けがをする」。without getting hurt は「けがをせずに」。"
+    },
+    {
+      "answer": "相互の関わり",
+      "choices": [
+        "対立",
+        "競争",
+        "相互の関わり",
+        "分離"
+      ],
+      "hint": "interaction の意味を選びなさい。",
+      "target": "interaction",
+      "type": "meaning",
+      "ex": "interaction は「相互作用、相互の関わり」。social interaction は「社会的な関わり合い」。"
+    },
+    {
+      "answer": "bites",
+      "choices": [
+        "licks",
+        "bites",
+        "feeds",
+        "calls"
+      ],
+      "ex": "bite は「～をかむ」。bite him back は「彼をかみ返す」。後半から、子ネコが相手をかんだことが分かる。"
+    },
+    {
+      "answer": "in order to",
+      "choices": [
+        "without having to",
+        "as if to",
+        "in order not to",
+        "in order to"
+      ],
+      "ex": "in order to do は「～するために」。ここでは幼い動物が成長するために必要な訓練を表す。"
+    },
+    {
+      "answer": "特に",
+      "choices": [
+        "特に",
+        "ほとんど",
+        "通常",
+        "次第に"
+      ],
+      "hint": "especially の意味を選びなさい。",
+      "target": "especially",
+      "type": "meaning",
+      "ex": "especially は「特に、とりわけ」。especially in cities は「特に都市部では」。"
+    },
+    {
+      "answer": "release",
+      "choices": [
+        "measure",
+        "exchange",
+        "release",
+        "predict"
+      ],
+      "ex": "release は「～を解放する、放出する」。release their energy は「エネルギーを発散する」。"
+    },
+    {
+      "answer": "大声で叫ぶ",
+      "choices": [
+        "ささやく",
+        "大声で叫ぶ",
+        "口笛を吹く",
+        "ため息をつく"
+      ],
+      "hint": "yell の意味を選びなさい。",
+      "target": "yell",
+      "type": "meaning",
+      "ex": "yell は「大声で叫ぶ」。子どもたちが自由に走ったり跳んだり叫んだりすることを述べている。"
+    },
+    {
+      "answer": "necessary",
+      "choices": [
+        "harmful",
+        "meaningless",
+        "forbidden",
+        "necessary"
+      ],
+      "ex": "necessary は「必要な」。ここでは、他の子どもたちと屋外で遊ぶ時間が必要だという意見を紹介している。"
+    },
+    {
+      "answer": "疑わしい",
+      "choices": [
+        "疑わしい",
+        "確実な",
+        "望ましい",
+        "意外な"
+      ],
+      "hint": "doubtful の意味を選びなさい。",
+      "target": "doubtful",
+      "type": "meaning",
+      "ex": "doubtful は「疑わしい」。It is doubtful whether ～ は「～かどうか疑わしい」。"
+    },
+    {
+      "answer": "Concerned about",
+      "choices": [
+        "Satisfied with",
+        "Bored with",
+        "Concerned about",
+        "Uninterested in"
+      ],
+      "ex": "be concerned about ～ は「～を心配している」。ここでは Being が省略された分詞構文で、親が子どもの将来を心配していることが理由になっている。"
+    },
+    {
+      "answer": "suitable for",
+      "choices": [
+        "responsible for",
+        "suitable for",
+        "familiar with",
+        "similar to"
+      ],
+      "ex": "be suitable for ～ は「～に適している」。屋外の空間は、子どもが自分たちでリーダーシップや集団の調和を学ぶのに適している。"
+    },
+    {
+      "answer": "適切な",
+      "choices": [
+        "一時的な",
+        "特別な",
+        "伝統的な",
+        "適切な"
+      ],
+      "hint": "proper の意味を選びなさい。",
+      "target": "proper",
+      "type": "meaning",
+      "ex": "proper は「適切な、ふさわしい」。a proper outdoor environment は「適切な屋外環境」。"
+    }
+  ]
+}

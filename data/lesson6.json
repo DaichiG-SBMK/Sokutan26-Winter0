@@ -1,0 +1,103 @@
+{
+  "passage": "The smile may no longer be an ( 1 effective ) way to ( 2 mask ) one’s true feelings.  Some psychologists have ( 3 claimed ) that true smiles and false smiles use different muscles.  For example, in the true smile, the muscles surrounding the eyes ( 4 tighten ), while the ( 5 cheek ) muscles pull the corners of the lips ( 6 ).  On the other hand, in the false smile, the muscles between the ( 7 eyebrows ) move slightly, while the muscles around the mouth pull the corners of the lips downward.  If the psychologists’ claim is ( 8 ) to be true, perhaps people will worry less about what they say and more about which muscles to use when they smile.",
+  "questions": [
+    {
+      "answer": "効果的な",
+      "choices": [
+        "一時的な",
+        "効率的な",
+        "効果的な",
+        "印象的な"
+      ],
+      "ex": "effective は「効果的な、有効な」。an effective way to do は「～するための効果的な方法」。",
+      "hint": "effective の意味を選びなさい。",
+      "target": "effective",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を隠す",
+      "choices": [
+        "～を隠す",
+        "～を強める",
+        "～を表す",
+        "～をまねる"
+      ],
+      "ex": "mask は名詞では「仮面」、動詞では「～を隠す」。mask one’s true feelings は「本当の気持ちを隠す」。",
+      "hint": "mask の意味を選びなさい。",
+      "target": "mask",
+      "type": "meaning"
+    },
+    {
+      "answer": "～と主張した",
+      "choices": [
+        "～と推測した",
+        "～と認めた",
+        "～と約束した",
+        "～と主張した"
+      ],
+      "ex": "claim that ～ は「～だと主張する」。have claimed は現在完了形で、心理学者たちがそのように主張していることを表す。",
+      "hint": "claimed の意味を選びなさい。",
+      "target": "claimed",
+      "type": "meaning"
+    },
+    {
+      "answer": "引き締まる",
+      "choices": [
+        "ゆるむ",
+        "引き締まる",
+        "震える",
+        "膨らむ"
+      ],
+      "ex": "tighten は「引き締まる、締めつける」。ここでは自動詞で、目の周りの筋肉が引き締まることを表す。",
+      "hint": "tighten の意味を選びなさい。",
+      "target": "tighten",
+      "type": "meaning"
+    },
+    {
+      "answer": "頬",
+      "choices": [
+        "頬",
+        "あご",
+        "額",
+        "こめかみ"
+      ],
+      "ex": "cheek は「頬（ほお）」。the cheek muscles は「頬の筋肉」。",
+      "hint": "cheek の意味を選びなさい。",
+      "target": "cheek",
+      "type": "meaning"
+    },
+    {
+      "answer": "upward",
+      "choices": [
+        "downward",
+        "forward",
+        "upward",
+        "inward"
+      ],
+      "ex": "upward は「上方へ」。本当のほほえみでは口角が上方に引かれると述べている。後の downward（下方へ）と対照的。"
+    },
+    {
+      "answer": "眉",
+      "choices": [
+        "まぶた",
+        "まつ毛",
+        "瞳",
+        "眉"
+      ],
+      "ex": "eyebrow は「眉（まゆ）」。between the eyebrows は「眉と眉の間に」。",
+      "hint": "eyebrows の意味を選びなさい。",
+      "target": "eyebrows",
+      "type": "meaning"
+    },
+    {
+      "answer": "proven",
+      "choices": [
+        "persuaded",
+        "proven",
+        "trained",
+        "instructed"
+      ],
+      "ex": "prove O to be C は「OがCであることを証明する」。is proven to be true はその受動態で「正しいと証明される」。"
+    }
+  ]
+}

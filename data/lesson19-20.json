@@ -1,0 +1,383 @@
+{
+  "passage": "A fly can do one thing extremely well: fly. Recently a team of British scientists ( 1 declared ) that the common *housefly is the most ( 2 talented ) *aerodynamicist on the planet, ( 3 ) any bird, bat, or bee. A housefly can make six turns a second; *hover; fly straight up, down, or backward; land on the ( 4 ceiling ); and perform various other *show-off maneuvers. And it has a brain smaller than a *sesame seed.\n\nMichael Dickinson, who studies fly flight in his ( 5 lab ) at the California ( 6 Institute ) of Technology, says the housefly isn’t actually the best flier. “*Hoverflies are *the be-all and end-all,” he says. They can hover in one ( 7 spot ), dash to another location, and then race back to their original hovering point — ( 8 precisely ).\n\nScientists, engineers, and ( 9 military ) researchers want to know how ( 10 ) with such small brains can do that. Maybe they could *reverse-engineer a fly to make a robotic ( 11 device ) that could *reconnoiter dangerous places, such as earthquake zones or ( 12 collapsed ) ( 13 mines ).\n\nDickinson’s laboratory works with *fruit flies. Researchers put them in ( 14 chambers ) and ( 15 manipulate ) the visual field, filming the flies in super-slow motion, 6,000 frames a second. Dickinson is interested in knowing how flies ( 16 ) ( 17 collisions ). He has found that certain patterns, such as 90-( 18 degree ) turns, are triggered by visual ( 19 cues ) and two *equilibrium ( 20 organs ) on their backs that ( 21 function ) like a *gyroscope.\n\nFlies have only a ( 22 dozen ) muscles for maneuvering, but they’re ( 23 loaded ) with sensors. In addition to their compound eyes, which ( 24 permit ) *panoramic *imagery and are excellent at ( 25 detecting ) motion, they have ( 26 wind-sensitive ) hairs and *antennae. They also have three light sensors on the tops of their heads, which tell them which way is up. Roughly two-thirds of a fly’s entire ( 27 nervous ) system is ( 28 devoted to ) ( 29 processing ) visual images. They take all this sensory data and boil it down to a few basic ( 30 ), such as “go left” and “go right.”\n\n*housefly「イエバエ」 *aerodynamicist「空気力学者」 *hover「空中でとどまる」\n*show-off maneuver「見せびらかすような巧みな飛翔」 *sesame「ゴマ」\n*hoverfly「ハナアブ」 *the be-all and end-all「究極のもの」\n*reverse-engineer「を解析して模倣する」 *reconnoiter「を偵察する」\n*fruit fly「ショウジョウバエ」 *equilibrium「平衡」\n*gyroscope「ジャイロスコープ〔姿勢制御装置〕」\n*panoramic「全景が見渡せる」 *imagery「(目に見える)像」\n*antennae「触角(antenna の複数形)」",
+  "questions": [
+    {
+      "answer": "～を明言した",
+      "choices": [
+        "～を否定した",
+        "～を明言した",
+        "～を予測した",
+        "～を要求した"
+      ],
+      "ex": "declare は「～を宣言する、明言する」。declare that ～ は「～だと明言する」。",
+      "hint": "declared の意味を選びなさい。",
+      "target": "declared",
+      "type": "meaning"
+    },
+    {
+      "answer": "才能のある",
+      "choices": [
+        "経験豊富な",
+        "有名な",
+        "勤勉な",
+        "才能のある"
+      ],
+      "ex": "talented は「才能のある」。the most talented は「最も才能のある」。",
+      "hint": "talented の意味を選びなさい。",
+      "target": "talented",
+      "type": "meaning"
+    },
+    {
+      "answer": "superior to",
+      "choices": [
+        "superior to",
+        "inferior to",
+        "dependent on",
+        "afraid of"
+      ],
+      "ex": "be superior to ～ は「～より優れている」。superior は比較の相手を than ではなく to で示す。"
+    },
+    {
+      "answer": "天井",
+      "choices": [
+        "床",
+        "壁",
+        "天井",
+        "屋根"
+      ],
+      "ex": "ceiling は「天井」。land on the ceiling は「天井に着地する」。",
+      "hint": "ceiling の意味を選びなさい。",
+      "target": "ceiling",
+      "type": "meaning"
+    },
+    {
+      "answer": "研究室",
+      "choices": [
+        "図書室",
+        "研究室",
+        "会議室",
+        "事務室"
+      ],
+      "ex": "lab は laboratory の短縮形で「研究室、実験室」。",
+      "hint": "lab の意味を選びなさい。",
+      "target": "lab",
+      "type": "meaning"
+    },
+    {
+      "answer": "機関",
+      "choices": [
+        "工場",
+        "協会",
+        "博物館",
+        "機関"
+      ],
+      "ex": "institute は「機関、研究所」。California Institute of Technology は「カリフォルニア工科大学」。",
+      "hint": "Institute の意味を選びなさい。",
+      "target": "Institute",
+      "type": "meaning"
+    },
+    {
+      "answer": "場所",
+      "choices": [
+        "場所",
+        "方向",
+        "距離",
+        "速度"
+      ],
+      "ex": "spot はここでは「場所、地点」。hover in one spot は「一か所にとどまって飛ぶ」。",
+      "hint": "spot の意味を選びなさい。",
+      "target": "spot",
+      "type": "meaning"
+    },
+    {
+      "answer": "正確に",
+      "choices": [
+        "おおよそ",
+        "偶然に",
+        "正確に",
+        "徐々に"
+      ],
+      "ex": "precisely は「正確に、精密に」。元いた空中の位置に正確に戻ることを表す。",
+      "hint": "precisely の意味を選びなさい。",
+      "target": "precisely",
+      "type": "meaning"
+    },
+    {
+      "answer": "軍事の",
+      "choices": [
+        "医療の",
+        "軍事の",
+        "教育の",
+        "農業の"
+      ],
+      "ex": "military は「軍事の、軍隊の」。military researchers は「軍事研究者」。",
+      "hint": "military の意味を選びなさい。",
+      "target": "military",
+      "type": "meaning"
+    },
+    {
+      "answer": "creatures",
+      "choices": [
+        "features",
+        "structures",
+        "instruments",
+        "creatures"
+      ],
+      "ex": "creature は「生き物」。creatures with such small brains は「そのように小さな脳を持つ生き物」。"
+    },
+    {
+      "answer": "装置",
+      "choices": [
+        "装置",
+        "材料",
+        "施設",
+        "手順"
+      ],
+      "ex": "device は「装置、機器」。a robotic device は「ロボット装置」。",
+      "hint": "device の意味を選びなさい。",
+      "target": "device",
+      "type": "meaning"
+    },
+    {
+      "answer": "崩落した",
+      "choices": [
+        "拡張された",
+        "掘削された",
+        "崩落した",
+        "修復された"
+      ],
+      "ex": "collapse は「崩壊する、崩れ落ちる」。collapsed mines は「崩落した鉱山」。",
+      "hint": "collapsed の意味を選びなさい。",
+      "target": "collapsed",
+      "type": "meaning"
+    },
+    {
+      "answer": "鉱山",
+      "choices": [
+        "倉庫",
+        "鉱山",
+        "港",
+        "工場"
+      ],
+      "ex": "mine はここでは「鉱山、採掘場」。collapsed mines は「崩落した鉱山」。",
+      "hint": "mines の意味を選びなさい。",
+      "target": "mines",
+      "type": "meaning"
+    },
+    {
+      "answer": "小部屋",
+      "choices": [
+        "通路",
+        "階段",
+        "屋上",
+        "小部屋"
+      ],
+      "ex": "chamber は「部屋、小室」。ここではハエを入れて実験するための小室を指す。",
+      "hint": "chambers の意味を選びなさい。",
+      "target": "chambers",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を操作する",
+      "choices": [
+        "～を操作する",
+        "～を観察する",
+        "～を記録する",
+        "～を測定する"
+      ],
+      "ex": "manipulate は「～を操作する」。manipulate the visual field は「視野に入るものを操作する」。",
+      "hint": "manipulate の意味を選びなさい。",
+      "target": "manipulate",
+      "type": "meaning"
+    },
+    {
+      "answer": "avoid",
+      "choices": [
+        "admire",
+        "record",
+        "avoid",
+        "arrange"
+      ],
+      "ex": "avoid は「～を避ける」。avoid collisions は「衝突を避ける」。"
+    },
+    {
+      "answer": "衝突",
+      "choices": [
+        "接近",
+        "衝突",
+        "回転",
+        "落下"
+      ],
+      "ex": "collision は「衝突」。ハエがどのように衝突を回避するかを研究している。",
+      "hint": "collisions の意味を選びなさい。",
+      "target": "collisions",
+      "type": "meaning"
+    },
+    {
+      "answer": "度",
+      "choices": [
+        "秒",
+        "メートル",
+        "回",
+        "度"
+      ],
+      "ex": "degree はここでは角度の単位「度」。90-degree turns は「90度の方向転換」。",
+      "hint": "degree の意味を選びなさい。",
+      "target": "degree",
+      "type": "meaning"
+    },
+    {
+      "answer": "合図",
+      "choices": [
+        "合図",
+        "障害",
+        "記憶",
+        "反応"
+      ],
+      "ex": "cue は「合図、手がかり」。visual cues は「視覚的な手がかり」。",
+      "hint": "cues の意味を選びなさい。",
+      "target": "cues",
+      "type": "meaning"
+    },
+    {
+      "answer": "器官",
+      "choices": [
+        "組織",
+        "細胞",
+        "器官",
+        "骨格"
+      ],
+      "ex": "organ は「器官、臓器」。equilibrium organs は「平衡感覚をつかさどる器官」。",
+      "hint": "organs の意味を選びなさい。",
+      "target": "organs",
+      "type": "meaning"
+    },
+    {
+      "answer": "機能する",
+      "choices": [
+        "成長する",
+        "機能する",
+        "移動する",
+        "分裂する"
+      ],
+      "ex": "function はここでは動詞で「機能する、働く」。function like ～ は「～のように機能する」。",
+      "hint": "function の意味を選びなさい。",
+      "target": "function",
+      "type": "meaning"
+    },
+    {
+      "answer": "12個",
+      "choices": [
+        "6個",
+        "10個",
+        "20個",
+        "12個"
+      ],
+      "ex": "dozen は「12個、1ダース」。a dozen muscles は「12個の筋肉」。",
+      "hint": "dozen の意味を選びなさい。",
+      "target": "dozen",
+      "type": "meaning"
+    },
+    {
+      "answer": "いっぱいの",
+      "choices": [
+        "いっぱいの",
+        "空っぽの",
+        "覆われた",
+        "分離された"
+      ],
+      "ex": "be loaded with ～ は「～をたくさん備えている、～でいっぱいである」。ここでは多数の感覚器を備えていること。",
+      "hint": "loaded の意味を選びなさい。",
+      "target": "loaded",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を可能にする",
+      "choices": [
+        "～を禁止する",
+        "～を妨げる",
+        "～を可能にする",
+        "～を要求する"
+      ],
+      "ex": "permit は「～を許す、可能にする」。ここでは複眼によって広い範囲の像を見ることが可能になるという意味。",
+      "hint": "permit の意味を選びなさい。",
+      "target": "permit",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を感知する",
+      "choices": [
+        "～を予測する",
+        "～を感知する",
+        "～を制御する",
+        "～を引き起こす"
+      ],
+      "ex": "detect は「～を感知する、検出する」。be excellent at detecting motion は「動きを感知することに優れている」。",
+      "hint": "detecting の意味を選びなさい。",
+      "target": "detecting",
+      "type": "meaning"
+    },
+    {
+      "answer": "風に敏感な",
+      "choices": [
+        "風に強い",
+        "風を起こす",
+        "風を遮る",
+        "風に敏感な"
+      ],
+      "ex": "sensitive to ～ は「～に敏感な」。wind-sensitive hairs は「風に敏感な毛」。",
+      "hint": "wind-sensitive の意味を選びなさい。",
+      "target": "wind-sensitive",
+      "type": "meaning"
+    },
+    {
+      "answer": "神経の",
+      "choices": [
+        "神経の",
+        "消化の",
+        "呼吸の",
+        "循環の"
+      ],
+      "ex": "nervous は「緊張した」のほか「神経の」という意味がある。nervous system は「神経系」。",
+      "hint": "nervous の意味を選びなさい。",
+      "target": "nervous",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に充てられている",
+      "choices": [
+        "～から切り離されている",
+        "～に反対している",
+        "～に充てられている",
+        "～から保護されている"
+      ],
+      "ex": "be devoted to ～ は「～に専念している、～に充てられている」。ここでは神経系の約3分の2が視覚情報の処理に使われていること。to は前置詞なので processing が続く。",
+      "hint": "devoted to の意味を選びなさい。",
+      "target": "devoted to",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を処理する",
+      "choices": [
+        "～を保存する",
+        "～を処理する",
+        "～を削除する",
+        "～を転送する"
+      ],
+      "ex": "process は動詞で「～を処理する」。processing visual images は「視覚的な像を処理すること」。",
+      "hint": "processing の意味を選びなさい。",
+      "target": "processing",
+      "type": "meaning"
+    },
+    {
+      "answer": "commands",
+      "choices": [
+        "questions",
+        "opinions",
+        "memories",
+        "commands"
+      ],
+      "ex": "command は「命令、指令」。go left や go right は基本的な動作の指令の例。"
+    }
+  ]
+}

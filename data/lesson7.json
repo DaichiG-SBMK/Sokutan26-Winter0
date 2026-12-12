@@ -1,0 +1,108 @@
+{
+  "passage": "( 1 Genes ), the basic parts of ( 2 cells ) which are ( 3 ) from parents to children, may ( 4 have something to do with ) human behavior.  In an ( 5 実験 ), scientists put flies into a glass tube and placed a light at the end of it.  Some of the flies began flying toward the light, some began walking, and some did not move at all.  ( 6 On the basis of ) the flies’ actions, they were separated into different groups: flies that love light, flies that like light, and flies that like the dark.  The researchers found that these three groups of flies had variations in a ( 7 particular ) set of genes.  This ( 8 suggested ) to the researchers that the variations in these genes might explain the differences in the flies’ behaviors.  If genes ( 9 ) behaviors in flies, why not in humans too?",
+  "questions": [
+    {
+      "answer": "遺伝子",
+      "choices": [
+        "細胞",
+        "遺伝子",
+        "染色体",
+        "神経"
+      ],
+      "ex": "gene は「遺伝子」。親から子へ受け継がれる遺伝の基本単位。",
+      "hint": "Genes の意味を選びなさい。",
+      "target": "Genes",
+      "type": "meaning"
+    },
+    {
+      "answer": "細胞",
+      "choices": [
+        "組織",
+        "器官",
+        "血管",
+        "細胞"
+      ],
+      "ex": "cell は「細胞」。ここでは生物の体を構成する基本単位。",
+      "hint": "cells の意味を選びなさい。",
+      "target": "cells",
+      "type": "meaning"
+    },
+    {
+      "answer": "passed down",
+      "choices": [
+        "passed down",
+        "turned down",
+        "put off",
+        "thrown away"
+      ],
+      "ex": "pass down は「～を受け継がせる、伝える」。受動態で「親から子へ受け継がれる」。"
+    },
+    {
+      "answer": "～と何らかの関係がある",
+      "choices": [
+        "～を利用する",
+        "～に取り組む",
+        "～と何らかの関係がある",
+        "～の世話をする"
+      ],
+      "ex": "have something to do with ～ は「～と何らかの関係がある」。遺伝子が人間の行動に関係している可能性を述べている。",
+      "hint": "have something to do with の意味を選びなさい。",
+      "target": "have something to do with",
+      "type": "meaning"
+    },
+    {
+      "answer": "experiment",
+      "hint": "実験（英語にしなさい）",
+      "ex": "experiment は「実験」。in an experiment は「ある実験で」。"
+    },
+    {
+      "answer": "～に基づいて",
+      "choices": [
+        "～に反して",
+        "～に基づいて",
+        "～に加えて",
+        "～の代わりに"
+      ],
+      "ex": "on the basis of ～ は「～に基づいて」。ハエの行動を基準としてグループに分けた。",
+      "hint": "On the basis of の意味を選びなさい。",
+      "target": "On the basis of",
+      "type": "meaning"
+    },
+    {
+      "answer": "特定の",
+      "choices": [
+        "共通の",
+        "一般的な",
+        "独立した",
+        "特定の"
+      ],
+      "ex": "particular は「特定の」。a particular set of genes は「ある特定の一組の遺伝子」。",
+      "hint": "particular の意味を選びなさい。",
+      "target": "particular",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を示唆した",
+      "choices": [
+        "～を示唆した",
+        "～を否定した",
+        "～を要求した",
+        "～を証明した"
+      ],
+      "ex": "suggest はここでは「～を示唆する」。suggest to A that ～ は「Aに～ということを示唆する」。",
+      "hint": "suggested の意味を選びなさい。",
+      "target": "suggested",
+      "type": "meaning"
+    },
+    {
+      "answer": "influence",
+      "choices": [
+        "imitate",
+        "describe",
+        "influence",
+        "observe"
+      ],
+      "ex": "influence は「～に影響を与える」。遺伝子がハエの行動に影響を与えることを述べている。"
+    }
+  ]
+}

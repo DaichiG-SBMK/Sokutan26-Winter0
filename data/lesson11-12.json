@@ -1,0 +1,247 @@
+{
+  "passage": "People today are worried about food safety. As a result, the ( 1 popularity ) of “( 2 organic )” farming of fruits and vegetables is ( 3 ). But what exactly does organic farming mean?\n\nIt is ( 4 probably ) easier to explain what organic farming is not. Organic farming does not use ( 5 pesticides ) or ( 6 fertilizers ). Instead, this style of farming uses natural ( 7 methods ) to protect plants and help them grow. So, organic ( 8 agricultural ) products are thought to be ( 9 generally ) safer than non-organic ones.\n\nIn the United States, about two ( 10 パーセント ) of all food is grown using organic methods. The U.S. ( 11 政府 ) officially ( 12 licenses ) farms as “organic” if they pass an examination. Presently, there are about 10,000 licensed farmers in the U.S., and this number is growing by about 20% a year.\n\n( 13 ) food safety, another reason for the popularity of organic fruits and vegetables is that they taste better. This is why many restaurants only buy organic products.\n\nA lot of people think organic farming is not ( 14 competitive ) ( 15 compared to ) other methods because it cannot grow the same ( 16 quantity ) of food. However, new research has shown that organic farming only grows, ( 17 ), about five percent less than non-organic methods. Still, organic food today is more expensive than non-organic food. But when the environmental and health ( 18 costs ) of non-organic farming are ( 19 ), such as the ( 20 pollution ) of water by pesticides, most people would ( 21 ) that the higher price of organic farming is in fact a small price to pay for our health and safety.",
+  "questions": [
+    {
+      "answer": "人気",
+      "choices": [
+        "安全性",
+        "人気",
+        "必要性",
+        "可能性"
+      ],
+      "hint": "popularity の意味を選びなさい。",
+      "target": "popularity",
+      "type": "meaning",
+      "ex": "popularity は「人気」。the popularity of ～ は「～の人気」。"
+    },
+    {
+      "answer": "有機栽培の",
+      "choices": [
+        "人工的な",
+        "伝統的な",
+        "化学的な",
+        "有機栽培の"
+      ],
+      "hint": "organic の意味を選びなさい。",
+      "target": "organic",
+      "type": "meaning",
+      "ex": "organic はここでは「有機栽培の」。organic farming は「有機農業」。"
+    },
+    {
+      "answer": "increasing",
+      "choices": [
+        "increasing",
+        "declining",
+        "disappearing",
+        "falling"
+      ],
+      "ex": "increase は「増える、高まる」。is increasing は現在進行形で、人気が高まっていることを表す。"
+    },
+    {
+      "answer": "おそらく",
+      "choices": [
+        "必ず",
+        "めったに～ない",
+        "おそらく",
+        "以前は"
+      ],
+      "hint": "probably の意味を選びなさい。",
+      "target": "probably",
+      "type": "meaning",
+      "ex": "probably は「おそらく、たぶん」。It is probably easier to ～ は「おそらく～する方が簡単だ」。"
+    },
+    {
+      "answer": "農薬",
+      "choices": [
+        "農薬",
+        "防腐剤",
+        "染料",
+        "香料"
+      ],
+      "hint": "pesticides の意味を選びなさい。",
+      "target": "pesticides",
+      "type": "meaning",
+      "ex": "pesticide は「農薬」。害虫や雑草などを防除するために用いる薬剤。"
+    },
+    {
+      "answer": "肥料",
+      "choices": [
+        "燃料",
+        "消毒剤",
+        "肥料",
+        "洗剤"
+      ],
+      "hint": "fertilizers の意味を選びなさい。",
+      "target": "fertilizers",
+      "type": "meaning",
+      "ex": "fertilizer は「肥料」。植物の成長に必要な養分を補うもの。"
+    },
+    {
+      "answer": "方法",
+      "choices": [
+        "材料",
+        "目的",
+        "結果",
+        "方法"
+      ],
+      "hint": "methods の意味を選びなさい。",
+      "target": "methods",
+      "type": "meaning",
+      "ex": "method は「方法」。natural methods は「自然な方法」。"
+    },
+    {
+      "answer": "農業の",
+      "choices": [
+        "工業の",
+        "農業の",
+        "商業の",
+        "林業の"
+      ],
+      "hint": "agricultural の意味を選びなさい。",
+      "target": "agricultural",
+      "type": "meaning",
+      "ex": "agricultural は「農業の」。agricultural products は「農産物」。"
+    },
+    {
+      "answer": "一般的に",
+      "choices": [
+        "一般的に",
+        "個人的に",
+        "一時的に",
+        "具体的に"
+      ],
+      "hint": "generally の意味を選びなさい。",
+      "target": "generally",
+      "type": "meaning",
+      "ex": "generally は「一般的に、概して」。generally safer は「一般的により安全な」。"
+    },
+    {
+      "answer": "percent",
+      "hint": "パーセント（英語にしなさい）",
+      "ex": "percent は「パーセント」。two percent of ～ は「～の2パーセント」。"
+    },
+    {
+      "answer": "government",
+      "hint": "政府（英語にしなさい）",
+      "ex": "government は「政府」。the U.S. government は「アメリカ政府」。"
+    },
+    {
+      "answer": "～を認可する",
+      "choices": [
+        "～を経営する",
+        "～を調査する",
+        "～を認可する",
+        "～を閉鎖する"
+      ],
+      "hint": "licenses の意味を選びなさい。",
+      "target": "licenses",
+      "type": "meaning",
+      "ex": "license は動詞で「～を認可する」。license A as B は「AをBとして認可する」。"
+    },
+    {
+      "answer": "In addition to",
+      "choices": [
+        "In place of",
+        "In contrast to",
+        "In spite of",
+        "In addition to"
+      ],
+      "ex": "in addition to ～ は「～に加えて」。食の安全性に加えて、味の良さを人気の理由として挙げている。"
+    },
+    {
+      "answer": "競争力のある",
+      "choices": [
+        "協力的な",
+        "競争力のある",
+        "積極的な",
+        "創造的な"
+      ],
+      "hint": "competitive の意味を選びなさい。",
+      "target": "competitive",
+      "type": "meaning",
+      "ex": "competitive は「競争力のある」。ここでは他の農法に対する有機農業の競争力を指す。"
+    },
+    {
+      "answer": "～と比較すると",
+      "choices": [
+        "～と比較すると",
+        "～に従って",
+        "～に加えて",
+        "～を除いて"
+      ],
+      "hint": "compared to の意味を選びなさい。",
+      "target": "compared to",
+      "type": "meaning",
+      "ex": "compared to ～ は「～と比較すると」。ここでは他の農法と比較している。"
+    },
+    {
+      "answer": "量",
+      "choices": [
+        "質",
+        "種類",
+        "価格",
+        "量"
+      ],
+      "hint": "quantity の意味を選びなさい。",
+      "target": "quantity",
+      "type": "meaning",
+      "ex": "quantity は「量」。the same quantity of food は「同じ量の食料」。"
+    },
+    {
+      "answer": "on average",
+      "choices": [
+        "on purpose",
+        "on average",
+        "in advance",
+        "at random"
+      ],
+      "ex": "on average は「平均して」。ここでは平均して約5パーセント少ないことを表す。"
+    },
+    {
+      "answer": "負担",
+      "choices": [
+        "利益",
+        "基準",
+        "負担",
+        "対策"
+      ],
+      "hint": "costs の意味を選びなさい。",
+      "target": "costs",
+      "type": "meaning",
+      "ex": "cost は「費用、代償、負担」。ここでは非有機農業が環境や健康にもたらす負担を指す。"
+    },
+    {
+      "answer": "considered",
+      "choices": [
+        "considered",
+        "ignored",
+        "forgotten",
+        "denied"
+      ],
+      "ex": "consider は「～を考慮する」。are considered は受動態で「考慮される」。"
+    },
+    {
+      "answer": "汚染",
+      "choices": [
+        "浄化",
+        "不足",
+        "循環",
+        "汚染"
+      ],
+      "hint": "pollution の意味を選びなさい。",
+      "target": "pollution",
+      "type": "meaning",
+      "ex": "pollution は「汚染」。the pollution of water by pesticides は「農薬による水の汚染」。"
+    },
+    {
+      "answer": "agree",
+      "choices": [
+        "doubt",
+        "agree",
+        "deny",
+        "forget"
+      ],
+      "ex": "agree that ～ は「～ということに同意する」。ここでは有機農産物の価格の高さは健康と安全のために払う小さな代償だという考えに同意すること。"
+    }
+  ]
+}

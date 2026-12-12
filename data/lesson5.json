@@ -1,0 +1,84 @@
+{
+  "passage": "The word “drug” means anything that, even in small ( 1 amounts ), produces changes in the body, the mind, or both.  This ( 2 definition ), however, does not clearly ( 3 ) drugs from what we usually think of as food.  The difference between a drug and a ( 4 poison ) is also unclear.  All drugs become poisons in large amounts, and many poisons are useful drugs in carefully ( 5 ) amounts.  Is alcohol, ( 6 ), a food, a drug, or a poison?  It can be any of the three, ( 7 ) how we use it.",
+  "questions": [
+    {
+      "answer": "量",
+      "choices": [
+        "割合",
+        "量",
+        "回数",
+        "濃度"
+      ],
+      "ex": "amount は「量」。in small amounts は「少量で」。",
+      "hint": "amounts の意味を選びなさい。",
+      "target": "amounts",
+      "type": "meaning"
+    },
+    {
+      "answer": "定義",
+      "choices": [
+        "証拠",
+        "分類",
+        "仮説",
+        "定義"
+      ],
+      "ex": "definition は「定義」。This definition は直前に述べられた drug の定義を指す。",
+      "hint": "definition の意味を選びなさい。",
+      "target": "definition",
+      "type": "meaning"
+    },
+    {
+      "answer": "separate",
+      "choices": [
+        "separate",
+        "protect",
+        "rescue",
+        "hide"
+      ],
+      "ex": "separate A from B は「AをBから分ける、区別する」。ここでは薬物と通常食べ物と考えるものを明確に区別すること。"
+    },
+    {
+      "answer": "毒物",
+      "choices": [
+        "栄養素",
+        "香料",
+        "毒物",
+        "燃料"
+      ],
+      "ex": "poison は「毒、毒物」。薬物と毒物の違いも明確ではないと述べている。",
+      "hint": "poison の意味を選びなさい。",
+      "target": "poison",
+      "type": "meaning"
+    },
+    {
+      "answer": "controlled",
+      "choices": [
+        "connected",
+        "controlled",
+        "continued",
+        "exaggerated"
+      ],
+      "ex": "control は「～を管理する、調整する」。in carefully controlled amounts は「注意深く調整された量で」。"
+    },
+    {
+      "answer": "for instance",
+      "choices": [
+        "in advance",
+        "on purpose",
+        "by mistake",
+        "for instance"
+      ],
+      "ex": "for instance は「例えば」。薬物・食べ物・毒物の区別を考える具体例としてアルコールを挙げている。"
+    },
+    {
+      "answer": "depending on",
+      "choices": [
+        "regardless of",
+        "instead of",
+        "depending on",
+        "in addition to"
+      ],
+      "ex": "depend on ～ は「～次第である、～による」。depending on how we use it は「それをどう使うかによって」。"
+    }
+  ]
+}

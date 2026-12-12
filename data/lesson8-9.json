@@ -1,0 +1,281 @@
+{
+  "passage": "Gender ( 1 bias ) is deeply ( 2 rooted ) in culture, and it is sometimes amazing how ( 3 fixed ) children’s ( 4 ) are, even at an early stage of their lives. We ( 5 tend to ) find more boys than girls who wish to be professional athletes. Doctors and scientists are often more popular as future ( 6 occupations ) among boys, though more girls have similar goals in these fields than ( 7 a decade ) ago.\n\nGender bias is also rooted in ( 8 perceptions ). One day at a British school, four professionals ― a firefighter, a scientist, a ballet dancer, and a nurse ― were invited to meet the students. This was an ( 9 occasion ) to ( 10 challenge ) the gender bias held by the children. They were excited to learn that a strong, muscular man was a ballet dancer, and a ( 11 rather ) short, slim woman was a ( 12 ) firefighter. Some children seemed ( 13 ) at the ( 14 gap ) between what they were seeing and what they had in mind before the event.\n\nGender bias has a great impact ( 15 ) our perception, and it might seem difficult to change. However, the story of Michelle Wu suggests ( 16 otherwise ). Michelle became the mayor of Boston in 2021, the first woman to hold that ( 17 ). On the day of her election, her little son asked, “Mom, can a boy become a mayor, too?” Just one instance was enough for him to ( 18 form ) a bias that is completely the ( 19 ) of what ( 20 society ) had shared for a long time. With a wider ( 21 range ) of role models, children will be able to ( 22 pursue ) their dreams more freely and gender bias can be ( 23 ).",
+  "questions": [
+    {
+      "answer": "偏見",
+      "choices": [
+        "偏見",
+        "習慣",
+        "知識",
+        "能力"
+      ],
+      "ex": "bias は「偏見、先入観」。gender bias は性別に基づく偏見。",
+      "hint": "bias の意味を選びなさい。",
+      "target": "bias",
+      "type": "meaning"
+    },
+    {
+      "answer": "根づいている",
+      "choices": [
+        "隠れている",
+        "根づいている",
+        "失われている",
+        "広がっている"
+      ],
+      "ex": "be rooted in ～ は「～に根づいている」。ここでは文化に深く根づいていること。",
+      "hint": "rooted の意味を選びなさい。",
+      "target": "rooted",
+      "type": "meaning"
+    },
+    {
+      "answer": "固定された",
+      "choices": [
+        "柔軟な",
+        "一時的な",
+        "固定された",
+        "曖昧な"
+      ],
+      "ex": "fixed は「固定された、変わらない」。子どもの考え方が既に固定されていることを表す。",
+      "hint": "fixed の意味を選びなさい。",
+      "target": "fixed",
+      "type": "meaning"
+    },
+    {
+      "answer": "views",
+      "choices": [
+        "voices",
+        "duties",
+        "grades",
+        "views"
+      ],
+      "ex": "view は「意見、考え方」。children’s views は「子どもたちの考え方」。"
+    },
+    {
+      "answer": "～する傾向がある",
+      "choices": [
+        "～する傾向がある",
+        "～することを拒む",
+        "～することを決める",
+        "～する必要がある"
+      ],
+      "ex": "tend to do は「～する傾向がある」。",
+      "hint": "tend to の意味を選びなさい。",
+      "target": "tend to",
+      "type": "meaning"
+    },
+    {
+      "answer": "職業",
+      "choices": [
+        "資格",
+        "職業",
+        "収入",
+        "目標"
+      ],
+      "ex": "occupation は「職業」。future occupations は「将来の職業」。",
+      "hint": "occupations の意味を選びなさい。",
+      "target": "occupations",
+      "type": "meaning"
+    },
+    {
+      "answer": "10年間",
+      "choices": [
+        "1年間",
+        "5年間",
+        "10年間",
+        "100年間"
+      ],
+      "ex": "a decade は「10年間」。a decade ago は「10年前」。",
+      "hint": "a decade の意味を選びなさい。",
+      "target": "a decade",
+      "type": "meaning"
+    },
+    {
+      "answer": "認識",
+      "choices": [
+        "記憶",
+        "感情",
+        "予測",
+        "認識"
+      ],
+      "ex": "perception は「認識、物事の捉え方」。",
+      "hint": "perceptions の意味を選びなさい。",
+      "target": "perceptions",
+      "type": "meaning"
+    },
+    {
+      "answer": "機会",
+      "choices": [
+        "機会",
+        "義務",
+        "原因",
+        "結果"
+      ],
+      "ex": "occasion はここでは「機会」。an occasion to do は「～する機会」。",
+      "hint": "occasion の意味を選びなさい。",
+      "target": "occasion",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に異議を唱える",
+      "choices": [
+        "～を受け入れる",
+        "～に異議を唱える",
+        "～を広める",
+        "～を見落とす"
+      ],
+      "ex": "challenge はここでは「～に異議を唱える、疑問を投げかける」。子どもたちのジェンダーバイアスを問い直すこと。",
+      "hint": "challenge の意味を選びなさい。",
+      "target": "challenge",
+      "type": "meaning"
+    },
+    {
+      "answer": "かなり",
+      "choices": [
+        "ほとんど～ない",
+        "完全に",
+        "かなり",
+        "再び"
+      ],
+      "ex": "rather はここでは程度を表す副詞で「かなり、やや」。rather short は「かなり小柄な」。",
+      "hint": "rather の意味を選びなさい。",
+      "target": "rather",
+      "type": "meaning"
+    },
+    {
+      "answer": "courageous",
+      "choices": [
+        "cowardly",
+        "careless",
+        "helpless",
+        "courageous"
+      ],
+      "ex": "courageous は「勇気のある」。courage（勇気）の形容詞。"
+    },
+    {
+      "answer": "puzzled",
+      "choices": [
+        "puzzled",
+        "relaxed",
+        "satisfied",
+        "bored"
+      ],
+      "ex": "puzzled は「困惑した、当惑した」。seem puzzled at ～ は「～に困惑しているように見える」。"
+    },
+    {
+      "answer": "隔たり",
+      "choices": [
+        "共通点",
+        "隔たり",
+        "順序",
+        "原因"
+      ],
+      "ex": "gap は「隔たり、差」。a gap between A and B は「AとBの間の隔たり」。",
+      "hint": "gap の意味を選びなさい。",
+      "target": "gap",
+      "type": "meaning"
+    },
+    {
+      "answer": [
+        "on",
+        "upon"
+      ],
+      "ex": "have a great impact on ～ は「～に大きな影響を与える」。",
+      "type": "cloze_text"
+    },
+    {
+      "answer": "そうではないことを",
+      "choices": [
+        "そのとおりであることを",
+        "そうではないことを",
+        "まだ不明であることを",
+        "すでに解決したことを"
+      ],
+      "ex": "otherwise はここでは「そうではなく、そうでないことを」の意味。suggest otherwise は「そうではないことを示唆する」。ジェンダーバイアスを変えるのは難しいという直前の内容に対し、Michelle Wuの話はそうではないことを示している。",
+      "hint": "otherwise の意味を選びなさい。",
+      "target": "otherwise",
+      "type": "meaning"
+    },
+    {
+      "answer": "position",
+      "choices": [
+        "promise",
+        "position",
+        "opinion",
+        "habit"
+      ],
+      "ex": "position はここでは「地位、役職」。hold a position は「役職に就いている」。"
+    },
+    {
+      "answer": "～を形成する",
+      "choices": [
+        "～を取り除く",
+        "～を伝える",
+        "～を形成する",
+        "～を隠す"
+      ],
+      "ex": "form は「～を形作る、形成する」。form a bias は「偏見を形成する」。",
+      "hint": "form の意味を選びなさい。",
+      "target": "form",
+      "type": "meaning"
+    },
+    {
+      "answer": "opposite",
+      "choices": [
+        "cause",
+        "result",
+        "purpose",
+        "opposite"
+      ],
+      "ex": "the opposite of ～ は「～の正反対」。従来の社会の偏見とは逆の考え方を表す。"
+    },
+    {
+      "answer": "社会",
+      "choices": [
+        "社会",
+        "家庭",
+        "学校",
+        "個人"
+      ],
+      "ex": "society は「社会」。社会が長い間共有してきた考え方を指す。",
+      "hint": "society の意味を選びなさい。",
+      "target": "society",
+      "type": "meaning"
+    },
+    {
+      "answer": "範囲",
+      "choices": [
+        "基準",
+        "範囲",
+        "割合",
+        "平均"
+      ],
+      "ex": "range は「範囲、幅」。a wider range of role models は「より幅広い模範となる人物」。",
+      "hint": "range の意味を選びなさい。",
+      "target": "range",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を追い求める",
+      "choices": [
+        "～を諦める",
+        "～を忘れる",
+        "～を追い求める",
+        "～を妨げる"
+      ],
+      "ex": "pursue は「～を追い求める」。pursue one’s dreams は「自分の夢を追い求める」。",
+      "hint": "pursue の意味を選びなさい。",
+      "target": "pursue",
+      "type": "meaning"
+    },
+    {
+      "answer": "overcome",
+      "choices": [
+        "preserved",
+        "defended",
+        "repeated",
+        "overcome"
+      ],
+      "ex": "overcome は「～を克服する」。can be overcome は受動態で「克服できる」。"
+    }
+  ]
+}
