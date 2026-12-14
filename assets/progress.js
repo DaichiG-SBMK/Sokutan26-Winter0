@@ -557,8 +557,7 @@ const studyDays={
       {
         "id": "lesson33-35",
         "title": "Lesson 33-35　言葉はどれほど人を傷つけるか (1)-(3)",
-        "count": null,
-        "pending": true
+        "count": 30
       }
     ],
     "shadow": [
@@ -607,8 +606,7 @@ const studyDays={
       {
         "id": "lesson36-37",
         "title": "Lesson 36-37　真実を使ったうそ (1)-(2)",
-        "count": null,
-        "pending": true
+        "count": 26
       }
     ],
     "shadow": [
@@ -645,8 +643,7 @@ const studyDays={
       {
         "id": "lesson38-39",
         "title": "Lesson 38-39　フェイクニュースの拡散 (1)-(2)",
-        "count": null,
-        "pending": true
+        "count": 21
       }
     ],
     "shadow": [
@@ -684,8 +681,7 @@ const studyDays={
       {
         "id": "lesson40-42",
         "title": "Lesson 40-42　メルボルンのデジタル緑化活動 (1)-(3)",
-        "count": null,
-        "pending": true
+        "count": 33
       }
     ],
     "shadow": [
@@ -736,8 +732,7 @@ const studyDays={
       {
         "id": "lesson43-45",
         "title": "Lesson 43-45　hyggeとは (1)-(3)",
-        "count": null,
-        "pending": true
+        "count": 21
       }
     ],
     "shadow": [
@@ -788,8 +783,7 @@ const studyDays={
       {
         "id": "lesson47-49",
         "title": "Lesson 47-49　コーヒーと心臓疾患 (1)-(3)",
-        "count": null,
-        "pending": true
+        "count": 17
       }
     ],
     "shadow": [
@@ -839,14 +833,12 @@ const studyDays={
       {
         "id": "lesson23",
         "title": "Lesson 23　ネコの習性",
-        "count": null,
-        "pending": true
+        "count": 8
       },
       {
         "id": "lesson46",
-        "title": "Lesson 46　「評価」の落とし穴",
-        "count": null,
-        "pending": true
+        "title": "Lesson 46　「**」の落とし穴",
+        "count": 15
       }
     ],
     "shadow": [
@@ -857,7 +849,7 @@ const studyDays={
       },
       {
         "id": "lesson46",
-        "title": "Lesson 46　「評価」の落とし穴",
+        "title": "Lesson 46　「**」の落とし穴",
         "pending": false
       }
     ],

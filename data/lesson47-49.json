@@ -1,0 +1,226 @@
+{
+  "passage": "Drinking coffee ― particularly two to three cups a day ― is not only associated with a lower risk of heart disease and dangerous heart rhythms but also with living longer, according to studies being ( 1 presented ) at the American College of *Cardiology’s 71st ( 2 Annual ) Scientific Session. These trends held true for both people with and without *cardiovascular disease. Researchers said the analyses ― the largest to look at coffee’s ( 3 potential ) role in heart disease and death ―provide reassurance that coffee isn’t tied to new or ( 4 worsening ) heart disease and may actually be heart protective.\n\n“Because coffee can quicken heart rate, some people worry that drinking it could trigger or worsen certain heart issues. This is where general medical advice to stop drinking coffee may come from. But our data suggest that daily coffee ( 5 intake ) shouldn’t be discouraged, but rather included as a part of a healthy diet for people with and without heart disease,” said Peter M. Kistler, MD, professor and head of *arrhythmia research at the Alfred Hospital and Baker Heart Institute in Melbourne, Australia, and the study’s senior author. “We found coffee drinking had either a ( 6 neutral ) effect ― meaning that it did no ( 7 harm ) ― or was associated with benefits to heart health.”\n\nKistler and his team used data from the UK BioBank, a large-scale *prospective database with health information from over half a million people who were followed for at least 10 years. Researchers looked at varying levels of coffee consumption ranging from up to a cup to more than six cups a day and the relationship with heart rhythm problems (arrhythmias); cardiovascular disease, including *coronary artery disease, ( 8 heart failure ) and ( 9 stroke ); and total and heart-related deaths among people both with and without cardiovascular disease. Patients were grouped by how much coffee they reported drinking each day: 0, <1, 1, 2-3, 4-5, >5 cups/day. Coffee drinking was assessed from questionnaires ( 10 completed ) upon ( 11 entry ) into the registry. Overall, they either found no effect or, in many cases, ( 12 significant ) reductions in cardiovascular risk after controlling for exercise, alcohol, smoking, ( 13 diabetes ) and high blood pressure that could also play a role in heart health and ( 14 longevity ).\n\nFor the first study, researchers examined data from 382,535 individuals without known heart disease to see whether coffee drinking played a role in the ( 15 development ) of heart disease or stroke during the 10 years of follow up. Participants’ average age was 57 years and half were women. In general, having two to three cups of coffee a day was associated with the greatest benefit, translating to a 10%-15% lower risk of developing coronary heart disease, heart failure, a heart rhythm problem, or dying for any reason. The risk of stroke or heart-related death was lowest among people who drank one cup of coffee a day. Researchers did observe a U-shaped relationship with coffee intake and new heart rhythm problems. The maximum benefit was seen among people drinking two to three cups of coffee a day with less benefit seen among those drinking more or less.\n\nThe second study included 34,279 individuals who had some form of cardiovascular disease at baseline. Coffee intake at two to three cups a day was associated with lower odds of dying compared with having no coffee. Importantly, consuming any amount of coffee was not associated with a higher risk of heart rhythm problems, including *atrial fibrillation (AFib) or *atrial flutter, which Kistler said is often what ( 16 clinicians ) are concerned about. Of the 24,111 people included in the ( 17 analysis ) who had an arrhythmia at baseline, drinking coffee was associated with a lower risk of death. For example, people with AFib who drank one cup of coffee a day were nearly 20% less likely to die than non-coffee drinkers.\n\n*cardiology「心臓 (病) 学」 *cardiovascular「心臓血管の」 *arrhythmia「不整脈」 *prospective database「前向きデータベース(登録時点から未来に向かって収集されたデータベース)」 *coronary artery「冠動脈」\n*atrial fibrillation (AFib)「心房細動」 *atrial flutter「心房粗動」",
+  "questions": [
+    {
+      "answer": "発表される",
+      "choices": [
+        "批判される",
+        "発表される",
+        "中止される",
+        "修正される"
+      ],
+      "ex": "present は「～を提示する、発表する」。studies being presented は「発表される研究」で、being presented は現在分詞の受動形として studies を後ろから修飾している。",
+      "hint": "presented の意味を選びなさい。",
+      "target": "presented",
+      "type": "meaning"
+    },
+    {
+      "answer": "年1回の",
+      "choices": [
+        "毎月の",
+        "毎週の",
+        "毎日の",
+        "年1回の"
+      ],
+      "ex": "annual は「年1回の、毎年の」。Annual Scientific Session は「年次学術集会」。",
+      "hint": "Annual の意味を選びなさい。",
+      "target": "Annual",
+      "type": "meaning"
+    },
+    {
+      "answer": "潜在的な",
+      "choices": [
+        "潜在的な",
+        "決定的な",
+        "一時的な",
+        "例外的な"
+      ],
+      "ex": "potential は形容詞で「潜在的な、可能性のある」。coffee’s potential role は「コーヒーが果たす可能性のある役割」。名詞では「可能性、潜在能力」。",
+      "hint": "potential の意味を選びなさい。",
+      "target": "potential",
+      "type": "meaning"
+    },
+    {
+      "answer": "悪化しつつある",
+      "choices": [
+        "改善しつつある",
+        "安定している",
+        "悪化しつつある",
+        "回復しつつある"
+      ],
+      "ex": "worsen は「悪化する、～を悪化させる」。worsening heart disease は「悪化しつつある心臓疾患」。現在分詞が名詞を修飾している。",
+      "hint": "worsening の意味を選びなさい。",
+      "target": "worsening",
+      "type": "meaning"
+    },
+    {
+      "answer": "摂取",
+      "choices": [
+        "排出",
+        "摂取",
+        "供給",
+        "生産"
+      ],
+      "ex": "intake は「摂取、摂取量」。daily coffee intake は「毎日のコーヒーの摂取」。",
+      "hint": "intake の意味を選びなさい。",
+      "target": "intake",
+      "type": "meaning"
+    },
+    {
+      "answer": "中立的な",
+      "choices": [
+        "有害な",
+        "有益な",
+        "不安定な",
+        "中立的な"
+      ],
+      "ex": "neutral は「中立的な」。a neutral effect はここでは有益でも有害でもない影響を指す。",
+      "hint": "neutral の意味を選びなさい。",
+      "target": "neutral",
+      "type": "meaning"
+    },
+    {
+      "answer": "害",
+      "choices": [
+        "害",
+        "利益",
+        "責任",
+        "義務"
+      ],
+      "ex": "harm は名詞で「害、損害」、動詞で「～に害を与える」。do harm は「害を与える」、do no harm は「害を与えない」。",
+      "hint": "harm の意味を選びなさい。",
+      "target": "harm",
+      "type": "meaning"
+    },
+    {
+      "answer": "心不全",
+      "choices": [
+        "心筋梗塞",
+        "心房細動",
+        "心不全",
+        "心停止"
+      ],
+      "ex": "heart failure は「心不全」。heart は「心臓」、failure は「機能不全、失敗」。心不全は心臓の働きが不十分になった状態を指し、心停止とは異なる。",
+      "hint": "heart failure の意味を選びなさい。",
+      "target": "heart failure",
+      "type": "meaning"
+    },
+    {
+      "answer": "脳卒中",
+      "choices": [
+        "高血圧",
+        "脳卒中",
+        "肺炎",
+        "貧血"
+      ],
+      "ex": "stroke はこの医療の文脈では「脳卒中」。ほかに「一打ち」「ひと泳ぎの動作」などの意味もある。",
+      "hint": "stroke の意味を選びなさい。",
+      "target": "stroke",
+      "type": "meaning"
+    },
+    {
+      "answer": "記入を終えた",
+      "choices": [
+        "配布された",
+        "破棄された",
+        "翻訳された",
+        "記入を終えた"
+      ],
+      "ex": "complete は「～を完了する」。questionnaires completed upon entry into the registry は「登録時に記入を終えた（記入された）質問票」。completed は過去分詞で questionnaires を後ろから修飾している。",
+      "hint": "completed の意味を選びなさい。",
+      "target": "completed",
+      "type": "meaning"
+    },
+    {
+      "answer": "登録",
+      "choices": [
+        "登録",
+        "退会",
+        "更新",
+        "削除"
+      ],
+      "ex": "entry は「入ること、参加、登録」。upon entry into the registry は「登録簿への登録時に」。upon ～ はここでは「～の時に」。",
+      "hint": "entry の意味を選びなさい。",
+      "target": "entry",
+      "type": "meaning"
+    },
+    {
+      "answer": "統計的に有意な",
+      "choices": [
+        "わずかな",
+        "一時的な",
+        "統計的に有意な",
+        "偶発的な"
+      ],
+      "ex": "significant は「重要な、かなりの」。統計や研究の文脈では「統計的に有意な」という意味でも使われる。ここでは研究で認められたリスクの低下を述べている。統計的有意性と効果の大きさは別の概念。",
+      "hint": "significant の意味を選びなさい。",
+      "target": "significant",
+      "type": "meaning"
+    },
+    {
+      "answer": "糖尿病",
+      "choices": [
+        "喘息",
+        "糖尿病",
+        "貧血",
+        "肺炎"
+      ],
+      "ex": "diabetes は「糖尿病」。本文では研究結果に影響し得る要因の一つとして挙げられている。",
+      "hint": "diabetes の意味を選びなさい。",
+      "target": "diabetes",
+      "type": "meaning"
+    },
+    {
+      "answer": "長寿",
+      "choices": [
+        "体力",
+        "免疫力",
+        "回復力",
+        "長寿"
+      ],
+      "ex": "longevity は「長寿、寿命の長さ」。heart health and longevity は「心臓の健康と長寿」。",
+      "hint": "longevity の意味を選びなさい。",
+      "target": "longevity",
+      "type": "meaning"
+    },
+    {
+      "answer": "発症",
+      "choices": [
+        "発症",
+        "予防",
+        "診断",
+        "治療"
+      ],
+      "ex": "development は「発達、発展」。病気については「発症」という意味になる。the development of heart disease or stroke は「心臓疾患や脳卒中の発症」。",
+      "hint": "development の意味を選びなさい。",
+      "target": "development",
+      "type": "meaning"
+    },
+    {
+      "answer": "臨床医",
+      "choices": [
+        "薬剤師",
+        "医学生",
+        "臨床医",
+        "患者"
+      ],
+      "ex": "clinician は「臨床医、臨床に携わる医療専門職」。ここでは患者の診療を行う医師を指す。clinical は「臨床の」。",
+      "hint": "clinicians の意味を選びなさい。",
+      "target": "clinicians",
+      "type": "meaning"
+    },
+    {
+      "answer": "分析",
+      "choices": [
+        "実験",
+        "分析",
+        "仮説",
+        "予測"
+      ],
+      "ex": "analysis は「分析、解析」。複数形は analyses（本文第1段落にも登場）。動詞は analyze（米）/ analyse（英）。",
+      "hint": "analysis の意味を選びなさい。",
+      "target": "analysis",
+      "type": "meaning"
+    }
+  ]
+}
