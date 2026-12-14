@@ -519,8 +519,7 @@ const studyDays={
       {
         "id": "lesson31-32",
         "title": "Lesson 31-32　科学者セシリア・ペインの学生時代 (1)-(2)",
-        "count": null,
-        "pending": true
+        "count": 28
       }
     ],
     "shadow": [

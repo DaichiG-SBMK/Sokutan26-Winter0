@@ -1,0 +1,369 @@
+{
+  "passage": "( 1 Hydrogen ) is a basic building block of the universe. We know that it existed soon after the universe was born and that it still appears as a large part of the *interstellar medium in which stars form. It is also the ( 2 nuclear ) ( 3 fuel ) that keeps stars *radiating great amounts of energy as they ( 4 evolve ) over ages to create the chemical ( 5 elements ).\n\nBut how did we learn that hydrogen is a widespread and fundamental part of the universe? Not enough people know that the ( 6 cosmic ) importance of hydrogen was first ( 7 grasped ) by a student, Cecilia Payne, who in 1925 ( 8 discovered ) hydrogen in the stars. ( 9 Indeed ), she ( 10 earned ) a PhD at a time when it was still extremely difficult for women to do so, and did ( 11 breakthrough ) research for her ( 12 thesis ). For all the success of her science, her story also shows the barriers and sexism that made it difficult for women to ( 13 fulfil ) their scientific goals.\n\nCecilia Payne was born in Wendover, England, in 1900. Her father died when she was four, but her mother Emma saw that she had a ( 14 gifted ) child who wanted to be a scientist. Emma enrolled her daughter in St Paul’s School for Girls in London, which was well ( 15 equipped ) to teach science. She ( 16 thrived ) there and, as Payne later wrote in her ( 17 autobiography ), she would ( 18 sneak ) up to the science lab for “a little ( 19 worship ) service of my own, ( 20 adoring ) the chemical elements.”\n\nHer ( 21 advanced ) science education began in 1919 when she entered the University of Cambridge on a ( 22 scholarship ). There, she studied *botany, her first love, as well as ( 23 physics ) and chemistry ― despite the fact that at the time, the university did not offer degrees to women. At Cambridge, as the only woman in class, she found herself being ( 24 humiliated ). University ( 25 regulations ) at the time required that she sit in the front row. As she relates in her autobiography, “At every lecture Professor Rutherford would ( 26 gaze at ) me *pointedly ... and would begin in his loud voice: ‘Ladies and gentlemen.’ All the boys regularly greeted this remark with loud ( 27 applause ) and stamping with their feet ... at every lecture I wished I could ( 28 sink ) into the earth.”\n\n*interstellar medium「星間物質」 *radiate「を放射する」\n*botany「植物学」 *pointedly「辛辣に;あからさまに」",
+  "questions": [
+    {
+      "answer": "水素",
+      "choices": [
+        "酸素",
+        "窒素",
+        "水素",
+        "炭素"
+      ],
+      "ex": "hydrogen は「水素」。元素記号は H。basic building block は「基本的な構成要素」。",
+      "hint": "Hydrogen の意味を選びなさい。",
+      "target": "Hydrogen",
+      "type": "meaning"
+    },
+    {
+      "answer": "原子核の",
+      "choices": [
+        "原子核の",
+        "電気の",
+        "磁気の",
+        "太陽の"
+      ],
+      "ex": "nuclear は「原子核の、原子力の」。nuclear fuel は「核燃料」。",
+      "hint": "nuclear の意味を選びなさい。",
+      "target": "nuclear",
+      "type": "meaning"
+    },
+    {
+      "answer": "燃料",
+      "choices": [
+        "廃棄物",
+        "装置",
+        "溶媒",
+        "燃料"
+      ],
+      "ex": "fuel は「燃料」。nuclear fuel は「核燃料」。",
+      "hint": "fuel の意味を選びなさい。",
+      "target": "fuel",
+      "type": "meaning"
+    },
+    {
+      "answer": "進化する",
+      "choices": [
+        "衰退する",
+        "進化する",
+        "停止する",
+        "消滅する"
+      ],
+      "ex": "evolve は「進化する、徐々に発展する」。ここでは恒星が長い年月をかけて進化すること。",
+      "hint": "evolve の意味を選びなさい。",
+      "target": "evolve",
+      "type": "meaning"
+    },
+    {
+      "answer": "元素",
+      "choices": [
+        "細胞",
+        "組織",
+        "器官",
+        "元素"
+      ],
+      "ex": "element は「要素、元素」。chemical elements は「化学元素」。",
+      "hint": "elements の意味を選びなさい。",
+      "target": "elements",
+      "type": "meaning"
+    },
+    {
+      "answer": "宇宙の",
+      "choices": [
+        "地理上の",
+        "歴史上の",
+        "宇宙の",
+        "生物学上の"
+      ],
+      "ex": "cosmic は「宇宙の」。the cosmic importance of hydrogen は「宇宙における水素の重要性」。",
+      "hint": "cosmic の意味を選びなさい。",
+      "target": "cosmic",
+      "type": "meaning"
+    },
+    {
+      "answer": "理解された",
+      "choices": [
+        "理解された",
+        "否定された",
+        "隠された",
+        "無視された"
+      ],
+      "ex": "grasp は「～をつかむ、理解する」。ここでは比喩的な意味で、was first grasped は「初めて理解された」。",
+      "hint": "grasped の意味を選びなさい。",
+      "target": "grasped",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を発見した",
+      "choices": [
+        "～を発明した",
+        "～を発見した",
+        "～を製造した",
+        "～を輸送した"
+      ],
+      "ex": "discover は「～を発見する」。invent（～を発明する）と区別する。",
+      "hint": "discovered の意味を選びなさい。",
+      "target": "discovered",
+      "type": "meaning"
+    },
+    {
+      "answer": "実際",
+      "choices": [
+        "実際",
+        "おそらく",
+        "偶然にも",
+        "その代わりに"
+      ],
+      "ex": "indeed は「実際、確かに」。ここでは前の内容を補強している。",
+      "hint": "Indeed の意味を選びなさい。",
+      "target": "Indeed",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を取得した",
+      "choices": [
+        "～を授与した",
+        "～を放棄した",
+        "～を延期した",
+        "～を取得した"
+      ],
+      "ex": "earn は「～を稼ぐ、努力して得る」。earn a PhD は「博士号を取得する」。",
+      "hint": "earned の意味を選びなさい。",
+      "target": "earned",
+      "type": "meaning"
+    },
+    {
+      "answer": "画期的な",
+      "choices": [
+        "日常的な",
+        "画期的な",
+        "伝統的な",
+        "予備的な"
+      ],
+      "ex": "breakthrough は名詞で「大きな進展、突破口」。breakthrough research では名詞が research を修飾し、「画期的な研究」となる。",
+      "hint": "breakthrough の意味を選びなさい。",
+      "target": "breakthrough",
+      "type": "meaning"
+    },
+    {
+      "answer": "学位論文",
+      "choices": [
+        "教科書",
+        "日記",
+        "学位論文",
+        "契約書"
+      ],
+      "ex": "thesis は「論文、学位論文」。ここでは博士号取得のための論文を指す。",
+      "hint": "thesis の意味を選びなさい。",
+      "target": "thesis",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を達成する",
+      "choices": [
+        "～を設定する",
+        "～を達成する",
+        "～を変更する",
+        "～を放棄する"
+      ],
+      "ex": "fulfil は「～を果たす、達成する」。fulfil one's goals は「目標を達成する」。fulfil はイギリス式のつづりで、アメリカ式では fulfill。",
+      "hint": "fulfil の意味を選びなさい。",
+      "target": "fulfil",
+      "type": "meaning"
+    },
+    {
+      "answer": "才能のある",
+      "choices": [
+        "経験豊富な",
+        "礼儀正しい",
+        "忍耐強い",
+        "才能のある"
+      ],
+      "ex": "gifted は「才能のある、天賦の才を持つ」。a gifted child は「才能のある子供」。",
+      "hint": "gifted の意味を選びなさい。",
+      "target": "gifted",
+      "type": "meaning"
+    },
+    {
+      "answer": "設備が整った",
+      "choices": [
+        "制限された",
+        "孤立した",
+        "設備が整った",
+        "混雑した"
+      ],
+      "ex": "equip は「～に設備を備え付ける」。be well equipped to do は「～するための設備などが十分に整っている」。",
+      "hint": "equipped の意味を選びなさい。",
+      "target": "equipped",
+      "type": "meaning"
+    },
+    {
+      "answer": "順調に成長した",
+      "choices": [
+        "順調に成長した",
+        "ひそかに退学した",
+        "次第に衰弱した",
+        "突然転校した"
+      ],
+      "ex": "thrive は「繁栄する、順調に成長する」。ここでは学校で才能を伸ばしたことを表す。",
+      "hint": "thrived の意味を選びなさい。",
+      "target": "thrived",
+      "type": "meaning"
+    },
+    {
+      "answer": "自伝",
+      "choices": [
+        "小説",
+        "詩集",
+        "辞書",
+        "自伝"
+      ],
+      "ex": "autobiography は「自伝」。auto- は「自己」、biography は「伝記」。",
+      "hint": "autobiography の意味を選びなさい。",
+      "target": "autobiography",
+      "type": "meaning"
+    },
+    {
+      "answer": "こっそり行く",
+      "choices": [
+        "急いで戻る",
+        "こっそり行く",
+        "堂々と入る",
+        "偶然出会う"
+      ],
+      "ex": "sneak は「こっそり行く、忍び込む」。sneak up to the science lab は「こっそり科学実験室へ行く」。would は過去の習慣を表す。",
+      "hint": "sneak の意味を選びなさい。",
+      "target": "sneak",
+      "type": "meaning"
+    },
+    {
+      "answer": "礼拝",
+      "choices": [
+        "礼拝",
+        "講義",
+        "討論",
+        "実験"
+      ],
+      "ex": "worship は「礼拝、崇拝」。worship service は「礼拝」。ここでは科学への強い愛情を礼拝にたとえている。",
+      "hint": "worship の意味を選びなさい。",
+      "target": "worship",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を心から愛して",
+      "choices": [
+        "～を恐れて",
+        "～を疑って",
+        "～を心から愛して",
+        "～を軽視して"
+      ],
+      "ex": "adore は「～を熱愛する、崇拝する」。ここでは化学元素への強い愛情を表す。",
+      "hint": "adoring の意味を選びなさい。",
+      "target": "adoring",
+      "type": "meaning"
+    },
+    {
+      "answer": "高度な",
+      "choices": [
+        "初歩的な",
+        "一般的な",
+        "高度な",
+        "臨時の"
+      ],
+      "ex": "advanced は「高度な、上級の」。advanced science education は「高度な科学教育」。",
+      "hint": "advanced の意味を選びなさい。",
+      "target": "advanced",
+      "type": "meaning"
+    },
+    {
+      "answer": "奨学金",
+      "choices": [
+        "奨学金",
+        "授業料",
+        "給料",
+        "入学金"
+      ],
+      "ex": "scholarship は「奨学金」。on a scholarship は「奨学金を得て」。",
+      "hint": "scholarship の意味を選びなさい。",
+      "target": "scholarship",
+      "type": "meaning"
+    },
+    {
+      "answer": "物理学",
+      "choices": [
+        "心理学",
+        "経済学",
+        "社会学",
+        "物理学"
+      ],
+      "ex": "physics は「物理学」。physical は「物理的な、身体の」。",
+      "hint": "physics の意味を選びなさい。",
+      "target": "physics",
+      "type": "meaning"
+    },
+    {
+      "answer": "屈辱を与えられた",
+      "choices": [
+        "称賛された",
+        "屈辱を与えられた",
+        "励まされた",
+        "歓迎された"
+      ],
+      "ex": "humiliate は「～に屈辱を与える」。found herself being humiliated は「自分が屈辱を与えられていることに気づいた」。",
+      "hint": "humiliated の意味を選びなさい。",
+      "target": "humiliated",
+      "type": "meaning"
+    },
+    {
+      "answer": "規則",
+      "choices": [
+        "習慣",
+        "意見",
+        "予測",
+        "規則"
+      ],
+      "ex": "regulation は「規則、規定」。require that S (should) do は「S が～することを要求する」。原文の sit は動詞の原形。",
+      "hint": "regulations の意味を選びなさい。",
+      "target": "regulations",
+      "type": "meaning"
+    },
+    {
+      "answer": "～をじっと見る",
+      "choices": [
+        "～に耳を傾ける",
+        "～に近づく",
+        "～をじっと見る",
+        "～から目をそらす"
+      ],
+      "ex": "gaze at ～ は「～をじっと見る、見つめる」。",
+      "hint": "gaze at の意味を選びなさい。",
+      "target": "gaze at",
+      "type": "meaning"
+    },
+    {
+      "answer": "拍手",
+      "choices": [
+        "悲鳴",
+        "拍手",
+        "ため息",
+        "口笛"
+      ],
+      "ex": "applause は「拍手、称賛」。greet A with B は「A を B で迎える」。",
+      "hint": "applause の意味を選びなさい。",
+      "target": "applause",
+      "type": "meaning"
+    },
+    {
+      "answer": "沈む",
+      "choices": [
+        "沈む",
+        "浮かぶ",
+        "跳ねる",
+        "滑る"
+      ],
+      "ex": "sink は「沈む」。sink into the earth は「地面に沈む」で、ここでは恥ずかしさや屈辱から穴があったら入りたいという気持ちを表す。",
+      "hint": "sink の意味を選びなさい。",
+      "target": "sink",
+      "type": "meaning"
+    }
+  ]
+}
