@@ -1,0 +1,327 @@
+{
+  "passage": "① No more TV dinners, no more snacking with Paul McCartney on the kitchen stereo and certainly no listening to the more ( 1 intellectual ) bits of Radio 4 over breakfast. If you want to lose ( 2 weight ), the best accompaniment to a meal is the sound of your own ( 3 chewing ), a study suggests. Psychologists in the US have found that people consume less food when they can hear themselves eating. They believe the ( 4 effect ) to be so powerful that even simply telling somebody that they are eating a *crunchy snack makes them eat less. In a ( 5 considerable ) ( 6 benefit ) to those who cannot get through a packet of *crisps without making the noise of a small gunfight, experiments show that the more people ( 7 concentrate on ) the noise of their meal, the less they eat and they think the ( 8 flavours ) are more intense.\n\n② Gina Mohr, assistant ( 9 professor ) of marketing at Colorado State University, said the findings suggested that people who wanted to diet could cut down on ( 10 distracting ) sounds. In one experiment, Dr Mohr and a ( 11 colleague ) asked 71 students to sit in a room with a bowl of ten pretzels while wearing a pair of headphones. Half of the ( 12 ) had their ears flooded with white noise, ( 13 drowning out ) the sound of their chewing. They ate an average of four pretzels each. The other half, who were able to hear themselves eat much more distinctly, took 2.8 each.\n\n③ The marketing psychologists also sat 156 ( 14 undergraduates ) down in a room with eight baked crackers made from *pitta bread. One group read a piece of paper that said: “Our pitta crackers deliver the crunch you ( 15 crave ). You’ll love the crispy sound of each bite.” They each ate an average of one fewer than the other group, who were shown an ( 16 instruction ) that ( 17 emphasised ) the taste instead.\n\n④ The researchers believe that food ( 18 manufacturers ) have long understood this phenomenon. When the company behind the Magnum brand of ice creams changed their chocolate coating to stop it slipping off the bar, they *were inundated with ( 19 complaints ). It eventually ( 20 emerged ) that people had largely been buying the bars precisely because they liked the *brittleness of the chocolate and crackling noise it made when they ate it.\n\n⑤ “To our knowledge, this relationship had not been ( 21 examined ) in ( 22 existing ) research despite the importance that food sound has in the consumer environment,” the authors wrote in the ( 23 journal ) Food ( 24 Quality ) and ( 25 Preference ).\n\n*crunchy「パリパリと音がする」 *crisps「ポテトチップス」\n*pitta bread「ピタパン（トルコなどでよく食べられる平焼きパン）」\n*be inundated with ～「～であふれ返る，～が殺到する」  *brittleness「もろさ」",
+  "questions": [
+    {
+      "answer": "知的な",
+      "choices": [
+        "感情的な",
+        "知的な",
+        "身体的な",
+        "感覚的な"
+      ],
+      "ex": "intellectual は「知的な、知性に関する」。ここでは知的な内容のラジオ番組を指す。",
+      "hint": "intellectual の意味を選びなさい。",
+      "target": "intellectual",
+      "type": "meaning"
+    },
+    {
+      "answer": "体重",
+      "choices": [
+        "身長",
+        "体温",
+        "体力",
+        "体重"
+      ],
+      "ex": "weight は「重さ、体重」。lose weight は「体重を減らす、やせる」。",
+      "hint": "weight の意味を選びなさい。",
+      "target": "weight",
+      "type": "meaning"
+    },
+    {
+      "answer": "かむこと",
+      "choices": [
+        "かむこと",
+        "飲み込むこと",
+        "吸い込むこと",
+        "吐き出すこと"
+      ],
+      "ex": "chew は「～をかむ」。the sound of your own chewing は「自分自身がかむ音」。",
+      "hint": "chewing の意味を選びなさい。",
+      "target": "chewing",
+      "type": "meaning"
+    },
+    {
+      "answer": "効果",
+      "choices": [
+        "原因",
+        "目的",
+        "効果",
+        "条件"
+      ],
+      "ex": "effect は「効果、影響」。ここでは食べる音を聞くことで食べる量が減る効果を指す。believe O to be C は「O が C であると考える」。",
+      "hint": "effect の意味を選びなさい。",
+      "target": "effect",
+      "type": "meaning"
+    },
+    {
+      "answer": "かなりの",
+      "choices": [
+        "わずかな",
+        "かなりの",
+        "一時的な",
+        "偶然の"
+      ],
+      "ex": "considerable は「かなりの、相当な」。benefit の大きさを表す。considerate（思いやりのある）と区別する。",
+      "hint": "considerable の意味を選びなさい。",
+      "target": "considerable",
+      "type": "meaning"
+    },
+    {
+      "answer": "利益",
+      "choices": [
+        "負担",
+        "義務",
+        "損失",
+        "利益"
+      ],
+      "ex": "benefit は「利益、恩恵、利点」。ここでは食べる音を立てる人たちにとっての利点。",
+      "hint": "benefit の意味を選びなさい。",
+      "target": "benefit",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に集中する",
+      "choices": [
+        "～に集中する",
+        "～に反対する",
+        "～に依存する",
+        "～に適応する"
+      ],
+      "ex": "concentrate on ～ は「～に集中する」。the 比較級 ..., the 比較級 ... は「～すればするほど、ますます…」。",
+      "hint": "concentrate on の意味を選びなさい。",
+      "target": "concentrate on",
+      "type": "meaning"
+    },
+    {
+      "answer": "風味",
+      "choices": [
+        "香料",
+        "食感",
+        "風味",
+        "栄養素"
+      ],
+      "ex": "flavour は「風味、味」。intense は「強烈な」。flavours はイギリス式のつづりで、アメリカ式では flavors（単数形は flavor）。",
+      "hint": "flavours の意味を選びなさい。",
+      "target": "flavours",
+      "type": "meaning"
+    },
+    {
+      "answer": "教授",
+      "choices": [
+        "研究員",
+        "講演者",
+        "学生",
+        "教授"
+      ],
+      "ex": "professor は「教授」。assistant professor は「助教」などと訳される大学の職位。",
+      "hint": "professor の意味を選びなさい。",
+      "target": "professor",
+      "type": "meaning"
+    },
+    {
+      "answer": "気を散らす",
+      "choices": [
+        "気を散らす",
+        "気を落ち着かせる",
+        "気を引き締める",
+        "気を励ます"
+      ],
+      "ex": "distract は「～の注意をそらす」。distracting sounds は「気を散らす音」。",
+      "hint": "distracting の意味を選びなさい。",
+      "target": "distracting",
+      "type": "meaning"
+    },
+    {
+      "answer": "同僚",
+      "choices": [
+        "親戚",
+        "同僚",
+        "上司",
+        "生徒"
+      ],
+      "ex": "colleague は「同僚」。ここではモーア博士と一緒に実験を行った研究者を指す。",
+      "hint": "colleague の意味を選びなさい。",
+      "target": "colleague",
+      "type": "meaning"
+    },
+    {
+      "answer": "participants",
+      "choices": [
+        "manufacturers",
+        "servants",
+        "participants",
+        "researchers"
+      ],
+      "ex": "participant は「参加者」。直前の実験に参加した71人の学生を指す。half of the participants は「参加者の半数」。"
+    },
+    {
+      "answer": "～をかき消して",
+      "choices": [
+        "～を増幅して",
+        "～をかき消して",
+        "～を録音して",
+        "～を再現して"
+      ],
+      "ex": "drown out ～ は「～（の音）をかき消す」。ここではホワイトノイズがかむ音をかき消している。",
+      "hint": "drowning out の意味を選びなさい。",
+      "target": "drowning out",
+      "type": "meaning"
+    },
+    {
+      "answer": "大学の学部生",
+      "choices": [
+        "大学の学部生",
+        "大学院生",
+        "大学の教員",
+        "大学の卒業生"
+      ],
+      "ex": "undergraduate は「大学の学部生」。まだ学士号を取得していない大学生を指す。",
+      "hint": "undergraduates の意味を選びなさい。",
+      "target": "undergraduates",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を切望する",
+      "choices": [
+        "～を避ける",
+        "～を拒む",
+        "～を隠す",
+        "～を切望する"
+      ],
+      "ex": "crave は「～を切望する、～を強く欲する」。the crunch you crave は「あなたが求めるパリパリした食感や音」。",
+      "hint": "crave の意味を選びなさい。",
+      "target": "crave",
+      "type": "meaning"
+    },
+    {
+      "answer": "指示",
+      "choices": [
+        "報告",
+        "質問",
+        "指示",
+        "感想"
+      ],
+      "ex": "instruction は「指示、説明」。ここでは実験参加者に示された説明文を指す。",
+      "hint": "instruction の意味を選びなさい。",
+      "target": "instruction",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を強調した",
+      "choices": [
+        "～を無視した",
+        "～を強調した",
+        "～を比較した",
+        "～を否定した"
+      ],
+      "ex": "emphasise は「～を強調する」。ここでは音ではなく味を強調している。emphasised はイギリス式のつづりで、アメリカ式では emphasized（原形は emphasize）。",
+      "hint": "emphasised の意味を選びなさい。",
+      "target": "emphasised",
+      "type": "meaning"
+    },
+    {
+      "answer": "製造業者",
+      "choices": [
+        "製造業者",
+        "消費者",
+        "輸送業者",
+        "小売業者"
+      ],
+      "ex": "manufacturer は「製造業者、メーカー」。food manufacturers は「食品メーカー」。",
+      "hint": "manufacturers の意味を選びなさい。",
+      "target": "manufacturers",
+      "type": "meaning"
+    },
+    {
+      "answer": "苦情",
+      "choices": [
+        "提案",
+        "注文",
+        "称賛",
+        "苦情"
+      ],
+      "ex": "complaint は「苦情、不満」。be inundated with complaints は「苦情が殺到する」。",
+      "hint": "complaints の意味を選びなさい。",
+      "target": "complaints",
+      "type": "meaning"
+    },
+    {
+      "answer": "明らかになった",
+      "choices": [
+        "隠された",
+        "疑問視された",
+        "明らかになった",
+        "取り消された"
+      ],
+      "ex": "emerge は「現れる、明らかになる」。It emerged that ～ は「～ということが明らかになった」。",
+      "hint": "emerged の意味を選びなさい。",
+      "target": "emerged",
+      "type": "meaning"
+    },
+    {
+      "answer": "調査された",
+      "choices": [
+        "調査された",
+        "省略された",
+        "推奨された",
+        "禁止された"
+      ],
+      "ex": "examine は「～を調べる、検討する」。had not been examined は過去完了の受動態で「それまで調査されていなかった」。",
+      "hint": "examined の意味を選びなさい。",
+      "target": "examined",
+      "type": "meaning"
+    },
+    {
+      "answer": "既存の",
+      "choices": [
+        "将来の",
+        "架空の",
+        "一時的な",
+        "既存の"
+      ],
+      "ex": "existing は「既存の、現存する」。existing research は「既存の研究」。",
+      "hint": "existing の意味を選びなさい。",
+      "target": "existing",
+      "type": "meaning"
+    },
+    {
+      "answer": "学術誌",
+      "choices": [
+        "教科書",
+        "学術誌",
+        "辞書",
+        "小説"
+      ],
+      "ex": "journal は「雑誌、学術誌、日誌」。ここでは研究論文を掲載する学術誌を指す。",
+      "hint": "journal の意味を選びなさい。",
+      "target": "journal",
+      "type": "meaning"
+    },
+    {
+      "answer": "品質",
+      "choices": [
+        "数量",
+        "価格",
+        "品質",
+        "重量"
+      ],
+      "ex": "quality は「質、品質」。Food Quality and Preference は学術誌の名称。",
+      "hint": "Quality の意味を選びなさい。",
+      "target": "Quality",
+      "type": "meaning"
+    },
+    {
+      "answer": "好み",
+      "choices": [
+        "好み",
+        "習慣",
+        "義務",
+        "能力"
+      ],
+      "ex": "preference は「好み、優先すること」。Food Quality and Preference は食品の品質や嗜好に関する学術誌の名称。",
+      "hint": "Preference の意味を選びなさい。",
+      "target": "Preference",
+      "type": "meaning"
+    }
+  ]
+}

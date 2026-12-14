@@ -1,0 +1,405 @@
+{
+  "passage": "Here’s something that has always puzzled me, growing up in the US as a child of Russian parents. Whenever I or my friends were having our photos taken, we were told to say “cheese” and smile. But if my parents also happened to be in the photo, they were *stone-faced. So were my Russian ( 1 relatives ), in their vacation photos. My parents’ high-school graduation pictures show them with their young classmates looking ( 2 absolutely ) ( 3 depressed ).\n\nThis does not mean they are all unhappy! Quite the opposite. It’s just that ( 4 grinning ) without cause is not a skill Russians possess or even want. There’s even a Russian ( 5 saying ) that ( 6 translates ) as “laughing for no reason is a sign of stupidity.”\n\nRussians’ fondness for the gentle ( 7 frown ) seems very unusual to some foreigners. And the cultural difference goes both ways. Russians who move to America often ( 8 remark on ) the new experience of being smiled at by ( 9 strangers ).\n\nSo why is this? Why do some societies not encourage casual smiling? I got my answer when I came across a paper by Kuba Krys, a psychologist at the *Polish Academy of Sciences. In some countries, smiling might not be a sign of warmth or even respect. It’s ( 10 evidence ) that you’re a fool ― a tricky fool.\n\nKrys focused on a country’s “social ( 11 stability ).” Countries that are low on this ( 12 scale ) tend to have social systems like ( 13 law courts ) and health-care that are ( 14 unreliable ) and ( 15 unstable ). Therefore, people there view the future as ( 16 unpredictable ) and uncontrollable.\n\nSmiling is a sign of certainty and ( 17 confidence ), so when people in those countries smile, it might seem ( 18 ) to others around them. Why would you smile when ( 19 fate ) is an ( 20 invisible ) danger waiting to hurt you? You might, in those “low stability” countries, even be considered stupid for smiling.\n\nTo test this ( 21 theory ), Krys had thousands of people in 44 different countries ( 22 judge ) a series of eight smiling and non-smiling faces on a scale of honesty and ( 23 intelligence ). He compared their answers to each country’s ranking of social stability from a 2004 study of 62 societies.\n\nHe found that in countries like Germany and Switzerland, people with smiling faces were rated as *significantly more intelligent than non-smiling people. But in India, Iran, and Russia, those with smiling faces were considered significantly less intelligent. Even after controlling for other ( 24 factors ), like the economy, there was a strong ( 25 correlation ) between how unpredictable a society was and the ( 26 likelihood ) its members would consider smiling people unintelligent.\n\nIt’s ( 27 worth ) ( 28 noting ) that other studies have found there might be other social factors that play a greater role in emotional ( 29 expression ) ― which smiling is certainly a part of. And there’s evidence that some cultures don’t ( 30 value ) happiness very highly, which would affect how often people there force themselves to smile. Krys’ work could certainly be ( 31 expanded ) and repeated, but it might be comforting for any happy Americans who find themselves puzzled by a non-smiling situation like on a subway in Russia.\n\n*stone-faced「無表情な」\n*Polish Academy of Sciences「ポーランド科学アカデミー」\n*significantly「(統計的に)有意に」",
+  "questions": [
+    {
+      "answer": "親戚",
+      "choices": [
+        "同僚",
+        "隣人",
+        "親戚",
+        "知人"
+      ],
+      "ex": "relative は名詞で「親戚、親族」。ここではロシアにいる親戚を指す。",
+      "hint": "relatives の意味を選びなさい。",
+      "target": "relatives",
+      "type": "meaning"
+    },
+    {
+      "answer": "完全に",
+      "choices": [
+        "完全に",
+        "比較的",
+        "部分的に",
+        "おそらく"
+      ],
+      "ex": "absolutely は「完全に、全く」。ここでは depressed の程度を強めている。",
+      "hint": "absolutely の意味を選びなさい。",
+      "target": "absolutely",
+      "type": "meaning"
+    },
+    {
+      "answer": "落ち込んだ",
+      "choices": [
+        "緊張した",
+        "退屈した",
+        "混乱した",
+        "落ち込んだ"
+      ],
+      "ex": "depressed は「落ち込んだ、意気消沈した」。look depressed は「落ち込んでいるように見える」。",
+      "hint": "depressed の意味を選びなさい。",
+      "target": "depressed",
+      "type": "meaning"
+    },
+    {
+      "answer": "にっこり笑うこと",
+      "choices": [
+        "うなずくこと",
+        "にっこり笑うこと",
+        "叫ぶこと",
+        "ため息をつくこと"
+      ],
+      "ex": "grin は「にっこり笑う、歯を見せて笑う」。ここでは動名詞 grinning が主語の一部。",
+      "hint": "grinning の意味を選びなさい。",
+      "target": "grinning",
+      "type": "meaning"
+    },
+    {
+      "answer": "ことわざ",
+      "choices": [
+        "うわさ",
+        "命令",
+        "ことわざ",
+        "冗談"
+      ],
+      "ex": "saying は名詞で「ことわざ、格言」。a Russian saying は「ロシアのことわざ」。",
+      "hint": "saying の意味を選びなさい。",
+      "target": "saying",
+      "type": "meaning"
+    },
+    {
+      "answer": "訳される",
+      "choices": [
+        "引用される",
+        "記録される",
+        "発音される",
+        "訳される"
+      ],
+      "ex": "translate は「翻訳する」。ここでは自動詞として使われ、translate as ～ で「～と訳される」。",
+      "hint": "translates の意味を選びなさい。",
+      "target": "translates",
+      "type": "meaning"
+    },
+    {
+      "answer": "しかめ面",
+      "choices": [
+        "しかめ面",
+        "笑顔",
+        "泣き顔",
+        "驚いた顔"
+      ],
+      "ex": "frown は名詞で「しかめ面」。動詞では「眉をひそめる」という意味もある。",
+      "hint": "frown の意味を選びなさい。",
+      "target": "frown",
+      "type": "meaning"
+    },
+    {
+      "answer": "～について述べる",
+      "choices": [
+        "～について調査する",
+        "～について反省する",
+        "～について述べる",
+        "～について尋ねる"
+      ],
+      "ex": "remark on ～ は「～について述べる、意見を述べる」。ここでは新しい経験について言及すること。",
+      "hint": "remark on の意味を選びなさい。",
+      "target": "remark on",
+      "type": "meaning"
+    },
+    {
+      "answer": "見知らぬ人々",
+      "choices": [
+        "外国人",
+        "見知らぬ人々",
+        "高齢者",
+        "旅行者"
+      ],
+      "ex": "stranger は「見知らぬ人」。外国人に限らず、自分の知らない人を指す。",
+      "hint": "strangers の意味を選びなさい。",
+      "target": "strangers",
+      "type": "meaning"
+    },
+    {
+      "answer": "証拠",
+      "choices": [
+        "原因",
+        "目的",
+        "提案",
+        "証拠"
+      ],
+      "ex": "evidence は「証拠、根拠」。that 以下がその証拠の示す内容を説明している。",
+      "hint": "evidence の意味を選びなさい。",
+      "target": "evidence",
+      "type": "meaning"
+    },
+    {
+      "answer": "安定",
+      "choices": [
+        "安定",
+        "発展",
+        "変化",
+        "対立"
+      ],
+      "ex": "stability は「安定」。social stability は「社会の安定」。形容詞は stable。",
+      "hint": "stability の意味を選びなさい。",
+      "target": "stability",
+      "type": "meaning"
+    },
+    {
+      "answer": "尺度",
+      "choices": [
+        "規則",
+        "尺度",
+        "範囲",
+        "段階"
+      ],
+      "ex": "scale は「尺度、目盛り、規模」。ここでは社会の安定度を測る尺度を表す。",
+      "hint": "scale の意味を選びなさい。",
+      "target": "scale",
+      "type": "meaning"
+    },
+    {
+      "answer": "裁判所",
+      "choices": [
+        "議会",
+        "警察署",
+        "裁判所",
+        "役所"
+      ],
+      "ex": "law court は「裁判所」。ここでは社会制度の一例として挙げられている。",
+      "hint": "law courts の意味を選びなさい。",
+      "target": "law courts",
+      "type": "meaning"
+    },
+    {
+      "answer": "信頼できない",
+      "choices": [
+        "利用できない",
+        "理解できない",
+        "比較できない",
+        "信頼できない"
+      ],
+      "ex": "unreliable は「信頼できない、当てにならない」。un- は否定を表し、reliable は「信頼できる」。",
+      "hint": "unreliable の意味を選びなさい。",
+      "target": "unreliable",
+      "type": "meaning"
+    },
+    {
+      "answer": "不安定な",
+      "choices": [
+        "不公平な",
+        "不安定な",
+        "不自然な",
+        "不十分な"
+      ],
+      "ex": "unstable は「不安定な」。stable（安定した）に否定を表す un- が付いた語。",
+      "hint": "unstable の意味を選びなさい。",
+      "target": "unstable",
+      "type": "meaning"
+    },
+    {
+      "answer": "予測できない",
+      "choices": [
+        "予測できない",
+        "説明できない",
+        "回避できない",
+        "観察できない"
+      ],
+      "ex": "unpredictable は「予測できない」。predict は「～を予測する」。view A as B は「A を B と見なす」。",
+      "hint": "unpredictable の意味を選びなさい。",
+      "target": "unpredictable",
+      "type": "meaning"
+    },
+    {
+      "answer": "自信",
+      "choices": [
+        "責任",
+        "希望",
+        "自信",
+        "好奇心"
+      ],
+      "ex": "confidence は「自信、信頼」。ここでは certainty（確信）と並び、自信を表している。",
+      "hint": "confidence の意味を選びなさい。",
+      "target": "confidence",
+      "type": "meaning"
+    },
+    {
+      "answer": "odd",
+      "choices": [
+        "typical",
+        "odd",
+        "effective",
+        "convenient"
+      ],
+      "ex": "odd は「奇妙な、変な」。seem odd to ～ は「～には奇妙に思える」。odd には「奇数の」という意味もある。"
+    },
+    {
+      "answer": "運命",
+      "choices": [
+        "偶然",
+        "機会",
+        "決断",
+        "運命"
+      ],
+      "ex": "fate は「運命」。ここでは自分ではどうにもできない運命を、危険にたとえている。",
+      "hint": "fate の意味を選びなさい。",
+      "target": "fate",
+      "type": "meaning"
+    },
+    {
+      "answer": "目に見えない",
+      "choices": [
+        "目に見えない",
+        "耳に聞こえない",
+        "手に入らない",
+        "言葉にできない"
+      ],
+      "ex": "invisible は「目に見えない」。visible（目に見える）に否定を表す in- が付いた語。",
+      "hint": "invisible の意味を選びなさい。",
+      "target": "invisible",
+      "type": "meaning"
+    },
+    {
+      "answer": "理論",
+      "choices": [
+        "事実",
+        "方法",
+        "理論",
+        "結果"
+      ],
+      "ex": "theory は「理論、説」。test a theory は「理論を検証する」。",
+      "hint": "theory の意味を選びなさい。",
+      "target": "theory",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を評価する",
+      "choices": [
+        "～を記憶する",
+        "～を描写する",
+        "～を分類する",
+        "～を評価する"
+      ],
+      "ex": "judge は「～を判断する、評価する」。have O do の形で、O に～させるという意味。",
+      "hint": "judge の意味を選びなさい。",
+      "target": "judge",
+      "type": "meaning"
+    },
+    {
+      "answer": "知性",
+      "choices": [
+        "誠実さ",
+        "知性",
+        "忍耐力",
+        "創造力"
+      ],
+      "ex": "intelligence は「知性、知能」。形容詞 intelligent は「知的な、頭のよい」。",
+      "hint": "intelligence の意味を選びなさい。",
+      "target": "intelligence",
+      "type": "meaning"
+    },
+    {
+      "answer": "要因",
+      "choices": [
+        "要因",
+        "結果",
+        "特徴",
+        "対策"
+      ],
+      "ex": "factor は「要因、要素」。control for ～ はここでは「～の影響を統計的に調整する」。",
+      "hint": "factors の意味を選びなさい。",
+      "target": "factors",
+      "type": "meaning"
+    },
+    {
+      "answer": "相関関係",
+      "choices": [
+        "因果関係",
+        "対立関係",
+        "主従関係",
+        "相関関係"
+      ],
+      "ex": "correlation は「相関関係」。correlation between A and B は「A と B の相関関係」。相関があることは因果関係があることと同じではない。",
+      "hint": "correlation の意味を選びなさい。",
+      "target": "correlation",
+      "type": "meaning"
+    },
+    {
+      "answer": "可能性",
+      "choices": [
+        "必要性",
+        "重要性",
+        "可能性",
+        "正当性"
+      ],
+      "ex": "likelihood は「可能性、見込み」。ここでは直後の節がどのような可能性かを説明している。",
+      "hint": "likelihood の意味を選びなさい。",
+      "target": "likelihood",
+      "type": "meaning"
+    },
+    {
+      "answer": "～する価値がある",
+      "choices": [
+        "～する価値がある",
+        "～する義務がある",
+        "～する予定である",
+        "～する危険がある"
+      ],
+      "ex": "be worth doing は「～する価値がある」。It’s worth noting that ～ は「～ということに注目する価値がある」。",
+      "hint": "worth の意味を選びなさい。",
+      "target": "worth",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に注目すること",
+      "choices": [
+        "～に反対すること",
+        "～に注目すること",
+        "～を疑うこと",
+        "～を比較すること"
+      ],
+      "ex": "note は動詞で「～に注目する、～に留意する」。worth の後ろなので動名詞 noting が使われている。",
+      "hint": "noting の意味を選びなさい。",
+      "target": "noting",
+      "type": "meaning"
+    },
+    {
+      "answer": "表現",
+      "choices": [
+        "抑制",
+        "認識",
+        "変化",
+        "表現"
+      ],
+      "ex": "expression は「表現」。emotional expression は「感情表現」。動詞は express。",
+      "hint": "expression の意味を選びなさい。",
+      "target": "expression",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を重視する",
+      "choices": [
+        "～を制限する",
+        "～を測定する",
+        "～を重視する",
+        "～を共有する"
+      ],
+      "ex": "value はここでは動詞で「～を重視する、大切にする」。value ～ highly は「～を高く評価する、重視する」。",
+      "hint": "value の意味を選びなさい。",
+      "target": "value",
+      "type": "meaning"
+    },
+    {
+      "answer": "拡大される",
+      "choices": [
+        "拡大される",
+        "中止される",
+        "制限される",
+        "短縮される"
+      ],
+      "ex": "expand は「～を拡大する、広げる」。could be expanded and repeated は「拡大して繰り返すことができるだろう」という意味。",
+      "hint": "expanded の意味を選びなさい。",
+      "target": "expanded",
+      "type": "meaning"
+    }
+  ]
+}

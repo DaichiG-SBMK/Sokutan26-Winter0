@@ -1,0 +1,312 @@
+{
+  "passage": "Can we create a ( 1 waste-free ) society? It would seem like an ideal goal to realize, since ( 2 mass production ) has forced a shift in our way of living. Clothes have become ‘fast fashion,’ ( 3 ) once and then thrown away like a finished bag of potato chips. Sure, most people will recycle their cans and bottles, but that doesn’t ( 4 ) the fact that we are still throwing away pounds and pounds of waste every day. That will never change in a world where convenience is ( 5 ) over all else. Or will it?\n\nKamikatsu, a small town in Tokushima Prefecture, had been working for years to reduce waste. However, when they learned about zero-waste ( 6 philosophy ), an idea popped into the ( 7 residents’ ) minds: to become the first zero-waste town in Japan. The town doesn’t collect ( 8 domestic ) waste; instead the residents bring their waste to the waste collection site. There, they ( 9 sort ) it into 45 very ( 10 specific ) and *detailed categories. ( 11 ) some common ( 12 stuff ) cannot be recycled, Kamikatsu has been able to recycle more than 80% of its waste. Kamikatsu is also ( 13 ) residents to reuse goods. An area of its waste collection site offers used stuff for free.\n\nRecycling and reusing, however, are not enough to keep our world from becoming ( 14 ) in waste. Kamikatsu also makes an effort to get people to brush up their understanding of the environment and make society as a whole think ‘why?’ Why are you buying or selling the product? Is it good for the environment? Will it become a favorite ( 15 possession ) or will it be thrown away after one use? ( 16 Whereas ) before some believed they had a ( 17 sacred ) right to buy or produce whatever they ( 18 desired ), now they realize that their actions affect the world around them.\n\nIn recent years, Kamikatsu built a ( 19 complex ) ( 20 facility ) called the Zero Waste Center. A hotel located in the ( 21 grounds ) of this facility is ( 22 run ) on the understanding that creating a waste-free society ( 23 applies ) not only to individuals, but also to businesses. For example, instead of offering an individual soap bar to each guest, it encourages them to cut off the amount of soap they need at the front desk. Fitting into a new ( 24 strategy ) is not easy, but through its actions, Kamikatsu is leading the nation in finding ways to ( 25 gain ) the prize of a truly waste-free society.\n\n*detailed「詳細な」",
+  "questions": [
+    {
+      "answer": "ごみの出ない",
+      "choices": [
+        "ごみが無料の",
+        "ごみの出ない",
+        "ごみを燃やす",
+        "ごみを分別する"
+      ],
+      "ex": "waste-free は「ごみの出ない、ごみのない」。-free は「～がない」という意味を表す。",
+      "hint": "waste-free の意味を選びなさい。",
+      "target": "waste-free",
+      "type": "meaning"
+    },
+    {
+      "answer": "大量生産",
+      "choices": [
+        "個人消費",
+        "個別生産",
+        "物資輸送",
+        "大量生産"
+      ],
+      "ex": "mass production は「大量生産」。mass はここでは「大規模な、大量の」という意味。",
+      "hint": "mass production の意味を選びなさい。",
+      "target": "mass production",
+      "type": "meaning"
+    },
+    {
+      "answer": "worn",
+      "choices": [
+        "worn",
+        "raised",
+        "conducted",
+        "confirmed"
+      ],
+      "ex": "worn は wear（～を着る）の過去分詞。worn once and then thrown away は「一度着られ、その後捨てられる」という意味で、受け身の関係を表す。"
+    },
+    {
+      "answer": "alter",
+      "choices": [
+        "afford",
+        "obey",
+        "alter",
+        "resemble"
+      ],
+      "ex": "alter は「～を変える」。alter the fact that ～ は「～という事実を変える」。that 以下は the fact の内容を説明する。"
+    },
+    {
+      "answer": "appreciated",
+      "choices": [
+        "sacrificed",
+        "appreciated",
+        "underestimated",
+        "disturbed"
+      ],
+      "ex": "appreciate はここでは「～を高く評価する、重んじる」。convenience is appreciated over all else は「便利さが何よりも重視される」。"
+    },
+    {
+      "answer": "理念",
+      "choices": [
+        "制度",
+        "習慣",
+        "理念",
+        "技術"
+      ],
+      "ex": "philosophy は「哲学、理念」。zero-waste philosophy は「ごみゼロという理念」。",
+      "hint": "philosophy の意味を選びなさい。",
+      "target": "philosophy",
+      "type": "meaning"
+    },
+    {
+      "answer": "住民たちの",
+      "choices": [
+        "研究者たちの",
+        "観光客たちの",
+        "従業員たちの",
+        "住民たちの"
+      ],
+      "ex": "resident は「住民、居住者」。residents’ は複数形 residents の所有格で、the residents’ minds は「住民たちの頭の中」。",
+      "hint": "residents’ の意味を選びなさい。",
+      "target": "residents’",
+      "type": "meaning"
+    },
+    {
+      "answer": "家庭の",
+      "choices": [
+        "家庭の",
+        "産業の",
+        "医療の",
+        "農業の"
+      ],
+      "ex": "domestic は「家庭の、国内の」。ここでは domestic waste で「家庭ごみ」を指す。",
+      "hint": "domestic の意味を選びなさい。",
+      "target": "domestic",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を分類する",
+      "choices": [
+        "～を収集する",
+        "～を処分する",
+        "～を分類する",
+        "～を交換する"
+      ],
+      "ex": "sort はここでは動詞で「～を分類する、仕分ける」。sort A into B は「A を B に分類する」。",
+      "hint": "sort の意味を選びなさい。",
+      "target": "sort",
+      "type": "meaning"
+    },
+    {
+      "answer": "具体的な",
+      "choices": [
+        "一般的な",
+        "具体的な",
+        "曖昧な",
+        "共通の"
+      ],
+      "ex": "specific は「具体的な、特定の」。ここではごみの分別区分が具体的に定められていることを表す。",
+      "hint": "specific の意味を選びなさい。",
+      "target": "specific",
+      "type": "meaning"
+    },
+    {
+      "answer": "Although",
+      "choices": [
+        "Unless",
+        "Because",
+        "As soon as",
+        "Although"
+      ],
+      "ex": "although は「～だけれども」。リサイクルできない物があるにもかかわらず、80％を超えるごみをリサイクルできているという譲歩を表す。"
+    },
+    {
+      "answer": "物",
+      "choices": [
+        "物",
+        "場所",
+        "量",
+        "方法"
+      ],
+      "ex": "stuff は「物、もの」。ここでは日常的な物を指す。数えられない名詞として使われる。",
+      "hint": "stuff の意味を選びなさい。",
+      "target": "stuff",
+      "type": "meaning"
+    },
+    {
+      "answer": "encouraging",
+      "choices": [
+        "preventing",
+        "discouraging",
+        "encouraging",
+        "disturbing"
+      ],
+      "ex": "encourage O to do は「O に～するよう促す」。prevent や discourage は通常 O from doing の形を取る。"
+    },
+    {
+      "answer": "swallowed up",
+      "choices": [
+        "passed down",
+        "swallowed up",
+        "brought up",
+        "looked up"
+      ],
+      "ex": "swallow up は「～をのみ込む」。become swallowed up in waste は「ごみにのみ込まれてしまう」。become に過去分詞が続いている。"
+    },
+    {
+      "answer": "所有物",
+      "choices": [
+        "生産物",
+        "廃棄物",
+        "消耗品",
+        "所有物"
+      ],
+      "ex": "possession は「所有、所有物」。ここでは a favorite possession なので「お気に入りの持ち物」。",
+      "hint": "possession の意味を選びなさい。",
+      "target": "possession",
+      "type": "meaning"
+    },
+    {
+      "answer": "～である一方で",
+      "choices": [
+        "～である一方で",
+        "～なので",
+        "～するまでは",
+        "～するたびに"
+      ],
+      "ex": "whereas は「～である一方で」。以前の人々の考え方と現在の考え方を対比している。",
+      "hint": "Whereas の意味を選びなさい。",
+      "target": "Whereas",
+      "type": "meaning"
+    },
+    {
+      "answer": "神聖な",
+      "choices": [
+        "一時的な",
+        "制限された",
+        "神聖な",
+        "疑わしい"
+      ],
+      "ex": "sacred は「神聖な、侵すことのできない」。a sacred right はここでは「侵すことのできない権利」という意味。",
+      "hint": "sacred の意味を選びなさい。",
+      "target": "sacred",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を望んだ",
+      "choices": [
+        "～を拒否した",
+        "～を望んだ",
+        "～を供給した",
+        "～を保存した"
+      ],
+      "ex": "desire は「～を望む、欲する」。whatever they desired は「彼らが望むものは何でも」という意味。",
+      "hint": "desired の意味を選びなさい。",
+      "target": "desired",
+      "type": "meaning"
+    },
+    {
+      "answer": "複合的な",
+      "choices": [
+        "一時的な",
+        "単純な",
+        "独立した",
+        "複合的な"
+      ],
+      "ex": "complex は形容詞で「複雑な、複合的な」。ここではホテルなどを含む複合的な施設を指す。",
+      "hint": "complex の意味を選びなさい。",
+      "target": "complex",
+      "type": "meaning"
+    },
+    {
+      "answer": "施設",
+      "choices": [
+        "施設",
+        "装置",
+        "材料",
+        "制度"
+      ],
+      "ex": "facility は「施設、設備」。ここでは Zero Waste Center という施設を指す。",
+      "hint": "facility の意味を選びなさい。",
+      "target": "facility",
+      "type": "meaning"
+    },
+    {
+      "answer": "敷地",
+      "choices": [
+        "建物",
+        "根拠",
+        "敷地",
+        "階段"
+      ],
+      "ex": "grounds は複数形で「（建物などの）敷地」。in the grounds of ～ は「～の敷地内に」。ground には「地面」、grounds には「根拠」という意味もある。",
+      "hint": "grounds の意味を選びなさい。",
+      "target": "grounds",
+      "type": "meaning"
+    },
+    {
+      "answer": "運営されている",
+      "choices": [
+        "建設されている",
+        "運営されている",
+        "修理されている",
+        "拡張されている"
+      ],
+      "ex": "run はここでは「～を運営する」。is run は受動態で「運営されている」。run の活用は run – ran – run。",
+      "hint": "run の意味を選びなさい。",
+      "target": "run",
+      "type": "meaning"
+    },
+    {
+      "answer": "当てはまる",
+      "choices": [
+        "反対する",
+        "依存する",
+        "貢献する",
+        "当てはまる"
+      ],
+      "ex": "apply to ～ はここでは「～に当てはまる、適用される」。not only A but also B は「A だけでなく B も」。",
+      "hint": "applies の意味を選びなさい。",
+      "target": "applies",
+      "type": "meaning"
+    },
+    {
+      "answer": "戦略",
+      "choices": [
+        "戦略",
+        "障害",
+        "結果",
+        "義務"
+      ],
+      "ex": "strategy は「戦略、方策」。a new strategy は「新しい方策」。",
+      "hint": "strategy の意味を選びなさい。",
+      "target": "strategy",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を獲得する",
+      "choices": [
+        "～を失う",
+        "～を与える",
+        "～を獲得する",
+        "～を予測する"
+      ],
+      "ex": "gain は「～を得る、獲得する」。gain the prize of a truly waste-free society は「真にごみのない社会という成果を得る」という意味。",
+      "hint": "gain の意味を選びなさい。",
+      "target": "gain",
+      "type": "meaning"
+    }
+  ]
+}

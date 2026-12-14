@@ -1,0 +1,298 @@
+{
+  "passage": "Even with the hard work and caring of many ( 1 dedicated ) teachers and concerned parents, the U.S. continues to have a reading problem. According to the National Center for Educational Information, 38 percent of fourth grade students cannot read and understand a short paragraph of the type found in a simple children’s book. Results from a 1998 study showed that 60 percent of U.S. teenagers could ( 2 comprehend ) specific facts, but fewer than 5 percent could ( 3 elaborate on ) the meanings of the ( 4 material ) read.\n\n( 5 No wonder ) many parents are ( 6 discouraged ), but they needn’t be. By doing simple things like reading to their child, sharing their thinking about what they read, and telling their child stories, they can help develop the ( 7 foundation ) needed for children to become good readers and learn that reading is not a ( 8 chore ) but a lifetime adventure.\n\nGood readers follow a number of key strategies, whether they’re reading a magazine or a textbook. Firstly, they create a wide range of mental and visual images as they read, to feel ( 9 involved ) with what they are reading. Then, they use their background and ( 10 relevant ) ( 11 prior ) knowledge before, during and after reading to ( 12 enhance ) their understanding of what they are reading. They also make and ask questions before, during, and after reading to ( 13 clarify ) meaning, make ( 14 predictions ), and focus their ( 15 attention ) on what’s important.\n\nGood readers ( 16 infer ) and ( 17 determine ) the most important ideas or themes, and ( 18 ) between these and unimportant information. Next, they track their thinking while reading, to get the overall meaning. Finally, if they have trouble understanding specific words, phrases, or longer passages, they use a wide range of problem-solving strategies including skipping ahead, re-reading, asking questions, using a dictionary, and reading the passage aloud to “fix up” their understanding.\n\nReading is ( 19 fundamental ) to success in life. It’s that simple. Reading opens the door to ( 20 virtually ) all other learning. You have to be able to read to learn mathematics, science, history, engineering, mechanics, ( 21 political ) science, ( 22 not to mention ) to surf the web or ( 23 ) how to operate that new DVD player. Basically, you have to be able to read to succeed.",
+  "questions": [
+    {
+      "answer": "献身的な",
+      "choices": [
+        "独立した",
+        "献身的な",
+        "慎重な",
+        "公平な"
+      ],
+      "ex": "dedicated は「献身的な、熱心な」。dedicated teachers は「献身的な教師たち」。",
+      "hint": "dedicated の意味を選びなさい。",
+      "target": "dedicated",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を理解する",
+      "choices": [
+        "～を比較する",
+        "～を記録する",
+        "～を予測する",
+        "～を理解する"
+      ],
+      "ex": "comprehend は「～を理解する」。comprehend specific facts は「具体的な事実を理解する」。",
+      "hint": "comprehend の意味を選びなさい。",
+      "target": "comprehend",
+      "type": "meaning"
+    },
+    {
+      "answer": "～について詳しく述べる",
+      "choices": [
+        "～について詳しく述べる",
+        "～に反対する",
+        "～に疑問を持つ",
+        "～に同意する"
+      ],
+      "ex": "elaborate on ～ は「～について詳しく述べる」。ここでは読んだ内容の意味を詳しく説明すること。",
+      "hint": "elaborate on の意味を選びなさい。",
+      "target": "elaborate on",
+      "type": "meaning"
+    },
+    {
+      "answer": "資料・教材",
+      "choices": [
+        "道具",
+        "原料",
+        "資料・教材",
+        "設備"
+      ],
+      "ex": "material は「材料、資料、教材」。ここでは読んだ文章・資料を指す。material read の read は過去分詞で、material を後ろから修飾する。",
+      "hint": "material の意味を選びなさい。",
+      "target": "material",
+      "type": "meaning"
+    },
+    {
+      "answer": "～も不思議ではない",
+      "choices": [
+        "～とは限らない",
+        "～も不思議ではない",
+        "～のは偶然だ",
+        "～のは残念だ"
+      ],
+      "ex": "No wonder (that) ～ は「～も不思議ではない、～も当然だ」。",
+      "hint": "No wonder の意味を選びなさい。",
+      "target": "No wonder",
+      "type": "meaning"
+    },
+    {
+      "answer": "落胆した",
+      "choices": [
+        "困惑した",
+        "満足した",
+        "感動した",
+        "落胆した"
+      ],
+      "ex": "discouraged は「落胆した、やる気を失った」。they needn’t be の be の後ろには discouraged が省略されている。",
+      "hint": "discouraged の意味を選びなさい。",
+      "target": "discouraged",
+      "type": "meaning"
+    },
+    {
+      "answer": "基礎",
+      "choices": [
+        "基礎",
+        "目標",
+        "成果",
+        "課題"
+      ],
+      "ex": "foundation は「基礎、土台」。needed for ～ は foundation を後ろから修飾する。",
+      "hint": "foundation の意味を選びなさい。",
+      "target": "foundation",
+      "type": "meaning"
+    },
+    {
+      "answer": "面倒な仕事",
+      "choices": [
+        "楽しい活動",
+        "大切な習慣",
+        "面倒な仕事",
+        "危険な行為"
+      ],
+      "ex": "chore は「面倒な仕事、日常の雑用」。not A but B は「A ではなく B」。",
+      "hint": "chore の意味を選びなさい。",
+      "target": "chore",
+      "type": "meaning"
+    },
+    {
+      "answer": "関わっている",
+      "choices": [
+        "取り残されている",
+        "関わっている",
+        "制限されている",
+        "守られている"
+      ],
+      "ex": "involved は「関わっている」。feel involved with ～ は「～に関わっていると感じる」。ここでは読んでいる内容に入り込む感覚を表す。",
+      "hint": "involved の意味を選びなさい。",
+      "target": "involved",
+      "type": "meaning"
+    },
+    {
+      "answer": "関連のある",
+      "choices": [
+        "一般的な",
+        "矛盾した",
+        "独創的な",
+        "関連のある"
+      ],
+      "ex": "relevant は「関連のある、適切な」。ここでは読んでいる内容に関連する知識を指す。",
+      "hint": "relevant の意味を選びなさい。",
+      "target": "relevant",
+      "type": "meaning"
+    },
+    {
+      "answer": "以前の",
+      "choices": [
+        "以前の",
+        "最新の",
+        "将来の",
+        "一時的な"
+      ],
+      "ex": "prior は「以前の、先行する」。prior knowledge は「事前の知識、既有知識」。",
+      "hint": "prior の意味を選びなさい。",
+      "target": "prior",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を高める",
+      "choices": [
+        "～を妨げる",
+        "～を測定する",
+        "～を高める",
+        "～を維持する"
+      ],
+      "ex": "enhance は「～を高める、向上させる」。enhance their understanding は「理解を深める」。",
+      "hint": "enhance の意味を選びなさい。",
+      "target": "enhance",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を明確にする",
+      "choices": [
+        "～を強調する",
+        "～を明確にする",
+        "～を変更する",
+        "～を省略する"
+      ],
+      "ex": "clarify は「～を明確にする」。clarify meaning は「意味を明確にする」。",
+      "hint": "clarify の意味を選びなさい。",
+      "target": "clarify",
+      "type": "meaning"
+    },
+    {
+      "answer": "予測",
+      "choices": [
+        "提案",
+        "仮定",
+        "結論",
+        "予測"
+      ],
+      "ex": "prediction は「予測」。make predictions は「予測を立てる」。動詞は predict。",
+      "hint": "predictions の意味を選びなさい。",
+      "target": "predictions",
+      "type": "meaning"
+    },
+    {
+      "answer": "注意",
+      "choices": [
+        "注意",
+        "関心事",
+        "記憶",
+        "意見"
+      ],
+      "ex": "attention は「注意」。focus one’s attention on ～ は「～に注意を集中する」。",
+      "hint": "attention の意味を選びなさい。",
+      "target": "attention",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を推測する",
+      "choices": [
+        "～を引用する",
+        "～を否定する",
+        "～を推測する",
+        "～を暗記する"
+      ],
+      "ex": "infer は「～を推測する、推論する」。読んだ内容を手がかりに、直接書かれていないことを読み取る。",
+      "hint": "infer の意味を選びなさい。",
+      "target": "infer",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を見定める",
+      "choices": [
+        "～を伝達する",
+        "～を見定める",
+        "～を無視する",
+        "～を繰り返す"
+      ],
+      "ex": "determine は「～を決定する、見定める」。ここでは最も重要な考えや主題を見極めること。",
+      "hint": "determine の意味を選びなさい。",
+      "target": "determine",
+      "type": "meaning"
+    },
+    {
+      "answer": "distinguish",
+      "choices": [
+        "vary",
+        "interfere",
+        "depend",
+        "distinguish"
+      ],
+      "ex": "distinguish between A and B は「A と B を区別する」。ここでは重要な考えや主題と重要でない情報を区別すること。"
+    },
+    {
+      "answer": "基本的に重要な",
+      "choices": [
+        "基本的に重要な",
+        "有害な",
+        "無関係な",
+        "例外的な"
+      ],
+      "ex": "fundamental は「基本的な、根本的な」。be fundamental to ～ は「～にとって根本的に重要である」。",
+      "hint": "fundamental の意味を選びなさい。",
+      "target": "fundamental",
+      "type": "meaning"
+    },
+    {
+      "answer": "ほとんど",
+      "choices": [
+        "少なくとも",
+        "正確に",
+        "ほとんど",
+        "時々"
+      ],
+      "ex": "virtually は「ほとんど、事実上」。virtually all other learning は「ほとんどすべての他の学習」。",
+      "hint": "virtually の意味を選びなさい。",
+      "target": "virtually",
+      "type": "meaning"
+    },
+    {
+      "answer": "政治の",
+      "choices": [
+        "経済の",
+        "政治の",
+        "宗教の",
+        "法律の"
+      ],
+      "ex": "political は「政治の、政治的な」。political science は「政治学」。",
+      "hint": "political の意味を選びなさい。",
+      "target": "political",
+      "type": "meaning"
+    },
+    {
+      "answer": "～は言うまでもなく",
+      "choices": [
+        "～とは対照的に",
+        "～の代わりに",
+        "～にもかかわらず",
+        "～は言うまでもなく"
+      ],
+      "ex": "not to mention ～ は「～は言うまでもなく、さらに～も」。ここではウェブの閲覧やDVDプレーヤーの操作も例として加えている。",
+      "hint": "not to mention の意味を選びなさい。",
+      "target": "not to mention",
+      "type": "meaning"
+    },
+    {
+      "answer": "figure out",
+      "choices": [
+        "figure out",
+        "carry out",
+        "put off",
+        "take over"
+      ],
+      "ex": "figure out は「～を理解する、～を解明する」。figure out how to operate ～ は「～の操作方法を理解する」。"
+    }
+  ]
+}
