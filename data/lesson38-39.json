@@ -1,0 +1,278 @@
+{
+  "passage": "Some people ( 1 argue ) that it is only ( 2 automated ) robots, sometimes called “bots,” that are ( 3 responsible for ) the spread of fake news stories. But a new study shows that data science ( 4 contradicts ) that idea. In fact, it seems we like fake news, seek it out, and spread it much more quickly than the truth.\n\nTo investigate how fake news spreads, MIT data scientist Soroush Vosoughi and his colleagues collected 12 years of data from *Twitter. Using bot technology software and fact-checking websites, they ( 5 identified ) a set of 126,000 “fake news” stories shared on Twitter 4.5 million times by about 3 million people. They looked at how quickly those stories spread compared to tweets that were proved to be true. What they found was that fake stories reached more people and spread faster than real stories. A false news story was 70 percent more likely to earn a retweet than a true one. While fake news was found in every category, from business to sports and science, false political stories, not surprisingly, were the most likely to be retweeted. Vosoughi says, “It seems to be ( 6 pretty ) clear from our study that false information ( 7 beats ) true information. And that is not just because of bots. It might have something to do with human nature.”\n\nWhy are people ( 8 seemingly ) ( 9 drawn ) to false information? The researchers suggest that the unfamiliarity of fake news makes it more appealing to share. Studies have shown that people are more likely to believe ( 10 headlines ) or stories that they’ve read or heard many times before, but are less likely to share them. People are more likely to share fresh stories on social media that are emotionally and ( 11 morally ) appealing, even those not proved to be true. It’s that desire that fake news is ( 12 designed ) to ( 13 appeal to ). “Fake news tends to spread widely. It’s going to be shocking, it’s going to be surprising, and it’s going to be playing on people’s emotions, and that’s a ( 14 recipe ) for how to spread misinformation,” explains Miriam Metzger, a communications researcher.\n\nSo what can be done to ( 15 prevent ) the spread of fake news? The research team points out that platforms such as Twitter themselves are ( 16 currently ) involved in spreading fake news stories by ( 17 allowing ) them to appear on ( 18 trending ) lists. The researchers suggest that social media companies should take steps to ( 19 assess ) information published on their sites. Twitter’s ( 20 cooperation ) with the study is a good start. Other researchers are now calling for more cooperation among social media companies and ( 21 academics ) to deal with this problem.\n\n*Twitter「ツイッター〔現在は X(エックス)〕」",
+  "questions": [
+    {
+      "answer": "～と主張する",
+      "choices": [
+        "～と認める",
+        "～と主張する",
+        "～と約束する",
+        "～と命令する"
+      ],
+      "ex": "argue は「議論する、～と主張する」。argue that ～ は「～だと主張する」。",
+      "hint": "argue の意味を選びなさい。",
+      "target": "argue",
+      "type": "meaning"
+    },
+    {
+      "answer": "自動化された",
+      "choices": [
+        "簡略化された",
+        "小型化された",
+        "標準化された",
+        "自動化された"
+      ],
+      "ex": "automate は「～を自動化する」。automated robots は「自動化されたロボット」。",
+      "hint": "automated の意味を選びなさい。",
+      "target": "automated",
+      "type": "meaning"
+    },
+    {
+      "answer": "～の原因である",
+      "choices": [
+        "～の原因である",
+        "～に反対している",
+        "～に適している",
+        "～を恐れている"
+      ],
+      "ex": "be responsible for ～ は「～に責任がある、～の原因である」。ここではフェイクニュースの拡散を引き起こしているという意味。",
+      "hint": "responsible for の意味を選びなさい。",
+      "target": "responsible for",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に反する",
+      "choices": [
+        "～を支持する",
+        "～を補足する",
+        "～に反する",
+        "～を反映する"
+      ],
+      "ex": "contradict は「～に反する、～と矛盾する」。that idea は直前の、ボットだけが拡散の原因だという考えを指す。",
+      "hint": "contradicts の意味を選びなさい。",
+      "target": "contradicts",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を特定した",
+      "choices": [
+        "～を削除した",
+        "～を特定した",
+        "～を作成した",
+        "～を翻訳した"
+      ],
+      "ex": "identify は「～を特定する、識別する」。ここではフェイクニュースに該当する記事を特定したという意味。",
+      "hint": "identified の意味を選びなさい。",
+      "target": "identified",
+      "type": "meaning"
+    },
+    {
+      "answer": "かなり",
+      "choices": [
+        "めったに",
+        "わずかに",
+        "偶然に",
+        "かなり"
+      ],
+      "ex": "pretty は形容詞で「かわいらしい」、副詞で「かなり、相当」。ここでは副詞として clear を修飾している。",
+      "hint": "pretty の意味を選びなさい。",
+      "target": "pretty",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に勝る",
+      "choices": [
+        "～に勝る",
+        "～に従う",
+        "～を隠す",
+        "～を繰り返す"
+      ],
+      "ex": "beat は「～を打つ、～に勝つ」。ここでは偽の情報が真実の情報よりも拡散されやすいという意味。活用は beat – beat – beaten。",
+      "hint": "beats の意味を選びなさい。",
+      "target": "beats",
+      "type": "meaning"
+    },
+    {
+      "answer": "一見したところ",
+      "choices": [
+        "必然的に",
+        "意図的に",
+        "一見したところ",
+        "例外なく"
+      ],
+      "ex": "seemingly は「一見したところ、見たところでは」。動詞 seem（～のように見える）から派生した副詞。",
+      "hint": "seemingly の意味を選びなさい。",
+      "target": "seemingly",
+      "type": "meaning"
+    },
+    {
+      "answer": "引きつけられている",
+      "choices": [
+        "遠ざけられている",
+        "引きつけられている",
+        "妨げられている",
+        "追い出されている"
+      ],
+      "ex": "draw は「～を引く、引きつける」。be drawn to ～ は「～に引きつけられる」。drawn は draw の過去分詞で、活用は draw – drew – drawn。",
+      "hint": "drawn の意味を選びなさい。",
+      "target": "drawn",
+      "type": "meaning"
+    },
+    {
+      "answer": "見出し",
+      "choices": [
+        "広告",
+        "脚注",
+        "目次",
+        "見出し"
+      ],
+      "ex": "headline は「（新聞やニュースなどの）見出し」。記事の内容を短く示す表題を指す。",
+      "hint": "headlines の意味を選びなさい。",
+      "target": "headlines",
+      "type": "meaning"
+    },
+    {
+      "answer": "道徳的に",
+      "choices": [
+        "道徳的に",
+        "経済的に",
+        "身体的に",
+        "技術的に"
+      ],
+      "ex": "morally は「道徳的に」。形容詞 moral（道徳的な）に -ly が付いた副詞。emotionally and morally appealing は「感情や道徳心に訴える」という意味。",
+      "hint": "morally の意味を選びなさい。",
+      "target": "morally",
+      "type": "meaning"
+    },
+    {
+      "answer": "意図されている",
+      "choices": [
+        "禁止されている",
+        "発見されている",
+        "意図されている",
+        "記録されている"
+      ],
+      "ex": "design は「～を設計する、意図する」。be designed to do は「～するように作られている、～することを意図されている」。",
+      "hint": "designed の意味を選びなさい。",
+      "target": "designed",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に訴える",
+      "choices": [
+        "～に依存する",
+        "～に訴える",
+        "～に抵抗する",
+        "～に従う"
+      ],
+      "ex": "appeal to ～ は「～に訴える、～の心を引く」。ここでは人々の欲求に訴えること。It’s that desire that ... は that desire を強調する強調構文。",
+      "hint": "appeal to の意味を選びなさい。",
+      "target": "appeal to",
+      "type": "meaning"
+    },
+    {
+      "answer": "方法",
+      "choices": [
+        "原因",
+        "障害",
+        "結果",
+        "方法"
+      ],
+      "ex": "recipe は「料理の作り方、レシピ」。比喩的に「ある結果をもたらす方法、秘訣」という意味でも使われる。ここでは誤情報を拡散させる方法。",
+      "hint": "recipe の意味を選びなさい。",
+      "target": "recipe",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を防ぐ",
+      "choices": [
+        "～を防ぐ",
+        "～を促す",
+        "～を記録する",
+        "～を予測する"
+      ],
+      "ex": "prevent は「～を防ぐ、妨げる」。prevent the spread of ～ は「～の拡散を防ぐ」。prevent A from doing は「A が～するのを防ぐ」。",
+      "hint": "prevent の意味を選びなさい。",
+      "target": "prevent",
+      "type": "meaning"
+    },
+    {
+      "answer": "現在",
+      "choices": [
+        "以前",
+        "将来",
+        "現在",
+        "時々"
+      ],
+      "ex": "currently は「現在、今のところ」。形容詞 current は「現在の」。",
+      "hint": "currently の意味を選びなさい。",
+      "target": "currently",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を許すこと",
+      "choices": [
+        "～を拒むこと",
+        "～を許すこと",
+        "～を強制すること",
+        "～を禁止すること"
+      ],
+      "ex": "allow O to do は「O が～するのを許す、可能にする」。by allowing ... は「…することを許すことによって」。",
+      "hint": "allowing の意味を選びなさい。",
+      "target": "allowing",
+      "type": "meaning"
+    },
+    {
+      "answer": "話題になっている",
+      "choices": [
+        "非公開になっている",
+        "削除されている",
+        "保存されている",
+        "話題になっている"
+      ],
+      "ex": "trend は名詞で「傾向、流行」、動詞で「話題になる、流行する」。trending lists は「話題になっている項目の一覧」。",
+      "hint": "trending の意味を選びなさい。",
+      "target": "trending",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を評価する",
+      "choices": [
+        "～を評価する",
+        "～を配布する",
+        "～を保存する",
+        "～を引用する"
+      ],
+      "ex": "assess は「～を評価する、査定する」。ここではSNSに掲載された情報を評価すること。名詞は assessment。",
+      "hint": "assess の意味を選びなさい。",
+      "target": "assess",
+      "type": "meaning"
+    },
+    {
+      "answer": "協力",
+      "choices": [
+        "競争",
+        "対立",
+        "協力",
+        "交渉"
+      ],
+      "ex": "cooperation は「協力」。cooperation with ～ は「～との協力」。動詞 cooperate は「協力する」。",
+      "hint": "cooperation の意味を選びなさい。",
+      "target": "cooperation",
+      "type": "meaning"
+    },
+    {
+      "answer": "学者",
+      "choices": [
+        "政治家",
+        "報道関係者",
+        "企業経営者",
+        "学者"
+      ],
+      "ex": "academic は形容詞で「学問の、学術的な」、名詞で「学者、大学の研究者・教員」。ここでは複数形の名詞。",
+      "hint": "academics の意味を選びなさい。",
+      "target": "academics",
+      "type": "meaning"
+    }
+  ]
+}

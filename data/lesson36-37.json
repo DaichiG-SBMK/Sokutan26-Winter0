@@ -1,0 +1,343 @@
+{
+  "passage": "*Beware of those who ( 1 deliberately ) use ( 2 aspects ) of the truth to ( 3 deceive ) you and others. When someone tells you something that is true, but intentionally leaves out important information that should be included for full comprehension on your part to take place, they can create a false ( 4 impression ).\n\nFor example, an ( 5 acquaintance ) might tell you, “I just won a hundred dollars in the state ( 6 lottery ) and it was fantastic when I took that one dollar ticket back to the store and turned it in for one hundred *bucks!” This woman’s a winner, right? Maybe, maybe not. In fact, you later learn that she had ( 7 purchased ) not one ticket but instead two hundred for this specific lottery — and only one of these a winner! Eventually, you realize this woman, who you thought was ‘lucky’ or ‘fortunate’ is, in fact, a huge loser. Although she didn’t say anything false, she clearly left out important information and ( 8 likely ) did so on purpose. That’s called a *half-truth, which is not technically a lie, but it’s just as ( 9 dishonest ).\n\n*Untrustworthy ( 10 candidates ) in political ( 11 campaigns ) often use such deceptive communication strategies to trick voters into supporting them. Let’s say that during ( 12 Governor ) Smith’s last ( 13 term ), her state lost one million jobs but gained three million new ones. Then she ( 14 seeks ) another term in office and enters the election race. One of her opponents in that race ( 15 subsequently ) begins a multimedia ( 16 advertising ) campaign saying, “During Governor Smith’s term, the state lost one million jobs!” That is indeed true but, at the same time, it is intentionally deceptive. A more ( 17 honest ) statement from her ( 18 opponent ) would have been, “During Governor Smith’s term, the state had a *net gain of two million jobs.”\n\nAdvertisers sometimes use half-truths as well. Because it’s ( 19 illegal ) in many countries to openly make false claims about a product or service, some advertisers try to mislead you with the truth. An ( 20 ad ) might ( 21 consequently ) ( 22 boast ), “Nine out of ten doctors ( 23 recommend ) Yucky ( 24 Pills ) to cure nose *pimples.” This is also a ( 25 factual ) statement but one which deliberately fails to mention that only ten doctors were asked about Yucky Pills and nine of these actually work for the Yucky ( 26 Corporation ).\n\n*beware「気をつける」 *buck「ドル」 *half-truth「一部だけが真実の話」\n*untrustworthy「信頼できない」 *net「正味の」\n*pimple「にきび，吹き出物」",
+  "questions": [
+    {
+      "answer": "意図的に",
+      "choices": [
+        "偶然に",
+        "意図的に",
+        "無意識に",
+        "自動的に"
+      ],
+      "ex": "deliberately は「意図的に、わざと」。ここでは真実の一部を意図的に利用すること。後の on purpose も「わざと」という意味。",
+      "hint": "deliberately の意味を選びなさい。",
+      "target": "deliberately",
+      "type": "meaning"
+    },
+    {
+      "answer": "側面",
+      "choices": [
+        "原因",
+        "結果",
+        "目的",
+        "側面"
+      ],
+      "ex": "aspect は「側面、局面」。aspects of the truth は「真実のいくつかの側面（真実の一部）」。",
+      "hint": "aspects の意味を選びなさい。",
+      "target": "aspects",
+      "type": "meaning"
+    },
+    {
+      "answer": "～をだます",
+      "choices": [
+        "～をだます",
+        "～を励ます",
+        "～を許す",
+        "～を守る"
+      ],
+      "ex": "deceive は「～をだます、欺く」。deceptive は「人をだますような、紛らわしい」という意味の形容詞。",
+      "hint": "deceive の意味を選びなさい。",
+      "target": "deceive",
+      "type": "meaning"
+    },
+    {
+      "answer": "印象",
+      "choices": [
+        "知識",
+        "習慣",
+        "印象",
+        "能力"
+      ],
+      "ex": "impression は「印象」。create a false impression は「誤った印象を与える」。",
+      "hint": "impression の意味を選びなさい。",
+      "target": "impression",
+      "type": "meaning"
+    },
+    {
+      "answer": "知人",
+      "choices": [
+        "親戚",
+        "知人",
+        "上司",
+        "恩師"
+      ],
+      "ex": "acquaintance は「知人、顔見知り」。ここでは親しい友人とは限らない、知り合いの人を指す。",
+      "hint": "acquaintance の意味を選びなさい。",
+      "target": "acquaintance",
+      "type": "meaning"
+    },
+    {
+      "answer": "宝くじ",
+      "choices": [
+        "競売",
+        "募金",
+        "投票",
+        "宝くじ"
+      ],
+      "ex": "lottery は「宝くじ、抽選」。state lottery は「州が運営する宝くじ」。",
+      "hint": "lottery の意味を選びなさい。",
+      "target": "lottery",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を購入した",
+      "choices": [
+        "～を購入した",
+        "～を販売した",
+        "～を借りた",
+        "～を交換した"
+      ],
+      "ex": "purchase は「～を購入する」で、buy とほぼ同じ意味。had purchased は過去完了で、後で事実を知った時点より前の購入を表す。",
+      "hint": "purchased の意味を選びなさい。",
+      "target": "purchased",
+      "type": "meaning"
+    },
+    {
+      "answer": "おそらく",
+      "choices": [
+        "めったに～ない",
+        "必ず",
+        "おそらく",
+        "かろうじて"
+      ],
+      "ex": "likely は形容詞で「ありそうな」、副詞で「おそらく」。ここでは副詞として did so を修飾している。did so は重要な情報を省いたことを指す。",
+      "hint": "likely の意味を選びなさい。",
+      "target": "likely",
+      "type": "meaning"
+    },
+    {
+      "answer": "不誠実な",
+      "choices": [
+        "不公平な",
+        "不誠実な",
+        "不注意な",
+        "不親切な"
+      ],
+      "ex": "dishonest は「不誠実な、正直でない」。honest に否定を表す dis- が付いた語。",
+      "hint": "dishonest の意味を選びなさい。",
+      "target": "dishonest",
+      "type": "meaning"
+    },
+    {
+      "answer": "候補者",
+      "choices": [
+        "有権者",
+        "支持者",
+        "審査員",
+        "候補者"
+      ],
+      "ex": "candidate は「候補者」。political campaigns の文脈では選挙に立候補する人を指す。",
+      "hint": "candidates の意味を選びなさい。",
+      "target": "candidates",
+      "type": "meaning"
+    },
+    {
+      "answer": "運動",
+      "choices": [
+        "運動",
+        "条約",
+        "演説",
+        "議会"
+      ],
+      "ex": "campaign は「組織的な運動、活動」。political campaigns はここでは「選挙運動」。",
+      "hint": "campaigns の意味を選びなさい。",
+      "target": "campaigns",
+      "type": "meaning"
+    },
+    {
+      "answer": "州知事",
+      "choices": [
+        "市長",
+        "裁判官",
+        "州知事",
+        "大統領"
+      ],
+      "ex": "governor は「知事」。ここでは米国の州知事を指す。Governor Smith は「スミス州知事」。",
+      "hint": "Governor の意味を選びなさい。",
+      "target": "Governor",
+      "type": "meaning"
+    },
+    {
+      "answer": "任期",
+      "choices": [
+        "任務",
+        "任期",
+        "条件",
+        "資格"
+      ],
+      "ex": "term は「期間、用語」などの意味を持つ。ここでは州知事としての「任期」。term in office は「在任期間」。",
+      "hint": "term の意味を選びなさい。",
+      "target": "term",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を求める",
+      "choices": [
+        "～を断念する",
+        "～を妨げる",
+        "～を失う",
+        "～を求める"
+      ],
+      "ex": "seek は「～を求める、探し求める」。seeks another term in office は「もう一期務めようとする（再選を目指す）」。活用は seek – sought – sought。",
+      "hint": "seeks の意味を選びなさい。",
+      "target": "seeks",
+      "type": "meaning"
+    },
+    {
+      "answer": "その後",
+      "choices": [
+        "その後",
+        "その前に",
+        "同時に",
+        "以前から"
+      ],
+      "ex": "subsequently は「その後、その次に」。ここでは州知事が選挙戦に入った後の出来事を述べている。",
+      "hint": "subsequently の意味を選びなさい。",
+      "target": "subsequently",
+      "type": "meaning"
+    },
+    {
+      "answer": "広告の",
+      "choices": [
+        "報道の",
+        "教育の",
+        "広告の",
+        "娯楽の"
+      ],
+      "ex": "advertising は「広告、宣伝」。advertising campaign は「広告活動、宣伝運動」。",
+      "hint": "advertising の意味を選びなさい。",
+      "target": "advertising",
+      "type": "meaning"
+    },
+    {
+      "answer": "正直な",
+      "choices": [
+        "慎重な",
+        "正直な",
+        "強引な",
+        "冷静な"
+      ],
+      "ex": "honest は「正直な、誠実な」。dishonest の反対。a more honest statement は「より正直な発言」。",
+      "hint": "honest の意味を選びなさい。",
+      "target": "honest",
+      "type": "meaning"
+    },
+    {
+      "answer": "対立候補",
+      "choices": [
+        "支援者",
+        "同僚",
+        "部下",
+        "対立候補"
+      ],
+      "ex": "opponent は「対戦相手、反対者」。ここでは選挙で争う対立候補を指す。",
+      "hint": "opponent の意味を選びなさい。",
+      "target": "opponent",
+      "type": "meaning"
+    },
+    {
+      "answer": "違法な",
+      "choices": [
+        "違法な",
+        "不可能な",
+        "不適切な",
+        "非効率な"
+      ],
+      "ex": "illegal は「違法な」。legal（合法の）に否定を表す il- が付いた語。",
+      "hint": "illegal の意味を選びなさい。",
+      "target": "illegal",
+      "type": "meaning"
+    },
+    {
+      "answer": "広告",
+      "choices": [
+        "契約",
+        "調査",
+        "広告",
+        "報告"
+      ],
+      "ex": "ad は advertisement の短縮形で「広告」。advertiser は「広告主、広告を出す人」。",
+      "hint": "ad の意味を選びなさい。",
+      "target": "ad",
+      "type": "meaning"
+    },
+    {
+      "answer": "その結果",
+      "choices": [
+        "それにもかかわらず",
+        "その結果",
+        "その一方で",
+        "それどころか"
+      ],
+      "ex": "consequently は「その結果、したがって」。前の内容を受けて、その結果として起こることを示す。",
+      "hint": "consequently の意味を選びなさい。",
+      "target": "consequently",
+      "type": "meaning"
+    },
+    {
+      "answer": "自慢する",
+      "choices": [
+        "謝罪する",
+        "質問する",
+        "反省する",
+        "自慢する"
+      ],
+      "ex": "boast は「自慢する、誇らしげに言う」。ここでは広告が商品の効果を誇らしげに宣伝すること。",
+      "hint": "boast の意味を選びなさい。",
+      "target": "boast",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を勧める",
+      "choices": [
+        "～を勧める",
+        "～を禁止する",
+        "～を批判する",
+        "～を拒否する"
+      ],
+      "ex": "recommend は「～を勧める、推薦する」。ここでは医師が薬を勧めるという意味。",
+      "hint": "recommend の意味を選びなさい。",
+      "target": "recommend",
+      "type": "meaning"
+    },
+    {
+      "answer": "錠剤",
+      "choices": [
+        "注射薬",
+        "塗り薬",
+        "錠剤",
+        "目薬"
+      ],
+      "ex": "pill は「錠剤、丸薬」。Yucky Pills は本文に登場する薬の商品名で、Pills はその一部。",
+      "hint": "Pills の意味を選びなさい。",
+      "target": "Pills",
+      "type": "meaning"
+    },
+    {
+      "answer": "事実に基づく",
+      "choices": [
+        "事実に基づく",
+        "想像に基づく",
+        "推測に基づく",
+        "感情に基づく"
+      ],
+      "ex": "factual は「事実に基づく、事実の」。a factual statement は「事実に基づく発言」。事実であっても、情報の一部を省くことで人を誤解させることがある。",
+      "hint": "factual の意味を選びなさい。",
+      "target": "factual",
+      "type": "meaning"
+    },
+    {
+      "answer": "企業",
+      "choices": [
+        "学校",
+        "企業",
+        "病院",
+        "官庁"
+      ],
+      "ex": "corporation は「企業、法人」。ここでは Yucky Corporation という会社名の一部。",
+      "hint": "Corporation の意味を選びなさい。",
+      "target": "Corporation",
+      "type": "meaning"
+    }
+  ]
+}

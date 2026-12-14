@@ -1,0 +1,434 @@
+{
+  "passage": "Most people would agree that parks with a lot of nature and green areas are important for cities of all sizes. Some of the benefits of having green spaces in ( 1 urban ) areas are that they have the ability to ( 2 absorb ) ( 3 carbon dioxide ), ( 4 soak up ) ( 5 excess ) rainfall, and reduce city temperatures. A ( 6 promising ) project that many large cities around the world have taken part in is called the Million Tree ( 7 Initiative ). Cities such as London, New York, and Ottawa have made ( 8 pledges ) to plant a large number of trees in their cities. This *government-based program has increased the amount of nature in those cities, but ( 9 maintaining ) it has proven to be a more difficult task than ( 10 anticipated ). Keeping the trees healthy in new green areas is a long-term task that requires the ( 11 financial ) support of the local government and the involvement of residents.\n\nOne creative approach to maintenance through community involvement was ( 12 implemented ) in Melbourne, Australia. The city ( 13 adopted ) the unique ( 14 scheme ) of encouraging its ( 15 citizens ) to *befriend local trees to ( 16 improve ) the ( 17 ecology ) of the city. The idea was that if citizens had a deeper connection with the ( 18 neighborhood ) trees, the city would be more *proactive in implementing ( 19 policies ) and programs to take better care of their trees. When citizens get involved in taking care of the community’s trees, it shows their local government that the natural urban ecology is valuable to them.\n\nMelbourne took a digital approach to community involvement with its trees. The city gave each tree in a ( 20 designated ) area an identification ( 21 code ). People can help monitor the trees by ( 22 alerting ) local officials ( 23 via ) email if there are any problems with a specific tree. This project, called the Urban Forest Visual, includes a map which shows each tree’s age, species, and health ( 24 status ). If a tree has any work performed on it, like branches being trimmed, this information is also made available. Through email communication and status updates on the tree map, residents are able to stay ( 25 informed ), and the trees can be kept in a healthy condition.\n\nOfficials ( 26 in charge of ) the project were surprised to receive thousands of emails. The email messages were not only about the status of the trees, but also ( 27 general ) greetings, love poems, and messages about the joy the trees bring to the people passing by them each day. Just like you might send a friend an email, the people of Melbourne can send messages to their trees. This is the kind of community involvement that is necessary for ( 28 sustained ) support for green spaces. While Melbourne did not plant as many trees as the other places taking part in the Million Tree Initiative, the bigger cities ( 29 took notice ) because of the successful community ( 30 engagement ) it ( 31 achieved ).\n\nHave you ever thought about being a tree’s friend? By ( 32 providing ) an opportunity for residents to interact with the trees, the city of Melbourne has shown that this is possible. While the trees may not ( 33 respond ) directly to messages, they give back by providing environmental benefits like cleaner air and reduced temperatures.\n\n*government-based「政府主導の」　*befriend「~を助ける」\n*proactive「先を見越して」",
+  "questions": [
+    {
+      "answer": "都市の",
+      "choices": [
+        "農村の",
+        "都市の",
+        "沿岸の",
+        "山岳の"
+      ],
+      "ex": "urban は「都市の、都会の」。urban areas は「都市部」。rural（農村の、田舎の）と対比される。",
+      "hint": "urban の意味を選びなさい。",
+      "target": "urban",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を吸収する",
+      "choices": [
+        "～を放出する",
+        "～を分解する",
+        "～を生成する",
+        "～を吸収する"
+      ],
+      "ex": "absorb は「～を吸収する」。ここでは緑地が二酸化炭素を吸収することを指す。",
+      "hint": "absorb の意味を選びなさい。",
+      "target": "absorb",
+      "type": "meaning"
+    },
+    {
+      "answer": "二酸化炭素",
+      "choices": [
+        "二酸化炭素",
+        "一酸化炭素",
+        "酸素",
+        "窒素"
+      ],
+      "ex": "carbon dioxide は「二酸化炭素（CO₂）」。carbon は「炭素」、dioxide は「二酸化物」。",
+      "hint": "carbon dioxide の意味を選びなさい。",
+      "target": "carbon dioxide",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を吸い込む",
+      "choices": [
+        "～を押し出す",
+        "～を運び去る",
+        "～を吸い込む",
+        "～を振り払う"
+      ],
+      "ex": "soak up ～ は「～を吸い込む、吸収する」。ここでは緑地が余分な雨水を吸収すること。",
+      "hint": "soak up の意味を選びなさい。",
+      "target": "soak up",
+      "type": "meaning"
+    },
+    {
+      "answer": "過剰な",
+      "choices": [
+        "わずかな",
+        "過剰な",
+        "平均的な",
+        "周期的な"
+      ],
+      "ex": "excess は「過剰、余分な」。excess rainfall は「過剰な降雨、余分な雨水」。",
+      "hint": "excess の意味を選びなさい。",
+      "target": "excess",
+      "type": "meaning"
+    },
+    {
+      "answer": "有望な",
+      "choices": [
+        "危険な",
+        "時代遅れの",
+        "一時的な",
+        "有望な"
+      ],
+      "ex": "promising は「有望な、将来性のある」。a promising project は「有望な計画」。promise には「見込み」という意味もある。",
+      "hint": "promising の意味を選びなさい。",
+      "target": "promising",
+      "type": "meaning"
+    },
+    {
+      "answer": "取り組み",
+      "choices": [
+        "調査結果",
+        "障害",
+        "取り組み",
+        "規制"
+      ],
+      "ex": "initiative は「新たな取り組み、主導権」。Million Tree Initiative は多数の木を植える取り組みの名称。",
+      "hint": "Initiative の意味を選びなさい。",
+      "target": "Initiative",
+      "type": "meaning"
+    },
+    {
+      "answer": "誓約",
+      "choices": [
+        "誓約",
+        "苦情",
+        "報告",
+        "予測"
+      ],
+      "ex": "pledge は「誓約、固い約束」。make pledges to do は「～することを誓う」。",
+      "hint": "pledges の意味を選びなさい。",
+      "target": "pledges",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を維持すること",
+      "choices": [
+        "～を廃止すること",
+        "～を測定すること",
+        "～を放棄すること",
+        "～を維持すること"
+      ],
+      "ex": "maintain は「～を維持する」。maintaining it は動名詞句で、増えた自然を維持することを表す。",
+      "hint": "maintaining の意味を選びなさい。",
+      "target": "maintaining",
+      "type": "meaning"
+    },
+    {
+      "answer": "予想されていた",
+      "choices": [
+        "禁止されていた",
+        "予想されていた",
+        "延期されていた",
+        "忘れられていた"
+      ],
+      "ex": "anticipate は「～を予想する」。than anticipated は「予想されていたよりも」。比較の節で主語などが省略されている。",
+      "hint": "anticipated の意味を選びなさい。",
+      "target": "anticipated",
+      "type": "meaning"
+    },
+    {
+      "answer": "財政的な",
+      "choices": [
+        "財政的な",
+        "教育的な",
+        "技術的な",
+        "精神的な"
+      ],
+      "ex": "financial は「財政的な、金銭的な」。financial support は「財政的支援」。名詞は finance。",
+      "hint": "financial の意味を選びなさい。",
+      "target": "financial",
+      "type": "meaning"
+    },
+    {
+      "answer": "実施された",
+      "choices": [
+        "中止された",
+        "拒否された",
+        "実施された",
+        "延期された"
+      ],
+      "ex": "implement は「～を実施する、実行する」。was implemented は過去形の受動態。",
+      "hint": "implemented の意味を選びなさい。",
+      "target": "implemented",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を採用した",
+      "choices": [
+        "～を廃止した",
+        "～を批判した",
+        "～を禁止した",
+        "～を採用した"
+      ],
+      "ex": "adopt は「～を採用する、取り入れる」。ここでは独自の計画を採用したという意味。",
+      "hint": "adopted の意味を選びなさい。",
+      "target": "adopted",
+      "type": "meaning"
+    },
+    {
+      "answer": "計画",
+      "choices": [
+        "障害",
+        "計画",
+        "成果",
+        "義務"
+      ],
+      "ex": "scheme は「計画、仕組み」。ここでは市民と木とのつながりを作るための計画を指す。",
+      "hint": "scheme の意味を選びなさい。",
+      "target": "scheme",
+      "type": "meaning"
+    },
+    {
+      "answer": "市民",
+      "choices": [
+        "市民",
+        "観光客",
+        "研究者",
+        "公務員"
+      ],
+      "ex": "citizen は「市民、国民」。ここではメルボルンの市民を指す。",
+      "hint": "citizens の意味を選びなさい。",
+      "target": "citizens",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を改善する",
+      "choices": [
+        "～を悪化させる",
+        "～を制限する",
+        "～を改善する",
+        "～を調査する"
+      ],
+      "ex": "improve は「～を改善する、向上させる」。ここでは都市の生態環境を改善すること。",
+      "hint": "improve の意味を選びなさい。",
+      "target": "improve",
+      "type": "meaning"
+    },
+    {
+      "answer": "生態系",
+      "choices": [
+        "経済",
+        "生態系",
+        "交通網",
+        "人口"
+      ],
+      "ex": "ecology は「生態、生態系、生態学」。ここでは都市の生態系や生態環境を指す。",
+      "hint": "ecology の意味を選びなさい。",
+      "target": "ecology",
+      "type": "meaning"
+    },
+    {
+      "answer": "近所の",
+      "choices": [
+        "海外の",
+        "遠方の",
+        "地下の",
+        "近所の"
+      ],
+      "ex": "neighborhood は「近所、近隣地域」。neighborhood trees では名詞が trees を修飾し、「近所の木々」となる。イギリス式のつづりは neighbourhood。",
+      "hint": "neighborhood の意味を選びなさい。",
+      "target": "neighborhood",
+      "type": "meaning"
+    },
+    {
+      "answer": "政策",
+      "choices": [
+        "政策",
+        "予算",
+        "苦情",
+        "統計"
+      ],
+      "ex": "policy は「政策、方針」。implement policies は「政策を実施する」。",
+      "hint": "policies の意味を選びなさい。",
+      "target": "policies",
+      "type": "meaning"
+    },
+    {
+      "answer": "指定された",
+      "choices": [
+        "廃止された",
+        "放棄された",
+        "指定された",
+        "破壊された"
+      ],
+      "ex": "designate は「～を指定する」。a designated area は「指定された区域」。",
+      "hint": "designated の意味を選びなさい。",
+      "target": "designated",
+      "type": "meaning"
+    },
+    {
+      "answer": "符号",
+      "choices": [
+        "地図",
+        "標識",
+        "証明書",
+        "符号"
+      ],
+      "ex": "code は「符号、暗号、コード」。identification code は「識別コード」。ここでは木を個別に識別するための番号や符号を指す。",
+      "hint": "code の意味を選びなさい。",
+      "target": "code",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に知らせること",
+      "choices": [
+        "～を無視すること",
+        "～に知らせること",
+        "～を非難すること",
+        "～を説得すること"
+      ],
+      "ex": "alert は「～に警告する、注意を促す、知らせる」。ここでは木の問題を地元の担当者に知らせること。",
+      "hint": "alerting の意味を選びなさい。",
+      "target": "alerting",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を通じて",
+      "choices": [
+        "～に反して",
+        "～を除いて",
+        "～を通じて",
+        "～に加えて"
+      ],
+      "ex": "via は前置詞で「～を経由して、～を通じて」。via email は「電子メールで」。",
+      "hint": "via の意味を選びなさい。",
+      "target": "via",
+      "type": "meaning"
+    },
+    {
+      "answer": "状態",
+      "choices": [
+        "状態",
+        "原因",
+        "目的",
+        "価値"
+      ],
+      "ex": "status は「状態、地位」。health status は「健康状態」。ここでは木の健康状態を指す。",
+      "hint": "status の意味を選びなさい。",
+      "target": "status",
+      "type": "meaning"
+    },
+    {
+      "answer": "情報を得ている",
+      "choices": [
+        "誤解している",
+        "孤立している",
+        "忘れられている",
+        "情報を得ている"
+      ],
+      "ex": "inform は「～に知らせる」。stay informed は「情報を得た状態でいる、最新の情報を把握している」。stay は補語を取る動詞。",
+      "hint": "informed の意味を選びなさい。",
+      "target": "informed",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を担当している",
+      "choices": [
+        "～に反対している",
+        "～を担当している",
+        "～に依存している",
+        "～に失望している"
+      ],
+      "ex": "in charge of ～ は「～を担当している、～を管理している」。ここでは officials を後ろから修飾する。",
+      "hint": "in charge of の意味を選びなさい。",
+      "target": "in charge of",
+      "type": "meaning"
+    },
+    {
+      "answer": "一般的な",
+      "choices": [
+        "一般的な",
+        "専門的な",
+        "攻撃的な",
+        "例外的な"
+      ],
+      "ex": "general は「一般的な、全般的な」。general greetings は「一般的なあいさつ」。",
+      "hint": "general の意味を選びなさい。",
+      "target": "general",
+      "type": "meaning"
+    },
+    {
+      "answer": "持続的な",
+      "choices": [
+        "一時的な",
+        "偶発的な",
+        "持続的な",
+        "断続的な"
+      ],
+      "ex": "sustain は「～を持続させる、支える」。sustained support は「持続的な支援」。",
+      "hint": "sustained の意味を選びなさい。",
+      "target": "sustained",
+      "type": "meaning"
+    },
+    {
+      "answer": "注目した",
+      "choices": [
+        "反対した",
+        "注目した",
+        "参加した",
+        "失望した"
+      ],
+      "ex": "take notice は「注目する、注意を払う」。took は take の過去形。ここでは他の大都市がメルボルンの取り組みに注目したことを表す。",
+      "hint": "took notice の意味を選びなさい。",
+      "target": "took notice",
+      "type": "meaning"
+    },
+    {
+      "answer": "関与",
+      "choices": [
+        "対立",
+        "競争",
+        "分離",
+        "関与"
+      ],
+      "ex": "engagement は「関与、参加、婚約」。community engagement は「地域社会の参加・関与」。",
+      "hint": "engagement の意味を選びなさい。",
+      "target": "engagement",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を達成した",
+      "choices": [
+        "～を達成した",
+        "～を提案した",
+        "～を予測した",
+        "～を妨げた"
+      ],
+      "ex": "achieve は「～を達成する、成し遂げる」。it achieved は直前の community engagement を修飾する関係詞節（目的格の関係代名詞が省略されている）。",
+      "hint": "achieved の意味を選びなさい。",
+      "target": "achieved",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を提供すること",
+      "choices": [
+        "～を拒否すること",
+        "～を奪うこと",
+        "～を提供すること",
+        "～を制限すること"
+      ],
+      "ex": "provide は「～を提供する」。by providing an opportunity は「機会を提供することによって」。by doing は手段を表す。",
+      "hint": "providing の意味を選びなさい。",
+      "target": "providing",
+      "type": "meaning"
+    },
+    {
+      "answer": "反応する",
+      "choices": [
+        "反応する",
+        "抗議する",
+        "依存する",
+        "抵抗する"
+      ],
+      "ex": "respond は「反応する、返答する」。respond to ～ は「～に反応する、～に返答する」。名詞は response。",
+      "hint": "respond の意味を選びなさい。",
+      "target": "respond",
+      "type": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "passage": "There is an interesting custom that comes from Norway and Denmark called hygge. This ( 1 concept ) basically ( 2 refers to ) creating a ( 3 pleasant ) or warm ( 4 atmosphere ) in order to enjoy the good things in life with those whom you love. For example, having dinner in soft candlelight while eating delicious homemade food with your loved ones is a type of hygge. Or watching a heartwarming movie with your friends, under a ( 5 cozy ) blanket with a fire ( 6 roaring ) in the fireplace, can also be ( 7 regarded as ) hygge. ( 8 Essentially ), it is the idea of being around the people you love, exchanging ideas and opinions about topics of interest with them ― in other words, sharing ― in an environment that is relaxing, warm, and friendly.\n\nThe term hygge actually ( 9 originated ) in old Norwegian and meant “well-being.” It first appeared in Danish literature around the end of the 18th century and today is more closely ( 10 associated with ) Denmark, rather than Norway, as a cultural ( 11 tradition ). Even though some people associate hygge only with winter activities, it can occur anytime and anywhere, in any season. In fact, Danish people can add hygge to any situation or opportunity they may find themselves in.\n\nHygge does not focus on the material aspects of life, but on the *intangible things like love, appreciation, joy, and ( 12 goodness ) that can be found in all things. In the West, people might call it one’s “happy place.” For Danish people, hygge is a way of life or lifestyle that they ( 13 incorporate ) into their daily lives every chance they get.\n\nMany Danish people consider the use of candles to be an easy way to create an atmosphere of hygge. In fact, Danes burn an ( 14 incredible ) amount of candle wax each year ― nearly six kilos a year per person. That is a lot of candles! So when relaxing in their homes, instead of having an overhead light on that may be bright and ( 15 glaring ), they ( 16 prefer ) to light candles for a warm, soft light, which also offers a subdued atmosphere in the room, making it cozier and more inviting.\n\nHomemade foods and sweets are also ( 17 crucial ) for creating hygge. The love and attention that is infused in the making of the food is what makes it hygge. The most wonderful aspect about hygge is that it is not related to how expensive something is, but more about how it makes one feel. So, spending a lot of money to create hygge is ( 18 defeating ) the purpose of what it ( 19 represents ). It is the simplicity of the thing, situation, and/or the environment that gives people a warm feeling of joy and happiness that makes hygge ( 20 apparent ).\n\nThe people of Iceland have developed a very nice, heartwarming tradition that is ( 21 practiced ) by nearly all Icelandic people on Christmas Eve, that could be regarded as a form of hygge. This Icelandic tradition is called jolabokaflod and is roughly translated into English as “Christmas book flood.” After receiving a brand-new book from a family member or friend, Icelanders find a quiet, cozy place to curl up to read their newly gifted book while drinking hot cocoa.\n\n*intangible「無形の」",
+  "questions": [
+    {
+      "answer": "概念",
+      "choices": [
+        "習慣",
+        "概念",
+        "条件",
+        "目的"
+      ],
+      "ex": "concept は「概念、考え方」。ここでは hygge という考え方を指す。",
+      "hint": "concept の意味を選びなさい。",
+      "target": "concept",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を指す",
+      "choices": [
+        "～に反対する",
+        "～に依存する",
+        "～を妨げる",
+        "～を指す"
+      ],
+      "ex": "refer to ～ は「～を指す、～に言及する」。ここでは hygge の概念が何を意味するかを説明している。",
+      "hint": "refers to の意味を選びなさい。",
+      "target": "refers to",
+      "type": "meaning"
+    },
+    {
+      "answer": "心地よい",
+      "choices": [
+        "心地よい",
+        "退屈な",
+        "不快な",
+        "厳しい"
+      ],
+      "ex": "pleasant は「心地よい、楽しい」。pleasant or warm atmosphere は「心地よい、あるいは温かな雰囲気」。",
+      "hint": "pleasant の意味を選びなさい。",
+      "target": "pleasant",
+      "type": "meaning"
+    },
+    {
+      "answer": "雰囲気",
+      "choices": [
+        "規則",
+        "関係",
+        "雰囲気",
+        "伝統"
+      ],
+      "ex": "atmosphere は「大気、雰囲気」。ここでは人々が心地よく過ごせる空間の雰囲気を指す。",
+      "hint": "atmosphere の意味を選びなさい。",
+      "target": "atmosphere",
+      "type": "meaning"
+    },
+    {
+      "answer": "居心地のよい",
+      "choices": [
+        "壊れやすい",
+        "居心地のよい",
+        "派手な",
+        "丈夫な"
+      ],
+      "ex": "cozy は「居心地のよい、暖かく快適な」。a cozy blanket は「暖かく心地よい毛布」。cozy はアメリカ式のつづりで、イギリス式では cosy。",
+      "hint": "cozy の意味を選びなさい。",
+      "target": "cozy",
+      "type": "meaning"
+    },
+    {
+      "answer": "ごうごうと音を立てている",
+      "choices": [
+        "消えかけている",
+        "ちらちらと光っている",
+        "くすぶっている",
+        "ごうごうと音を立てている"
+      ],
+      "ex": "roar は「ほえる、ごうごうと音を立てる」。with a fire roaring in the fireplace は「暖炉で火がごうごうと燃えている状態で」。with O C の C に現在分詞が使われている。",
+      "hint": "roaring の意味を選びなさい。",
+      "target": "roaring",
+      "type": "meaning"
+    },
+    {
+      "answer": "～と見なされる",
+      "choices": [
+        "～と見なされる",
+        "～と区別される",
+        "～と比較される",
+        "～と交換される"
+      ],
+      "ex": "regard A as B は「A を B と見なす」。be regarded as ～ はその受動態で「～と見なされる」。",
+      "hint": "regarded as の意味を選びなさい。",
+      "target": "regarded as",
+      "type": "meaning"
+    },
+    {
+      "answer": "本質的には",
+      "choices": [
+        "偶然にも",
+        "一時的には",
+        "本質的には",
+        "例外的には"
+      ],
+      "ex": "essentially は「本質的には、基本的には」。ここでは hygge の本質を説明している。形容詞 essential は「不可欠な、本質的な」。",
+      "hint": "Essentially の意味を選びなさい。",
+      "target": "Essentially",
+      "type": "meaning"
+    },
+    {
+      "answer": "生まれた",
+      "choices": [
+        "消滅した",
+        "生まれた",
+        "衰退した",
+        "停止した"
+      ],
+      "ex": "originate は「起こる、生まれる、由来する」。originate in ～ は「～に由来する」。ここでは hygge という語が古いノルウェー語に由来すること。",
+      "hint": "originated の意味を選びなさい。",
+      "target": "originated",
+      "type": "meaning"
+    },
+    {
+      "answer": "～と関連づけられている",
+      "choices": [
+        "～によって制限されている",
+        "～と比較されている",
+        "～から分離されている",
+        "～と関連づけられている"
+      ],
+      "ex": "associate A with B は「A を B と関連づける」。be associated with ～ は「～と関連づけられている」。",
+      "hint": "associated with の意味を選びなさい。",
+      "target": "associated with",
+      "type": "meaning"
+    },
+    {
+      "answer": "伝統",
+      "choices": [
+        "伝統",
+        "流行",
+        "法律",
+        "義務"
+      ],
+      "ex": "tradition は「伝統、慣習」。a cultural tradition は「文化的な伝統」。形容詞は traditional。",
+      "hint": "tradition の意味を選びなさい。",
+      "target": "tradition",
+      "type": "meaning"
+    },
+    {
+      "answer": "善良さ",
+      "choices": [
+        "厳しさ",
+        "冷たさ",
+        "善良さ",
+        "弱さ"
+      ],
+      "ex": "goodness は「善良さ、よさ」。ここでは物事の中に見いだせるよい面や善を指す。",
+      "hint": "goodness の意味を選びなさい。",
+      "target": "goodness",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を取り入れる",
+      "choices": [
+        "～を取り除く",
+        "～を取り入れる",
+        "～を切り離す",
+        "～を拒絶する"
+      ],
+      "ex": "incorporate は「～を取り入れる、組み込む」。incorporate A into B は「A を B に取り入れる」。本文では関係代名詞 that が incorporate の目的語なので、incorporate と into が隣接している。",
+      "hint": "incorporate の意味を選びなさい。",
+      "target": "incorporate",
+      "type": "meaning"
+    },
+    {
+      "answer": "信じられないほどの",
+      "choices": [
+        "わずかな",
+        "平均的な",
+        "限られた",
+        "信じられないほどの"
+      ],
+      "ex": "incredible は「信じられない、驚くべき」。an incredible amount of ～ は「信じられないほど大量の～」。",
+      "hint": "incredible の意味を選びなさい。",
+      "target": "incredible",
+      "type": "meaning"
+    },
+    {
+      "answer": "まぶしい",
+      "choices": [
+        "まぶしい",
+        "薄暗い",
+        "冷たい",
+        "ぼんやりした"
+      ],
+      "ex": "glaring は「まぶしい、ぎらぎらする」。ここでは天井の照明が強くまぶしいことを表す。glare には「にらむ、ぎらぎら光る」という意味がある。",
+      "hint": "glaring の意味を選びなさい。",
+      "target": "glaring",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を好む",
+      "choices": [
+        "～を避ける",
+        "～を拒む",
+        "～を好む",
+        "～をためらう"
+      ],
+      "ex": "prefer は「～をより好む」。prefer to do は「～する方を好む」。ここでは天井の照明よりもろうそくをともす方を好むこと。",
+      "hint": "prefer の意味を選びなさい。",
+      "target": "prefer",
+      "type": "meaning"
+    },
+    {
+      "answer": "極めて重要な",
+      "choices": [
+        "任意の",
+        "極めて重要な",
+        "無関係な",
+        "有害な"
+      ],
+      "ex": "crucial は「極めて重要な、決定的な」。be crucial for ～ は「～にとって極めて重要である」。",
+      "hint": "crucial の意味を選びなさい。",
+      "target": "crucial",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を損なっている",
+      "choices": [
+        "～を明確にしている",
+        "～を達成している",
+        "～を強調している",
+        "～を損なっている"
+      ],
+      "ex": "defeat は「～を打ち負かす、くじく」。defeat the purpose は「目的を損なう、本来の目的を台無しにする」。ここではお金をかけることが hygge の本来の趣旨に反すること。",
+      "hint": "defeating の意味を選びなさい。",
+      "target": "defeating",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を表している",
+      "choices": [
+        "～を表している",
+        "～を隠している",
+        "～を否定している",
+        "～を制限している"
+      ],
+      "ex": "represent は「～を表す、象徴する、代表する」。what it represents は「それが表しているもの」。it は hygge を指す。",
+      "hint": "represents の意味を選びなさい。",
+      "target": "represents",
+      "type": "meaning"
+    },
+    {
+      "answer": "明らかな",
+      "choices": [
+        "不確かな",
+        "複雑な",
+        "明らかな",
+        "疑わしい"
+      ],
+      "ex": "apparent は「明らかな、見たところの」。make O C は「O を C にする」。make hygge apparent は「hygge を明らかにする（はっきり感じられるようにする）」。",
+      "hint": "apparent の意味を選びなさい。",
+      "target": "apparent",
+      "type": "meaning"
+    },
+    {
+      "answer": "実践されている",
+      "choices": [
+        "実践されている",
+        "禁止されている",
+        "忘れられている",
+        "批判されている"
+      ],
+      "ex": "practice は「～を実践する、練習する」。ここでは伝統が実践されているという意味。動詞の過去分詞 practiced はアメリカ式のつづりで、イギリス式では practised。",
+      "hint": "practiced の意味を選びなさい。",
+      "target": "practiced",
+      "type": "meaning"
+    }
+  ]
+}

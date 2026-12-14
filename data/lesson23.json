@@ -1,0 +1,109 @@
+{
+  "passage": "Although cats appear to perform most actions ( 1 instinctively ), they also seem to react to human behavior and ( 2 adapt ) themselves to it. For instance, some cats behave as if they understood their owners’ feelings. One cat owner told of the time when she ( 3 lay ) crying and ( 4 exhausted ) on her bed, and her cat put its front legs around her head and comforted her. Cats also sometimes appear to be able to understand the function of many of the things human beings use. For example, some cats, when they bring a ( 5 captured ) bird or mouse into the house, put it on a plate or in a dish. There are also cats who know how to open a door by turning the handle. ( 6 Furthermore ), a lot of cats seem to understand what their owners say. A writer tells a story of her cat who used to sleep on top of her word processor. At first, when the cat’s ( 7 tail ) got in the way of the screen, the owner would push its tail away and say, “Move your tail, please.” ( 8 Eventually ), she didn’t have to push the tail but only had to tell the cat to move it.",
+  "questions": [
+    {
+      "answer": "本能的に",
+      "choices": [
+        "意識的に",
+        "本能的に",
+        "計画的に",
+        "偶然に"
+      ],
+      "ex": "instinctively は「本能的に」。名詞 instinct は「本能」、形容詞 instinctive は「本能的な」。",
+      "hint": "instinctively の意味を選びなさい。",
+      "target": "instinctively",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を適応させる",
+      "choices": [
+        "～を抑制する",
+        "～を隠す",
+        "～を解放する",
+        "～を適応させる"
+      ],
+      "ex": "adapt A to B は「A を B に適応させる」。adapt themselves to it は「それ（人間の行動）に自らを適応させる」。adapt と adopt（～を採用する）を区別する。",
+      "hint": "adapt の意味を選びなさい。",
+      "target": "adapt",
+      "type": "meaning"
+    },
+    {
+      "answer": "横たわっていた",
+      "choices": [
+        "横たわっていた",
+        "立っていた",
+        "歩き回っていた",
+        "座っていた"
+      ],
+      "ex": "lay は lie（横たわる）の過去形。活用は lie – lay – lain。lay（～を横たえる）は別の動詞で、活用は lay – laid – laid。lay crying は「泣きながら横たわっていた」。",
+      "hint": "lay の意味を選びなさい。",
+      "target": "lay",
+      "type": "meaning"
+    },
+    {
+      "answer": "疲れ果てた",
+      "choices": [
+        "興奮した",
+        "安心した",
+        "疲れ果てた",
+        "満足した"
+      ],
+      "ex": "exhausted は「疲れ果てた」。lay crying and exhausted では、crying と exhausted が横たわっている女性の状態を表している。",
+      "hint": "exhausted の意味を選びなさい。",
+      "target": "exhausted",
+      "type": "meaning"
+    },
+    {
+      "answer": "捕らえられた",
+      "choices": [
+        "逃がされた",
+        "捕らえられた",
+        "飼育された",
+        "放置された"
+      ],
+      "ex": "capture は「～を捕らえる」。a captured bird or mouse は「捕らえられた鳥やネズミ」。過去分詞が名詞を修飾している。",
+      "hint": "captured の意味を選びなさい。",
+      "target": "captured",
+      "type": "meaning"
+    },
+    {
+      "answer": "さらに",
+      "choices": [
+        "しかしながら",
+        "その代わりに",
+        "それにもかかわらず",
+        "さらに"
+      ],
+      "ex": "furthermore は「さらに、その上」。前に述べた内容に新たな情報を付け加える副詞。",
+      "hint": "Furthermore の意味を選びなさい。",
+      "target": "Furthermore",
+      "type": "meaning"
+    },
+    {
+      "answer": "しっぽ",
+      "choices": [
+        "しっぽ",
+        "前足",
+        "耳",
+        "背中"
+      ],
+      "ex": "tail は「しっぽ、尾」。get in the way of ～ は「～の邪魔になる」。",
+      "hint": "tail の意味を選びなさい。",
+      "target": "tail",
+      "type": "meaning"
+    },
+    {
+      "answer": "最終的には",
+      "choices": [
+        "初めのうちは",
+        "一時的には",
+        "最終的には",
+        "突然"
+      ],
+      "ex": "eventually は「最終的には、結局」。ここでは繰り返し指示するうちに、言葉だけでネコがしっぽを動かすようになったことを表す。",
+      "hint": "Eventually の意味を選びなさい。",
+      "target": "Eventually",
+      "type": "meaning"
+    }
+  ]
+}

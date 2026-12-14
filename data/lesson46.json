@@ -1,0 +1,197 @@
+{
+  "passage": "( 1 Evaluation ) is everywhere. At school, students are ( 2 constantly ) evaluated on their understanding of taught materials, which can possibly impact their future ( 3 paths ). In the workplace, too, the performance of workers is often ( 4 measured ) and ( 5 described ) in numbers, which may affect their ( 6 promotions ) and ( 7 salaries ). Such numbers are often considered scientific, ( 8 objective ), and therefore fair. They also give clear goals to people, and they might help people work with greater motivation. Carefully designed evaluation, in theory, should help improve the performance of people.\n\nHowever, Jerry Muller, the author of The Tyranny of Metrics, points out that if everything is measured in terms of numbers, people may end up making choices that are unwise. For example, everyone would agree that ( 9 surgeons ) should be evaluated ( 10 based on ) their surgical skills. If the surgery success rate of Doctor A is 100% while that of Doctor B is 50%, most people would say the ( 11 ) is a better surgeon and perhaps should get a higher salary. However, what if Doctor B is ( 12 accepting ) more ( 13 patients ) with complex and difficult conditions and therefore his patients are less likely to survive? If the salary of surgeons is determined ( 14 primarily ) based on success rate, wouldn’t some surgeons ( 15 refuse ) to operate on patients who have a limited chance of survival?",
+  "questions": [
+    {
+      "answer": "評価",
+      "choices": [
+        "予測",
+        "計画",
+        "評価",
+        "記録"
+      ],
+      "ex": "evaluation は「評価」。動詞 evaluate は「～を評価する」。ここでは学校や職場で行われる評価を指す。",
+      "hint": "Evaluation の意味を選びなさい。",
+      "target": "Evaluation",
+      "type": "meaning"
+    },
+    {
+      "answer": "絶えず",
+      "choices": [
+        "絶えず",
+        "一時的に",
+        "まれに",
+        "不規則に"
+      ],
+      "ex": "constantly は「絶えず、常に」。形容詞 constant は「絶え間ない、一定の」。",
+      "hint": "constantly の意味を選びなさい。",
+      "target": "constantly",
+      "type": "meaning"
+    },
+    {
+      "answer": "進路",
+      "choices": [
+        "成績",
+        "目標",
+        "義務",
+        "進路"
+      ],
+      "ex": "path は「小道、道筋」。ここでは比喩的に将来の進路を表す。",
+      "hint": "paths の意味を選びなさい。",
+      "target": "paths",
+      "type": "meaning"
+    },
+    {
+      "answer": "測定される",
+      "choices": [
+        "隠される",
+        "測定される",
+        "無視される",
+        "変更される"
+      ],
+      "ex": "measure は「～を測定する」。ここでは仕事の成果が数値で測定されることを表す。",
+      "hint": "measured の意味を選びなさい。",
+      "target": "measured",
+      "type": "meaning"
+    },
+    {
+      "answer": "表される",
+      "choices": [
+        "表される",
+        "制限される",
+        "削除される",
+        "否定される"
+      ],
+      "ex": "describe は「～を描写する、説明する」。be described in numbers は「数値で表される」。",
+      "hint": "described の意味を選びなさい。",
+      "target": "described",
+      "type": "meaning"
+    },
+    {
+      "answer": "昇進",
+      "choices": [
+        "退職",
+        "転勤",
+        "解雇",
+        "昇進"
+      ],
+      "ex": "promotion は「昇進、促進」。ここでは職場での昇進を指す。動詞 promote は「～を昇進させる、促進する」。",
+      "hint": "promotions の意味を選びなさい。",
+      "target": "promotions",
+      "type": "meaning"
+    },
+    {
+      "answer": "給料",
+      "choices": [
+        "税金",
+        "給料",
+        "年金",
+        "授業料"
+      ],
+      "ex": "salary は「給料、給与」。ここでは労働者が受け取る給与を指す。",
+      "hint": "salaries の意味を選びなさい。",
+      "target": "salaries",
+      "type": "meaning"
+    },
+    {
+      "answer": "客観的な",
+      "choices": [
+        "主観的な",
+        "感情的な",
+        "客観的な",
+        "直感的な"
+      ],
+      "ex": "objective は形容詞で「客観的な」。反意語は subjective（主観的な）。名詞では「目標」という意味もある。",
+      "hint": "objective の意味を選びなさい。",
+      "target": "objective",
+      "type": "meaning"
+    },
+    {
+      "answer": "外科医",
+      "choices": [
+        "内科医",
+        "薬剤師",
+        "看護師",
+        "外科医"
+      ],
+      "ex": "surgeon は「外科医」。surgery は「外科手術、外科学」、surgical は「外科手術の」。",
+      "hint": "surgeons の意味を選びなさい。",
+      "target": "surgeons",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に基づいて",
+      "choices": [
+        "～に基づいて",
+        "～に反して",
+        "～を除いて",
+        "～に加えて"
+      ],
+      "ex": "based on ～ は「～に基づいて」。ここでは外科医の手術の技術に基づいて評価することを表す。base A on B は「A を B に基づかせる」。",
+      "hint": "based on の意味を選びなさい。",
+      "target": "based on",
+      "type": "meaning"
+    },
+    {
+      "answer": "former",
+      "choices": [
+        "latter",
+        "former",
+        "majority",
+        "minority"
+      ],
+      "ex": "the former は「前者」、the latter は「後者」。ここでは先に挙げられた Doctor A（手術成功率100%の医師）を指す。"
+    },
+    {
+      "answer": "～を受け入れている",
+      "choices": [
+        "～を拒絶している",
+        "～を避けている",
+        "～を受け入れている",
+        "～を送り返している"
+      ],
+      "ex": "accept は「～を受け入れる」。ここでは複雑で難しい病状の患者を受け入れることを指す。",
+      "hint": "accepting の意味を選びなさい。",
+      "target": "accepting",
+      "type": "meaning"
+    },
+    {
+      "answer": "患者",
+      "choices": [
+        "患者",
+        "医師",
+        "研究者",
+        "介護者"
+      ],
+      "ex": "patient は名詞で「患者」。形容詞では「忍耐強い」という意味がある。ここでは複数形の名詞。",
+      "hint": "patients の意味を選びなさい。",
+      "target": "patients",
+      "type": "meaning"
+    },
+    {
+      "answer": "主として",
+      "choices": [
+        "偶然に",
+        "例外的に",
+        "一時的に",
+        "主として"
+      ],
+      "ex": "primarily は「主として、主に」。形容詞 primary は「主要な、第一の」。ここでは給与が主に手術成功率に基づいて決まる場合を述べている。",
+      "hint": "primarily の意味を選びなさい。",
+      "target": "primarily",
+      "type": "meaning"
+    },
+    {
+      "answer": "～することを拒む",
+      "choices": [
+        "～することを望む",
+        "～することを拒む",
+        "～することを決意する",
+        "～することを申し出る"
+      ],
+      "ex": "refuse to do は「～することを拒む」。refuse to operate on patients は「患者の手術をすることを拒む」。",
+      "hint": "refuse の意味を選びなさい。",
+      "target": "refuse",
+      "type": "meaning"
+    }
+  ]
+}

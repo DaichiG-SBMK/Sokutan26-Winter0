@@ -1,0 +1,392 @@
+{
+  "passage": "When one child says ( 1 nasty ) things to another, the second child may feel bad and run to their parents. The adults tell the child to say back ( 2 calmly ) to the other child, ‘( 3 sticks ) and stones may break my bones, but words will never hurt me’. The expression ( 4 aims ) to teach the child to avoid physical fighting, to keep calm during stressful times, and to develop into a more ( 5 resilient ) person. That was the ( 6 intention ) of the expression when it was first recorded in the middle of the 19th century. Recently, however, the second half of the proverb has been altered to ( 7 reflect ) a major change in society: the idea that words can hurt.\n\nUnquestionably, the world is ( 8 cruel ). People have opinions and ideas that are different from our own, and they may say them in ways we do not like. As we deal with more ( 9 diverse ) people, we must learn to ( 10 cope with ) different ( 11 viewpoints ) respectfully and productively. Moreover, having different beliefs is healthy for society. This is ( 12 demonstrated ) in a famous ( 13 quotation ) by Voltaire’s *biographer Evelyn Beatrice Hall; “I ( 14 disapprove of ) what you say, but I will defend to the death your right to say it”. A strong ( 15 democracy ) needs people who can express their different viewpoints powerfully. The theory is that the best ideas will ( 16 surface ) and keep society healthy.\n\nIn the 19th century, the expression taught children to ( 17 ) hurtful words. However, this lesson is being changed in the 21st century. Now, it is important to distinguish between what people say and how they say it. Different opinions said in hurting ways can result in pain. Stephen Fry, the famous English writer, is one of many who have changed the second part of the rhyme; “Sticks and stones may break my bones, but words will always hurt me”. He explains that “bones ( 18 mend ) and become actually stronger in the very place that was broken”. However, he adds that words can hurt “for decades, and the hurt can be re-opened by the quietest ( 19 whisper )”. Words, rather than being *ineffectual, are truly powerful in their ability to produce real damage.\n\nIs it true that words hurt us? This question was ( 20 investigated ) by Eisenberger, Lieberman and Williams in a famous Science ( 21 article ) in 2003. They studied the brains of thirteen Western undergraduates. The students played a computerised ball-throwing game during the test. The students were told that they were playing against two other humans when, in fact, they were playing against a computer. During the game, however, the other ‘human’ players ignored the real player. The scientists ( 22 observed ) which brain parts were active when the humans were being ignored. The scientists found that the brain activated in the same places as when people are hurt physically. They ( 23 concluded ) that words have the same power to hurt us as physical ( 24 objects ).\n\nWe can easily attack others anonymously on the internet. A key ( 25 issue ) centres on finding a balance between ( 26 tougher ) regulations and freedom of expression. A professional wrestler and cast member on a TV reality show ( 27 committed suicide ) in May 2020 after receiving many hateful messages on social media. To ( 28 address ) the growing concern about online harassment, the Japanese government introduced ( 29 stricter ) laws against online ( 30 bullying ).\n\n*biographer「伝記作家」 *ineffectual「効果がない」",
+  "questions": [
+    {
+      "answer": "意地の悪い",
+      "choices": [
+        "礼儀正しい",
+        "意地の悪い",
+        "思いやりのある",
+        "遠慮がちな"
+      ],
+      "ex": "nasty は「不快な、意地の悪い」。nasty things はここでは人を傷つけるような意地の悪い言葉を指す。",
+      "hint": "nasty の意味を選びなさい。",
+      "target": "nasty",
+      "type": "meaning"
+    },
+    {
+      "answer": "冷静に",
+      "choices": [
+        "熱心に",
+        "乱暴に",
+        "陽気に",
+        "冷静に"
+      ],
+      "ex": "calmly は「冷静に、落ち着いて」。形容詞 calm に -ly が付いた副詞。",
+      "hint": "calmly の意味を選びなさい。",
+      "target": "calmly",
+      "type": "meaning"
+    },
+    {
+      "answer": "棒",
+      "choices": [
+        "棒",
+        "石",
+        "葉",
+        "砂"
+      ],
+      "ex": "stick は名詞で「棒、枝」。sticks and stones は「棒や石」。引用されたことわざは、身体への攻撃と言葉による攻撃を対比している。",
+      "hint": "sticks の意味を選びなさい。",
+      "target": "sticks",
+      "type": "meaning"
+    },
+    {
+      "answer": "～することを目指す",
+      "choices": [
+        "～することを避ける",
+        "～することを拒む",
+        "～することを目指す",
+        "～することをためらう"
+      ],
+      "ex": "aim to do は「～することを目指す、目的とする」。ここでは子供に争いを避けることなどを教えるのが目的。",
+      "hint": "aims の意味を選びなさい。",
+      "target": "aims",
+      "type": "meaning"
+    },
+    {
+      "answer": "立ち直る力のある",
+      "choices": [
+        "傷つきやすい",
+        "気まぐれな",
+        "依存心の強い",
+        "立ち直る力のある"
+      ],
+      "ex": "resilient は「回復力のある、立ち直る力のある」。困難やストレスから立ち直れる人を指す。",
+      "hint": "resilient の意味を選びなさい。",
+      "target": "resilient",
+      "type": "meaning"
+    },
+    {
+      "answer": "意図",
+      "choices": [
+        "結果",
+        "意図",
+        "手段",
+        "義務"
+      ],
+      "ex": "intention は「意図、目的」。動詞 intend は「～するつもりである」。",
+      "hint": "intention の意味を選びなさい。",
+      "target": "intention",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を反映する",
+      "choices": [
+        "～を反映する",
+        "～を妨げる",
+        "～を予測する",
+        "～を否定する"
+      ],
+      "ex": "reflect は「～を反射する、反映する」。ここでは社会の大きな変化を反映するという意味。",
+      "hint": "reflect の意味を選びなさい。",
+      "target": "reflect",
+      "type": "meaning"
+    },
+    {
+      "answer": "残酷な",
+      "choices": [
+        "平穏な",
+        "寛容な",
+        "残酷な",
+        "公平な"
+      ],
+      "ex": "cruel は「残酷な、冷酷な」。ここでは世の中には厳しい現実があることを述べている。",
+      "hint": "cruel の意味を選びなさい。",
+      "target": "cruel",
+      "type": "meaning"
+    },
+    {
+      "answer": "多様な",
+      "choices": [
+        "均一な",
+        "多様な",
+        "身近な",
+        "著名な"
+      ],
+      "ex": "diverse は「多様な、さまざまな」。diverse people はさまざまな考えや背景を持つ人々。",
+      "hint": "diverse の意味を選びなさい。",
+      "target": "diverse",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に対処する",
+      "choices": [
+        "～に依存する",
+        "～を要求する",
+        "～を予測する",
+        "～に対処する"
+      ],
+      "ex": "cope with ～ は「～に対処する、～をうまく処理する」。ここでは異なる考え方に適切に対処すること。",
+      "hint": "cope with の意味を選びなさい。",
+      "target": "cope with",
+      "type": "meaning"
+    },
+    {
+      "answer": "観点",
+      "choices": [
+        "習慣",
+        "権利",
+        "観点",
+        "感情"
+      ],
+      "ex": "viewpoint は「観点、見解、ものの見方」。different viewpoints は「異なる見解」。",
+      "hint": "viewpoints の意味を選びなさい。",
+      "target": "viewpoints",
+      "type": "meaning"
+    },
+    {
+      "answer": "示されている",
+      "choices": [
+        "示されている",
+        "否定されている",
+        "隠されている",
+        "制限されている"
+      ],
+      "ex": "demonstrate は「～を実証する、明確に示す」。is demonstrated は受動態。",
+      "hint": "demonstrated の意味を選びなさい。",
+      "target": "demonstrated",
+      "type": "meaning"
+    },
+    {
+      "answer": "引用句",
+      "choices": [
+        "仮説",
+        "命令",
+        "質問",
+        "引用句"
+      ],
+      "ex": "quotation は「引用、引用句」。動詞 quote は「～を引用する」。",
+      "hint": "quotation の意味を選びなさい。",
+      "target": "quotation",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に賛成しない",
+      "choices": [
+        "～に感謝する",
+        "～に賛成しない",
+        "～を尊敬する",
+        "～を確信する"
+      ],
+      "ex": "disapprove of ～ は「～に賛成しない、～をよく思わない」。approve of ～（～に賛成する）の反対。",
+      "hint": "disapprove of の意味を選びなさい。",
+      "target": "disapprove of",
+      "type": "meaning"
+    },
+    {
+      "answer": "民主主義",
+      "choices": [
+        "民主主義",
+        "資本主義",
+        "個人主義",
+        "全体主義"
+      ],
+      "ex": "democracy は「民主主義、民主政治」。ここでは異なる意見を表明できる社会のあり方を指す。",
+      "hint": "democracy の意味を選びなさい。",
+      "target": "democracy",
+      "type": "meaning"
+    },
+    {
+      "answer": "表面化する",
+      "choices": [
+        "消滅する",
+        "停滞する",
+        "表面化する",
+        "後退する"
+      ],
+      "ex": "surface は名詞で「表面」、動詞で「表面に現れる、表面化する」。ここではよい考えが表に出てくるという意味。",
+      "hint": "surface の意味を選びなさい。",
+      "target": "surface",
+      "type": "meaning"
+    },
+    {
+      "answer": "ignore",
+      "choices": [
+        "enhance",
+        "clarify",
+        "ignore",
+        "emphasise"
+      ],
+      "ex": "ignore は「～を無視する」。ignore hurtful words は「人を傷つける言葉を無視する」。teach O to do は「O に～するよう教える」。"
+    },
+    {
+      "answer": "治る",
+      "choices": [
+        "治る",
+        "縮む",
+        "曲がる",
+        "崩れる"
+      ],
+      "ex": "mend は「～を修理する、治る」。ここでは自動詞で、折れた骨が治るという意味。",
+      "hint": "mend の意味を選びなさい。",
+      "target": "mend",
+      "type": "meaning"
+    },
+    {
+      "answer": "ささやき声",
+      "choices": [
+        "笑い声",
+        "叫び声",
+        "足音",
+        "ささやき声"
+      ],
+      "ex": "whisper は名詞で「ささやき、ささやき声」、動詞で「ささやく」。the quietest whisper は「ごく小さなささやき声」。",
+      "hint": "whisper の意味を選びなさい。",
+      "target": "whisper",
+      "type": "meaning"
+    },
+    {
+      "answer": "調査された",
+      "choices": [
+        "推奨された",
+        "調査された",
+        "禁止された",
+        "発表された"
+      ],
+      "ex": "investigate は「～を調査する」。was investigated は過去形の受動態。",
+      "hint": "investigated の意味を選びなさい。",
+      "target": "investigated",
+      "type": "meaning"
+    },
+    {
+      "answer": "論文",
+      "choices": [
+        "論文",
+        "契約書",
+        "教科書",
+        "小説"
+      ],
+      "ex": "article は「記事、論文」。ここでは学術誌 Science に掲載された研究論文を指す。",
+      "hint": "article の意味を選びなさい。",
+      "target": "article",
+      "type": "meaning"
+    },
+    {
+      "answer": "～を観察した",
+      "choices": [
+        "～を予測した",
+        "～を無視した",
+        "～を観察した",
+        "～を変更した"
+      ],
+      "ex": "observe は「～を観察する」。which brain parts were active は「脳のどの部分が活動していたか」という間接疑問。",
+      "hint": "observed の意味を選びなさい。",
+      "target": "observed",
+      "type": "meaning"
+    },
+    {
+      "answer": "～と結論づけた",
+      "choices": [
+        "～と約束した",
+        "～と結論づけた",
+        "～と仮定した",
+        "～と要求した"
+      ],
+      "ex": "conclude that ～ は「～と結論づける」。研究者が実験結果から導いた結論を述べている。",
+      "hint": "concluded の意味を選びなさい。",
+      "target": "concluded",
+      "type": "meaning"
+    },
+    {
+      "answer": "物体",
+      "choices": [
+        "感情",
+        "意見",
+        "記憶",
+        "物体"
+      ],
+      "ex": "object は「物体、物、対象」。physical objects は「物理的な物体」。",
+      "hint": "objects の意味を選びなさい。",
+      "target": "objects",
+      "type": "meaning"
+    },
+    {
+      "answer": "問題",
+      "choices": [
+        "成果",
+        "手段",
+        "問題",
+        "義務"
+      ],
+      "ex": "issue は「問題、論点」。a key issue は「重要な問題」。centre on ～ は「～を中心とする」。",
+      "hint": "issue の意味を選びなさい。",
+      "target": "issue",
+      "type": "meaning"
+    },
+    {
+      "answer": "より厳しい",
+      "choices": [
+        "より厳しい",
+        "より緩やかな",
+        "より単純な",
+        "より公平な"
+      ],
+      "ex": "tough は「厳しい、困難な、丈夫な」。tougher は比較級で、tougher regulations は「より厳しい規制」。",
+      "hint": "tougher の意味を選びなさい。",
+      "target": "tougher",
+      "type": "meaning"
+    },
+    {
+      "answer": "自殺した",
+      "choices": [
+        "引退した",
+        "自殺した",
+        "退職した",
+        "入院した"
+      ],
+      "ex": "commit suicide は「自殺する」という意味。committed は commit の過去形。",
+      "hint": "committed suicide の意味を選びなさい。",
+      "target": "committed suicide",
+      "type": "meaning"
+    },
+    {
+      "answer": "～に対処する",
+      "choices": [
+        "～を軽視する",
+        "～を隠す",
+        "～を悪化させる",
+        "～に対処する"
+      ],
+      "ex": "address は名詞で「住所、演説」、動詞で「～に対処する、～に取り組む」という意味もある。ここではネット上の嫌がらせに関する懸念に対処すること。",
+      "hint": "address の意味を選びなさい。",
+      "target": "address",
+      "type": "meaning"
+    },
+    {
+      "answer": "より厳格な",
+      "choices": [
+        "より厳格な",
+        "より曖昧な",
+        "より寛容な",
+        "より複雑な"
+      ],
+      "ex": "strict は「厳しい、厳格な」。stricter は比較級で、stricter laws は「より厳格な法律」。",
+      "hint": "stricter の意味を選びなさい。",
+      "target": "stricter",
+      "type": "meaning"
+    },
+    {
+      "answer": "いじめ",
+      "choices": [
+        "競争",
+        "いじめ",
+        "交渉",
+        "協力"
+      ],
+      "ex": "bullying は「いじめ」。online bullying は「インターネット上のいじめ」。bully は動詞で「～をいじめる」。",
+      "hint": "bullying の意味を選びなさい。",
+      "target": "bullying",
+      "type": "meaning"
+    }
+  ]
+}
